@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-01-30T05:39:47.197564+00:00",
+  "evidence_files": {
+    "api_logs_verified.tsv": {
+      "path": "out\\evidence\\api_logs_verified.tsv",
+      "sha256": "2ea2c665738f5505f79caec76388186be24c5a7717bbfdca3317f8e0c0af7331",
+      "size_bytes": 204
+    },
+    "correlation_sample.tsv": {
+      "path": "out\\evidence\\correlation_sample.tsv",
+      "sha256": "929bf7ba5d599065b7d06b2c32b17fe846e5208071efd2363c1b10311e891d6d",
+      "size_bytes": 2812
+    },
+    "detection_report.json": {
+      "path": "out\\evidence\\detection_report.json",
+      "sha256": "c34c1819c003fddfc7bf97c8fda2184b620b25ca114519acc2daf70fd158c6c2",
+      "size_bytes": 7254
+    },
+    "error_summaries_after.tsv": {
+      "path": "out\\evidence\\error_summaries_after.tsv",
+      "sha256": "f89fa572ec2735da4433f217bfa3d271457045e54fc82446eeb2245b5de36cc3",
+      "size_bytes": 13800
+    },
+    "error_summaries_before.tsv": {
+      "path": "out\\evidence\\error_summaries_before.tsv",
+      "sha256": "124612eeba9b4f47d7baef033e49348a07e9fb3966cac2ad7b44b89f4903000e",
+      "size_bytes": 3203
+    },
+    "evidence_manifest.json": {
+      "path": "out\\evidence\\evidence_manifest.json",
+      "sha256": "466ca1e7e8bbf141d18ba0dfd0b111b204f8f2801e7bf4f5c5585b5c146ba3c8",
+      "size_bytes": 3684
+    },
+    "profile_lifecycle_events_sample.tsv": {
+      "path": "out\\evidence\\profile_lifecycle_events_sample.tsv",
+      "sha256": "823638dc891017ca5b1f8e8969b4be017c8ca81b176e75cef741a46ebe0045f4",
+      "size_bytes": 6537
+    },
+    "reconciliation_report.json": {
+      "path": "out\\evidence\\reconciliation_report.json",
+      "sha256": "0ab37ef7a95211a696b742327a783a17116ed4a630521fa039a6c668577b2566",
+      "size_bytes": 19243
+    },
+    "reconciliation_run.log": {
+      "path": "out\\evidence\\reconciliation_run.log",
+      "sha256": "fe542d01d5d0f210e98aaeffc278ab7913bafc0f46d06b63379e2b0388c16020",
+      "size_bytes": 1215
+    },
+    "table_counts_after.tsv": {
+      "path": "out\\evidence\\table_counts_after.tsv",
+      "sha256": "ab071dc98ebdf34ea284932eb3031f45ffa6dce6aa5492341a575d89a0209f93",
+      "size_bytes": 231
+    },
+    "table_counts_before.tsv": {
+      "path": "out\\evidence\\table_counts_before.tsv",
+      "sha256": "2d61e2354761a065fd854f92e6084bf0c4187a7363f816b124e74ebfa3389473",
+      "size_bytes": 207
+    }
+  }
+}

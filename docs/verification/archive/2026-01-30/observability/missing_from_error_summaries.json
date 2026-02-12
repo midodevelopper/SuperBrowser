@@ -1,0 +1,2225 @@
+[
+  {
+    "error_hash": "6a0a835b0be8e2b7",
+    "normalized_message": "[api] get /profiles/<uuid>/status ",
+    "occurrences": 1445,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769734617455,
+    "last_seen": 1769748455856
+  },
+  {
+    "error_hash": "62d699df3c1c47d0",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] post /gui-logs/batch {\\\\n  \\\\\\\"logs\\\\\\\": [\\\\n    {\\\\n      \\\\\\\"level\\\\\\\": \\\\\\\"info\\\\\\\",\\\\n      \\\\\\\"source\\\\\\\": \\\\\\\"console\\\\\\\",\\\\n      \\\\\\\"message\\\\\\\": \\\\\\\"[api] post /gui-logs/batch {\\\\\\\\n  \\\\\\\\\\\\\\\"logs\\\\\\\\\\\\\\\": [\\\\\\\\n    {\\\\\\\\n      \\\\\\\\\\\\\\\"l",
+    "occurrences": 765,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769734642252,
+    "last_seen": 1769747025528
+  },
+  {
+    "error_hash": "9091e068d14d39ed",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "occurrences": 747,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769734617582,
+    "last_seen": 1769742731261
+  },
+  {
+    "error_hash": "903cdda2c466b00a",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "occurrences": 729,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769734617781,
+    "last_seen": 1769742731268
+  },
+  {
+    "error_hash": "d888b454f7e99b52",
+    "normalized_message": "[api] get /profiles ",
+    "occurrences": 209,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769734617435,
+    "last_seen": 1769748361338
+  },
+  {
+    "error_hash": "d4ebcca0f60f4968",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "occurrences": 99,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769734617564,
+    "last_seen": 1769748361446
+  },
+  {
+    "error_hash": "841716706c1a896a",
+    "normalized_message": "[api] get /profiles/<uuid> ",
+    "occurrences": 87,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769734571972,
+    "last_seen": 1769746912395
+  },
+  {
+    "error_hash": "d23bb7671e4c0a2d",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>",
+    "occurrences": 83,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769734617573,
+    "last_seen": 1769746912423
+  },
+  {
+    "error_hash": "acc979f0ed6c8a52",
+    "normalized_message": "api request: get /profiles/<uuid>/status",
+    "occurrences": 73,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748063548,
+    "last_seen": 1769748455847
+  },
+  {
+    "error_hash": "52e8aa9200b89003",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>",
+    "occurrences": 69,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769734751475,
+    "last_seen": 1769748063629
+  },
+  {
+    "error_hash": "685fa494276e5040",
+    "normalized_message": "[api] get /profiles/<uuid>/cookies ",
+    "occurrences": 67,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769734571994,
+    "last_seen": 1769746866350
+  },
+  {
+    "error_hash": "883efa9d2400b1b6",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "occurrences": 63,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769734617709,
+    "last_seen": 1769746856883
+  },
+  {
+    "error_hash": "2b11f550899182b5",
+    "normalized_message": "gui logger initialized",
+    "occurrences": 62,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769734617398,
+    "last_seen": 1769748361296
+  },
+  {
+    "error_hash": "06c505edf1ff4102",
+    "normalized_message": "api request: post /gui-logs/batch",
+    "occurrences": 41,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748049093,
+    "last_seen": 1769748455827
+  },
+  {
+    "error_hash": "d6483a8fb746abf2",
+    "normalized_message": "[api] get /anti-detection/policies ",
+    "occurrences": 40,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769734571979,
+    "last_seen": 1769746677222
+  },
+  {
+    "error_hash": "87ef8ef451a54ff7",
+    "normalized_message": "[api] get /dns-resolvers ",
+    "occurrences": 39,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734579752,
+    "last_seen": 1769746878501
+  },
+  {
+    "error_hash": "6f023038875b6fc5",
+    "normalized_message": "[api] get /anti-detection/presets ",
+    "occurrences": 39,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769734571987,
+    "last_seen": 1769746664441
+  },
+  {
+    "error_hash": "a4f196829c2fa0b8",
+    "normalized_message": "[api] get /tls-profiles ",
+    "occurrences": 38,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769734572030,
+    "last_seen": 1769746878492
+  },
+  {
+    "error_hash": "21187a4405e19510",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/policies",
+    "occurrences": 38,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769734617590,
+    "last_seen": 1769746664459
+  },
+  {
+    "error_hash": "625bd5419ab6fad1",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/presets",
+    "occurrences": 38,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769734617684,
+    "last_seen": 1769746664451
+  },
+  {
+    "error_hash": "4deed472c9ef9f3d",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/dns-resolvers",
+    "occurrences": 37,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769734617771,
+    "last_seen": 1769746656834
+  },
+  {
+    "error_hash": "6ade1e3a0e7f5bb1",
+    "normalized_message": "[api] get /profiles/<uuid>/extension-packs ",
+    "occurrences": 35,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769734572015,
+    "last_seen": 1769746872670
+  },
+  {
+    "error_hash": "2b30e94394a590d3",
+    "normalized_message": "[api] get /extension-packs ",
+    "occurrences": 35,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769734572022,
+    "last_seen": 1769746866400
+  },
+  {
+    "error_hash": "459ff5ed3ca931db",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/tls-profiles",
+    "occurrences": 34,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769734617763,
+    "last_seen": 1769746628750
+  },
+  {
+    "error_hash": "ff80e822c7b9036c",
+    "normalized_message": "[api] get /health ",
+    "occurrences": 33,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769734751445,
+    "last_seen": 1769748060730
+  },
+  {
+    "error_hash": "088f17cddd33065c",
+    "normalized_message": "[api] get /profiles/<uuid>/bookmarks/folders ",
+    "occurrences": 33,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769734572008,
+    "last_seen": 1769746866366
+  },
+  {
+    "error_hash": "bfd8f7dc3bf2b269",
+    "normalized_message": "[api] get /profiles/<uuid>/bookmarks ",
+    "occurrences": 33,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769734572001,
+    "last_seen": 1769746866358
+  },
+  {
+    "error_hash": "d279beb0dba277fd",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/extension-packs",
+    "occurrences": 33,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769734617755,
+    "last_seen": 1769746659432
+  },
+  {
+    "error_hash": "cef2a8471489f66a",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/extension-packs",
+    "occurrences": 32,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769734617747,
+    "last_seen": 1769746866410
+  },
+  {
+    "error_hash": "541a0bf50c10ec9f",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks",
+    "occurrences": 32,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769734617723,
+    "last_seen": 1769746866383
+  },
+  {
+    "error_hash": "d67cebf0cc040132",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks/folders",
+    "occurrences": 32,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769734617731,
+    "last_seen": 1769746866374
+  },
+  {
+    "error_hash": "2ffa0a1f9ab9a1ac",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"gui logger initialized\",\n      \"url\": \"http://localhost:<n>/profiles/<uuid>\",\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.<n>\"\n    },\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /profiles \",\n      \"url\": \"http://localhost:<n>",
+    "occurrences": 29,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769735386305,
+    "last_seen": 1769744428662
+  },
+  {
+    "error_hash": "2d53d01211d1add9",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/health",
+    "occurrences": 26,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769734751467,
+    "last_seen": 1769748049454
+  },
+  {
+    "error_hash": "0bbf14847d751ca7",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /extension-packs \",\n      \"url\": \"http://localhost:<n>/profiles/<uuid>\",\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.<n>\"\n    },\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /tls-profiles \",\n      \"url\": \"http://loca",
+    "occurrences": 25,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769735387215,
+    "last_seen": 1769742639851
+  },
+  {
+    "error_hash": "d47c6d33b2111333",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] post /gui-logs/batch {\\\\n  \\\\\\\"logs\\\\\\\": [\\\\n    {\\\\n      \\\\\\\"level\\\\\\\": \\\\\\\"error\\\\\\\",\\\\n      \\\\\\\"source\\\\\\\": \\\\\\\"network\\\\\\\",\\\\n      \\\\\\\"message\\\\\\\": \\\\\\\"xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks\\\\\\\",\\\\n      \\\\\\\"",
+    "occurrences": 24,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769735399472,
+    "last_seen": 1769742653359
+  },
+  {
+    "error_hash": "db1fb4f7af7ca317",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"error\\\",\\n      \\\"source\\\": \\\"network\\\",\\n      \\\"message\\\": \\\"xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks\\\",\\n      \\\"url\\\": \\\"http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks\\\",\\n      \\\"details\\\": {\\n        \\\"initiatortype\\\": \\\"xmlhttprequest\\\",\\n        \\\"duration\\\": <n>,\\n    ",
+    "occurrences": 24,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769735395601,
+    "last_seen": 1769742648351
+  },
+  {
+    "error_hash": "aa4d9976ed92daf0",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"error\",\n      \"source\": \"network\",\n      \"message\": \"xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks\",\n      \"url\": \"http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks\",\n      \"details\": {\n        \"initiatortype\": \"xmlhttprequest\",\n        \"duration\": <n>,\n        \"transfersize\": <n>,\n        \"decodedbodysize\": <n>,\n        \"starttime\": <n>,\n        \"failed\": true\n      },\n      \"user_agent\": \"mozilla/<n>.<n>",
+    "occurrences": 24,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769735390600,
+    "last_seen": 1769742643350
+  },
+  {
+    "error_hash": "b30617690cbb6447",
+    "normalized_message": "api request: get /profiles",
+    "occurrences": 18,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748044607,
+    "last_seen": 1769748361326
+  },
+  {
+    "error_hash": "af507622af03c040",
+    "normalized_message": "memory monitoring started. current usage: <n>.<n>%",
+    "occurrences": 13,
+    "category": "memory",
+    "severity": "low",
+    "first_seen": 1769745505526,
+    "last_seen": 1769748361285
+  },
+  {
+    "error_hash": "83da5342794b2326",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /profiles/<uuid>/status \",\n      \"url\": \"http://localhost:<n>/profiles\",\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.<n>\"\n    },\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /profiles/<uuid>/status \",\n      \"url\": \"h",
+    "occurrences": 13,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734754878,
+    "last_seen": 1769746725943
+  },
+  {
+    "error_hash": "5ae4c105842bc54f",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] post /gui-logs/batch {\\\\n  \\\\\\\"logs\\\\\\\": [\\\\n    {\\\\n      \\\\\\\"level\\\\\\\": \\\\\\\"info\\\\\\\",\\\\n      \\\\\\\"source\\\\\\\": \\\\\\\"console\\\\\\\",\\\\n      \\\\\\\"message\\\\\\\": \\\\\\\"[api] get /profiles/<uuid>/status \\\\\\\",\\\\n      \\\\\\\"url\\\\\\\": \\\\\\\"http://localhost:<n>/pr",
+    "occurrences": 12,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734757174,
+    "last_seen": 1769746728678
+  },
+  {
+    "error_hash": "1a476b589b8bbda0",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] get /profiles/<uuid>/status \\\",\\n      \\\"url\\\": \\\"http://localhost:<n>/profiles\\\",\\n      \\\"user_agent\\\": \\\"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>",
+    "occurrences": 12,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734755169,
+    "last_seen": 1769746726021
+  },
+  {
+    "error_hash": "cf480bb7bdeb3572",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"error\\\",\\n      \\\"source\\\": \\\"network\\\",\\n      \\\"message\\\": \\\"xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>\\\",\\n      \\\"url\\\": \\\"http://localhost:<n>/api/v1/profiles/<uuid>\\\",\\n      \\\"details\\\": {\\n        \\\"initiatortype\\\": \\\"xmlhttprequest\\\",\\n        \\\"duration\\\": <n>,\\n        \\\"transfersize\\\"",
+    "occurrences": 11,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734667421,
+    "last_seen": 1769739121338
+  },
+  {
+    "error_hash": "6d672fbc59689e33",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"error\",\n      \"source\": \"network\",\n      \"message\": \"xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>\",\n      \"url\": \"http://localhost:<n>/api/v1/profiles/<uuid>\",\n      \"details\": {\n        \"initiatortype\": \"xmlhttprequest\",\n        \"duration\": <n>,\n        \"transfersize\": <n>,\n        \"decodedbodysize\": <n>,\n        \"starttime\": <n>,\n        \"failed\": true\n      },\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>",
+    "occurrences": 11,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734662360,
+    "last_seen": 1769739116315
+  },
+  {
+    "error_hash": "fb17618da496032d",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] post /gui-logs/batch {\\\\n  \\\\\\\"logs\\\\\\\": [\\\\n    {\\\\n      \\\\\\\"level\\\\\\\": \\\\\\\"error\\\\\\\",\\\\n      \\\\\\\"source\\\\\\\": \\\\\\\"network\\\\\\\",\\\\n      \\\\\\\"message\\\\\\\": \\\\\\\"xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>\\\\\\\",\\\\n      \\\\\\\"url\\\\\\\": \\",
+    "occurrences": 10,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734672603,
+    "last_seen": 1769739126372
+  },
+  {
+    "error_hash": "f8a99a6312c07087",
+    "normalized_message": "[api] post /profiles/<uuid>/start {}",
+    "occurrences": 8,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769735322127,
+    "last_seen": 1769748098109
+  },
+  {
+    "error_hash": "a6216ec8d4421ce1",
+    "normalized_message": "[api] post /profiles/<uuid>/test-fingerprint?test_url=https%3a%2f%2fbrowserleaks.com%2fjavascript ",
+    "occurrences": 8,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769739136666,
+    "last_seen": 1769746917366
+  },
+  {
+    "error_hash": "d8a1927a08db828d",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] post /gui-logs/batch {\\\\n  \\\\\\\"logs\\\\\\\": [\\\\n    {\\\\n      \\\\\\\"level\\\\\\\": \\\\\\\"info\\\\\\\",\\\\n      \\\\\\\"source\\\\\\\": \\\\\\\"console\\\\\\\",\\\\n      \\\\\\\"message\\\\\\\": \\\\\\\"gui logger initialized\\\\\\\",\\\\n      \\\\\\\"url\\\\\\\": \\\\\\\"http://localhost:<n>/\\\\\\\",\\\\n      ",
+    "occurrences": 7,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769735271250,
+    "last_seen": 1769743828307
+  },
+  {
+    "error_hash": "189aac44b534dfd4",
+    "normalized_message": "[api] get /audit ",
+    "occurrences": 6,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769734858706,
+    "last_seen": 1769748361399
+  },
+  {
+    "error_hash": "21e043032c399f3a",
+    "normalized_message": "[api] get /logs ",
+    "occurrences": 6,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769734858697,
+    "last_seen": 1769748361368
+  },
+  {
+    "error_hash": "909848f8fb353f02",
+    "normalized_message": "[api] get /runs ",
+    "occurrences": 6,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769734858717,
+    "last_seen": 1769748361355
+  },
+  {
+    "error_hash": "cf5d8ac54d891325",
+    "normalized_message": "[api] post /profiles/<uuid>/stop ",
+    "occurrences": 6,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769735367687,
+    "last_seen": 1769748069119
+  },
+  {
+    "error_hash": "bdfef261dc5289d6",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"memory\",\n      \"message\": \"memory monitoring started. current usage: <n>.<n>%\",\n      \"url\": \"http://localhost:<n>/\",\n      \"details\": {\n        \"status\": \"initialized\",\n        \"usedheap\": \"<n>.<n> mb\",\n        \"totalheap\": \"<n>.<n> mb\",\n        \"heaplimit\": \"<n>.<n> gb\",\n        \"usagepercent\": \"<n>.<n>%\"\n      },\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtm",
+    "occurrences": 6,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769745510465,
+    "last_seen": 1769748049443
+  },
+  {
+    "error_hash": "4c4dfd4ebcc1fcf7",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/test-fingerprint?test_url=https%3a%2f%2fbrowserleaks.com%2fjavascript",
+    "occurrences": 6,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769739147350,
+    "last_seen": 1769746927378
+  },
+  {
+    "error_hash": "2837d31d61623769",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/start",
+    "occurrences": 6,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769735325626,
+    "last_seen": 1769746731063
+  },
+  {
+    "error_hash": "6007762d1b4d8271",
+    "normalized_message": "failed to update profile: request failed with status code <n>",
+    "occurrences": 6,
+    "category": "runtime",
+    "severity": "high",
+    "first_seen": 1769745615675,
+    "last_seen": 1769745693080
+  },
+  {
+    "error_hash": "9d6da081a81bf2c8",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"gui logger initialized\\\",\\n      \\\"url\\\": \\\"http://localhost:<n>/\\\",\\n      \\\"user_agent\\\": \\\"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.<n>\\\"\\n    },\\n",
+    "occurrences": 6,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769735266924,
+    "last_seen": 1769745501356
+  },
+  {
+    "error_hash": "901430649877e4fa",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"gui logger initialized\",\n      \"url\": \"http://localhost:<n>/\",\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.<n>\"\n    },\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /profiles \",\n      \"url\": \"http://localhost:<n>/\",\n      \"user",
+    "occurrences": 6,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769735261917,
+    "last_seen": 1769745499973
+  },
+  {
+    "error_hash": "28714a1b4d41ae5a",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/runs?limit=<n>",
+    "occurrences": 5,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769734858764,
+    "last_seen": 1769748365933
+  },
+  {
+    "error_hash": "13be75fa172f7e28",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/audit?limit=<n>",
+    "occurrences": 5,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769734858755,
+    "last_seen": 1769748365915
+  },
+  {
+    "error_hash": "30d6c66e316589bc",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/logs?limit=<n>",
+    "occurrences": 5,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769734858744,
+    "last_seen": 1769748365897
+  },
+  {
+    "error_hash": "d35ef30dc905f093",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/stop",
+    "occurrences": 5,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769735368174,
+    "last_seen": 1769748069228
+  },
+  {
+    "error_hash": "b87fa55b26cab55d",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] post /gui-logs/batch {\\\\n  \\\\\\\"logs\\\\\\\": [\\\\n    {\\\\n      \\\\\\\"level\\\\\\\": \\\\\\\"info\\\\\\\",\\\\n      \\\\\\\"source\\\\\\\": \\\\\\\"memory\\\\\\\",\\\\n      \\\\\\\"message\\\\\\\": \\\\\\\"memory monitoring started. current usage: <n>.<n>%\\\\\\\",\\\\n      \\\\\\\"url\\\\\\\": \\\\\\\"http://l",
+    "occurrences": 5,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769745620644,
+    "last_seen": 1769746927358
+  },
+  {
+    "error_hash": "cab1933d5e91eaca",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/auth/register",
+    "occurrences": 5,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769735500168,
+    "last_seen": 1769746567072
+  },
+  {
+    "error_hash": "c7cbbd540e922741",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"gui logger initialized\",\n      \"url\": \"http://localhost:<n>/profiles\",\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.<n>\"\n    },\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /profiles \",\n      \"url\": \"http://localhost:<n>/profil",
+    "occurrences": 5,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769735314138,
+    "last_seen": 1769745497219
+  },
+  {
+    "error_hash": "a6be586d3c37da2e",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"gui logger initialized\\\",\\n      \\\"url\\\": \\\"http://localhost:<n>/\\\",\\n      \\\"user_agent\\\": \\\"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) super-browser-gui/<n>.<n>.<n> chrome/<n>.<n>.<n>.<n> electron/<n>.<n>",
+    "occurrences": 5,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769735266926,
+    "last_seen": 1769743823307
+  },
+  {
+    "error_hash": "059202603c2704ca",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"gui logger initialized\",\n      \"url\": \"http://localhost:<n>/\",\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) super-browser-gui/<n>.<n>.<n> chrome/<n>.<n>.<n>.<n> electron/<n>.<n>.<n> safari/<n>.<n>\"\n    },\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /profiles \",\n      \"url\": \"http",
+    "occurrences": 5,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769735261925,
+    "last_seen": 1769743822468
+  },
+  {
+    "error_hash": "02270c7ca85cff66",
+    "normalized_message": "[api] put /profiles/<uuid> {\n  \"name\": \"profile <n>\",\n  \"group_name\": \"test-group\",\n  \"tags\": [\n    \"tag1\",\n    \"tag2\"\n  ],\n  \"config\": {\n    \"operating_system\": \"win10\",\n    \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n>\",\n    \"locale\": \"de-de\",\n    \"timezone_id\": \"america/argentina/buenos_aires\",\n    \"viewport\": {\n      \"width\": <n>,\n      \"height\": <n>,\n      \"devicepixelratio\": <n>\n    },\n    \"navi",
+    "occurrences": 5,
+    "category": "validation",
+    "severity": "low",
+    "first_seen": 1769739026179,
+    "last_seen": 1769739110731
+  },
+  {
+    "error_hash": "f85272e0983274f2",
+    "normalized_message": "[api] get /gui-logs/summary ",
+    "occurrences": 4,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769745570724,
+    "last_seen": 1769748361411
+  },
+  {
+    "error_hash": "28e5bc22cb000951",
+    "normalized_message": "[api] get /gui-logs ",
+    "occurrences": 4,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769745570709,
+    "last_seen": 1769748361386
+  },
+  {
+    "error_hash": "0e4869ccdc19fc63",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"memory\\\",\\n      \\\"message\\\": \\\"memory monitoring started. current usage: <n>.<n>%\\\",\\n      \\\"url\\\": \\\"http://localhost:<n>/profiles/<uuid>\\\",\\n      \\\"details\\\": {\\n        \\\"status\\\": \\\"initialized\\\",\\n        \\\"usedheap\\\": \\\"<n>.<n> mb\\\",\\n        \\\"totalheap\\\": \\\"<n>.<n> mb\\\",\\n ",
+    "occurrences": 4,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769745615646,
+    "last_seen": 1769746922382
+  },
+  {
+    "error_hash": "914b51e745ed4538",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"memory\",\n      \"message\": \"memory monitoring started. current usage: <n>.<n>%\",\n      \"url\": \"http://localhost:<n>/profiles/<uuid>\",\n      \"details\": {\n        \"status\": \"initialized\",\n        \"usedheap\": \"<n>.<n> mb\",\n        \"totalheap\": \"<n>.<n> mb\",\n        \"heaplimit\": \"<n>.<n> gb\",\n        \"usagepercent\": \"<n>.<n>%\"\n      },\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebki",
+    "occurrences": 4,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769745610651,
+    "last_seen": 1769746917357
+  },
+  {
+    "error_hash": "2e28c6572e238102",
+    "normalized_message": "[api] put /profiles/<uuid> {\n  \"name\": \"profile <n>\",\n  \"group_name\": null,\n  \"tags\": [],\n  \"config\": {\n    \"operating_system\": \"android13\",\n    \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n>\",\n    \"locale\": \"fr-ca\",\n    \"timezone_id\": \"america/denver\",\n    \"viewport\": {\n      \"width\": <n>,\n      \"height\": <n>,\n      \"devicepixelratio\": <n>\n    },\n    \"navigator\": {\n      \"platform\": \"linux x86_64\",\n  ",
+    "occurrences": 4,
+    "category": "validation",
+    "severity": "low",
+    "first_seen": 1769746816808,
+    "last_seen": 1769746893329
+  },
+  {
+    "error_hash": "975df40fb248188f",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/dns-resolvers/presets",
+    "occurrences": 4,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769735518791,
+    "last_seen": 1769746656843
+  },
+  {
+    "error_hash": "85d2bf185c613e24",
+    "normalized_message": "[api] get /dns-resolvers/presets ",
+    "occurrences": 4,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769735518775,
+    "last_seen": 1769746656816
+  },
+  {
+    "error_hash": "1fce37da190ea29a",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"error\\\",\\n      \\\"source\\\": \\\"network\\\",\\n      \\\"message\\\": \\\"xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running\\\",\\n      \\\"url\\\": \\\"http://localhost:<n>/api/v1/profiles?limit=<n>&status=running\\\",\\n      \\\"details\\\": {\\n        \\\"initiatortype\\\": \\\"xmlhttprequest\\\",\\n        \\\"durati",
+    "occurrences": 4,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769745513014,
+    "last_seen": 1769746557070
+  },
+  {
+    "error_hash": "22b7cc57c5d9de94",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"error\",\n      \"source\": \"network\",\n      \"message\": \"xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running\",\n      \"url\": \"http://localhost:<n>/api/v1/profiles?limit=<n>&status=running\",\n      \"details\": {\n        \"initiatortype\": \"xmlhttprequest\",\n        \"duration\": <n>,\n        \"transfersize\": <n>,\n        \"decodedbodysize\": <n>,\n        \"starttime\": <n>,\n        \"failed\": true\n      },\n      \"user_agent\": ",
+    "occurrences": 4,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769745512989,
+    "last_seen": 1769746552073
+  },
+  {
+    "error_hash": "6d483ec36a10d3bf",
+    "normalized_message": "[api] put /profiles/<uuid> {\n  \"name\": \"profile <n>\",\n  \"group_name\": null,\n  \"tags\": [],\n  \"config\": {\n    \"operating_system\": \"macos14\",\n    \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n>\",\n    \"locale\": \"en-gb\",\n    \"viewport\": {\n      \"width\": <n>,\n      \"height\": <n>,\n      \"devicepixelratio\": <n>\n    },\n    \"navigator\": {\n      \"platform\": \"linux x86_64\",\n      \"hardware_concurrency\": <n>,\n      ",
+    "occurrences": 4,
+    "category": "validation",
+    "severity": "low",
+    "first_seen": 1769745640657,
+    "last_seen": 1769745693073
+  },
+  {
+    "error_hash": "dfac928bb41adf39",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] post /gui-logs/batch {\\\\n  \\\\\\\"logs\\\\\\\": [\\\\n    {\\\\n      \\\\\\\"level\\\\\\\": \\\\\\\"info\\\\\\\",\\\\n      \\\\\\\"source\\\\\\\": \\\\\\\"console\\\\\\\",\\\\n      \\\\\\\"message\\\\\\\": \\\\\\\"gui logger initialized\\\\\\\",\\\\n      \\\\\\\"url\\\\\\\": \\\\\\\"http://localhost:<n>/profiles/<uuid",
+    "occurrences": 4,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769744055279,
+    "last_seen": 1769744438662
+  },
+  {
+    "error_hash": "60ee48727ac743de",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"gui logger initialized\\\",\\n      \\\"url\\\": \\\"http://localhost:<n>/profiles/<uuid>\\\",\\n      \\\"user_agent\\\": \\\"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.",
+    "occurrences": 4,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769744050280,
+    "last_seen": 1769744433662
+  },
+  {
+    "error_hash": "6769955a896479cc",
+    "normalized_message": "⚠️ react router future flag warning: relative route resolution within splat routes is changing in v7. you can use the `v7_relativesplatpath` future flag to opt-in early. for more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.",
+    "occurrences": 4,
+    "category": "network",
+    "severity": "medium",
+    "first_seen": 1769734617420,
+    "last_seen": 1769734878842
+  },
+  {
+    "error_hash": "620b64f38af5db5a",
+    "normalized_message": "⚠️ react router future flag warning: react router will begin wrapping state updates in `react.starttransition` in v7. you can use the `v7_starttransition` future flag to opt-in early. for more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.",
+    "occurrences": 4,
+    "category": "network",
+    "severity": "medium",
+    "first_seen": 1769734617410,
+    "last_seen": 1769734878833
+  },
+  {
+    "error_hash": "67d5ceeaef7f62cd",
+    "normalized_message": "api request: get /health",
+    "occurrences": 3,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748044631,
+    "last_seen": 1769748060719
+  },
+  {
+    "error_hash": "738d0fde518abce7",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/proxies",
+    "occurrences": 3,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769738700033,
+    "last_seen": 1769746687821
+  },
+  {
+    "error_hash": "4d6419ef2029082b",
+    "normalized_message": "[api] get /proxies ",
+    "occurrences": 3,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769738700023,
+    "last_seen": 1769746687812
+  },
+  {
+    "error_hash": "bcc3d35e9e44d21a",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] post /gui-logs/batch {\\\\n  \\\\\\\"logs\\\\\\\": [\\\\n    {\\\\n      \\\\\\\"level\\\\\\\": \\\\\\\"error\\\\\\\",\\\\n      \\\\\\\"source\\\\\\\": \\\\\\\"network\\\\\\\",\\\\n      \\\\\\\"message\\\\\\\": \\\\\\\"xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running\\\\\\\",\\\\n  ",
+    "occurrences": 3,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769745525455,
+    "last_seen": 1769746562061
+  },
+  {
+    "error_hash": "962a5f0ed3100f66",
+    "normalized_message": "warning: encountered two children with the same key, `%s`. keys should be unique so that components maintain their identity across updates. non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s asia/shanghai \n    at div\n    at div\n    at http://localhost:<n>/src/components/ui/select.tsx:<n>:<n>\n    at div\n    at select (http://localhost:<n>/src/components/ui/select.tsx:<n>:<n>)\n    at div\n    at div\n    at _c9 (ht",
+    "occurrences": 3,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769738951274,
+    "last_seen": 1769739021110
+  },
+  {
+    "error_hash": "fa234d6fa528dd9d",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"error\",\n      \"source\": \"network\",\n      \"message\": \"xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/presets\",\n      \"url\": \"http://localhost:<n>/api/v1/anti-detection/presets\",\n      \"details\": {\n        \"initiatortype\": \"xmlhttprequest\",\n        \"duration\": <n>,\n        \"transfersize\": <n>,\n        \"decodedbodysize\": <n>,\n        \"starttime\": <n>,\n        \"failed\": true\n      },\n      \"user_agent\": \"mozilla/<n>.<n> (wind",
+    "occurrences": 3,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734622250,
+    "last_seen": 1769738715471
+  },
+  {
+    "error_hash": "283d3d8a41dd3a36",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /profiles/<uuid>/bookmarks/folders \",\n      \"url\": \"http://localhost:<n>/profiles/<uuid>\",\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.<n>\"\n    },\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /profiles/<uuid>/extensi",
+    "occurrences": 3,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734617739,
+    "last_seen": 1769734791168
+  },
+  {
+    "error_hash": "ea769fb4fc4d85d2",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"gui logger initialized\",\n      \"url\": \"http://localhost:<n>/profiles/<uuid>\",\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.<n>\"\n    },\n    {\n      \"level\": \"warn\",\n      \"source\": \"console\",\n      \"message\": \"⚠️ react router future flag warning: react router will be",
+    "occurrences": 3,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734617556,
+    "last_seen": 1769734790980
+  },
+  {
+    "error_hash": "06881ec743ca456d",
+    "normalized_message": "user action: click on gui logs",
+    "occurrences": 2,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748365951,
+    "last_seen": 1769748395900
+  },
+  {
+    "error_hash": "0428c2e03ead5587",
+    "normalized_message": "api request: get /gui-logs/summary",
+    "occurrences": 2,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748231897,
+    "last_seen": 1769748361398
+  },
+  {
+    "error_hash": "74ce68b54006c76d",
+    "normalized_message": "api request: get /audit",
+    "occurrences": 2,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748231833,
+    "last_seen": 1769748361387
+  },
+  {
+    "error_hash": "aa3992850a242e3e",
+    "normalized_message": "api request: get /gui-logs",
+    "occurrences": 2,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748231876,
+    "last_seen": 1769748361367
+  },
+  {
+    "error_hash": "0f4642b0a6c4abae",
+    "normalized_message": "api request: get /runs",
+    "occurrences": 2,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748231855,
+    "last_seen": 1769748361331
+  },
+  {
+    "error_hash": "bd35b4b7247733cd",
+    "normalized_message": "api request: post /profiles/<uuid>/start",
+    "occurrences": 2,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748086006,
+    "last_seen": 1769748098099
+  },
+  {
+    "error_hash": "3a3be5dd7fcd3a24",
+    "normalized_message": "slow api: get /profiles/<uuid>/status - 3675ms",
+    "occurrences": 2,
+    "category": "unknown",
+    "severity": "medium",
+    "first_seen": 1769748086025,
+    "last_seen": 1769748086063
+  },
+  {
+    "error_hash": "757caa7b26a437ea",
+    "normalized_message": "slow api: get /profiles/<uuid>/status - 3673ms",
+    "occurrences": 2,
+    "category": "unknown",
+    "severity": "medium",
+    "first_seen": 1769748086035,
+    "last_seen": 1769748086044
+  },
+  {
+    "error_hash": "4d7e12982c7ec68e",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /profiles/<uuid>/status \",\n      \"url\": \"http://localhost:<n>/profiles\",\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.<n>\",\n      \"correlation_id\": \"ml0eaicb-qcpckycbf\"\n    },\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api reque",
+    "occurrences": 2,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748064198,
+    "last_seen": 1769748065574
+  },
+  {
+    "error_hash": "067b6d8fe5f353d4",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"error\",\n      \"source\": \"crash\",\n      \"message\": \"possible crash/abnormal termination detected. previous page: http://localhost:<n>/profiles/<uuid>\",\n      \"url\": \"http://localhost:<n>/profiles/<uuid>\",\n      \"details\": {\n        \"previouspage\": \"http://localhost:<n>/profiles/<uuid>\",\n        \"lastknownmemory\": {\n          \"used\": \"<n>.<n> mb\",\n          \"total\": \"<n>.<n> mb\",\n          \"limit\": \"<n>.<n> gb\",\n          \"usagepercent",
+    "occurrences": 2,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769745716728,
+    "last_seen": 1769746912377
+  },
+  {
+    "error_hash": "fdd08dfa0372bebb",
+    "normalized_message": "possible crash/abnormal termination detected. previous page: http://localhost:<n>/profiles/<uuid>",
+    "occurrences": 2,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769745711713,
+    "last_seen": 1769746907659
+  },
+  {
+    "error_hash": "fc4b535add9e2628",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/os-helper/actions?limit=<n>",
+    "occurrences": 2,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769745571677,
+    "last_seen": 1769746628740
+  },
+  {
+    "error_hash": "122bd285d7b95997",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/native-shim/endpoints",
+    "occurrences": 2,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769745571660,
+    "last_seen": 1769746628731
+  },
+  {
+    "error_hash": "39070cc0b0d9690b",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/os-helper/adapters",
+    "occurrences": 2,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769745571668,
+    "last_seen": 1769746628721
+  },
+  {
+    "error_hash": "725dcbd674b75e48",
+    "normalized_message": "[api] get /os-helper/actions ",
+    "occurrences": 2,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769745570689,
+    "last_seen": 1769746625233
+  },
+  {
+    "error_hash": "37c02699bf270f77",
+    "normalized_message": "[api] get /os-helper/adapters ",
+    "occurrences": 2,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769745570679,
+    "last_seen": 1769746625221
+  },
+  {
+    "error_hash": "aee95c50f93e5ca9",
+    "normalized_message": "[api] get /os-helper/status ",
+    "occurrences": 2,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769745570664,
+    "last_seen": 1769746625210
+  },
+  {
+    "error_hash": "54353fa01d957c67",
+    "normalized_message": "[api] get /native-shim/endpoints ",
+    "occurrences": 2,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769745570653,
+    "last_seen": 1769746625197
+  },
+  {
+    "error_hash": "275506cca18b0de1",
+    "normalized_message": "[api] get /native-shim/status ",
+    "occurrences": 2,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769745570795,
+    "last_seen": 1769746625186
+  },
+  {
+    "error_hash": "049e9fa89e9ed698",
+    "normalized_message": "[api] put /profiles/<uuid> {\n  \"name\": \"profile <n>\",\n  \"group_name\": null,\n  \"tags\": [],\n  \"config\": {\n    \"operating_system\": \"macos14\",\n    \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n>\",\n    \"locale\": \"de-de\",\n    \"viewport\": {\n      \"width\": <n>,\n      \"height\": <n>,\n      \"devicepixelratio\": <n>\n    },\n    \"navigator\": {\n      \"platform\": \"linux x86_64\",\n      \"hardware_concurrency\": <n>,\n      ",
+    "occurrences": 2,
+    "category": "validation",
+    "severity": "low",
+    "first_seen": 1769745615665,
+    "last_seen": 1769745625657
+  },
+  {
+    "error_hash": "d073009b4f0a57d3",
+    "normalized_message": "[vite] failed to connect to websocket.\nyour current setup:\n  (browser) localhost:<n>/ <--[http]--> localhost:<n>/ (server)\n  (browser) localhost:<n>/ <--[websocket (failing)]--> localhost:<n>/ (server)\ncheck out your vite / network configuration and https://vite.dev/config/server-options.html#server-hmr .",
+    "occurrences": 2,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769745497238,
+    "last_seen": 1769745500020
+  },
+  {
+    "error_hash": "516fc0299a4d8c4f",
+    "normalized_message": "[api] put /profiles/<uuid> {\n  \"name\": \"profile <n>\",\n  \"group_name\": null,\n  \"tags\": [],\n  \"config\": {\n    \"operating_system\": \"android14\",\n    \"user_agent\": \"mozilla/<n>.<n> (macintosh; intel mac os x 10_15_7) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n>\",\n    \"locale\": \"en-us\",\n    \"timezone_id\": \"america/denver\",\n    \"viewport\": {\n      \"width\": <n>,\n      \"height\": <n>,\n      \"devicepixelratio\": <n>\n    },\n    \"navigator\": {\n      \"platform\": \"iphone\",\n     ",
+    "occurrences": 2,
+    "category": "validation",
+    "severity": "low",
+    "first_seen": 1769744095319,
+    "last_seen": 1769744176659
+  },
+  {
+    "error_hash": "f9ec565200f4e138",
+    "normalized_message": "[api] put /profiles/<uuid> {\n  \"name\": \"profile <n>\",\n  \"group_name\": null,\n  \"tags\": [],\n  \"config\": {\n    \"operating_system\": \"win10\",\n    \"locale\": \"en-us\",\n    \"viewport\": {\n      \"width\": <n>,\n      \"height\": <n>,\n      \"devicepixelratio\": <n>\n    },\n    \"navigator\": {\n      \"platform\": \"win32\",\n      \"hardware_concurrency\": <n>,\n      \"device_memory\": <n>,\n      \"do_not_track\": false,\n      \"languages\": [\n        \"en-us\",\n        \"en\"\n      ]\n    },\n    \"geolocation\": {\n      \"enabled\": fa",
+    "occurrences": 2,
+    "category": "validation",
+    "severity": "low",
+    "first_seen": 1769734652754,
+    "last_seen": 1769740699920
+  },
+  {
+    "error_hash": "30a6ad40bca02bd0",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /profiles/<uuid>/bookmarks \",\n      \"url\": \"http://localhost:<n>/profiles/<uuid>\",\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.<n>\"\n    },\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /profiles/<uuid>/bookmarks/folde",
+    "occurrences": 2,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769736834347,
+    "last_seen": 1769738710251
+  },
+  {
+    "error_hash": "490f3305345ed4b3",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"error\\\",\\n      \\\"source\\\": \\\"network\\\",\\n      \\\"message\\\": \\\"xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status\\\",\\n      \\\"url\\\": \\\"http://localhost:<n>/api/v1/profiles/<uuid>/status\\\",\\n      \\\"details\\\": {\\n        \\\"initiatortype\\\": \\\"xmlhttprequest\\\",\\n        \\\"duration\\\": <n>,\\n        \\\"",
+    "occurrences": 2,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734571963,
+    "last_seen": 1769735383664
+  },
+  {
+    "error_hash": "496b7288b9ddc061",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"error\",\n      \"source\": \"network\",\n      \"message\": \"xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status\",\n      \"url\": \"http://localhost:<n>/api/v1/profiles/<uuid>/status\",\n      \"details\": {\n        \"initiatortype\": \"xmlhttprequest\",\n        \"duration\": <n>,\n        \"transfersize\": <n>,\n        \"decodedbodysize\": <n>,\n        \"starttime\": <n>,\n        \"failed\": true\n      },\n      \"user_agent\": \"mozilla/<n>.<n> (wind",
+    "occurrences": 2,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769735371872,
+    "last_seen": 1769735376183
+  },
+  {
+    "error_hash": "b897403d29021ae8",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/browser-logs/run/<uuid>?limit=<n>",
+    "occurrences": 2,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769734885341,
+    "last_seen": 1769734890344
+  },
+  {
+    "error_hash": "9a43e15541aa19d6",
+    "normalized_message": "[api] get /browser-logs/run/<uuid> ",
+    "occurrences": 2,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769734885326,
+    "last_seen": 1769734890335
+  },
+  {
+    "error_hash": "d721e0303f252318",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] post /gui-logs/batch {\\\\n  \\\\\\\"logs\\\\\\\": [\\\\n    {\\\\n      \\\\\\\"level\\\\\\\": \\\\\\\"error\\\\\\\",\\\\n      \\\\\\\"source\\\\\\\": \\\\\\\"network\\\\\\\",\\\\n      \\\\\\\"message\\\\\\\": \\\\\\\"xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch\\\\\\\",\\\\n      \\\\\\\"url\\\\\\\": \\\\",
+    "occurrences": 2,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734637245,
+    "last_seen": 1769734810732
+  },
+  {
+    "error_hash": "29e90bfdd2cb161d",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"error\\\",\\n      \\\"source\\\": \\\"network\\\",\\n      \\\"message\\\": \\\"xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch\\\",\\n      \\\"url\\\": \\\"http://localhost:<n>/api/v1/gui-logs/batch\\\",\\n      \\\"details\\\": {\\n        \\\"initiatortype\\\": \\\"xmlhttprequest\\\",\\n        \\\"duration\\\": <n>,\\n        \\\"transfersize\\\": ",
+    "occurrences": 2,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734632253,
+    "last_seen": 1769734805726
+  },
+  {
+    "error_hash": "f74921e169723832",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"error\",\n      \"source\": \"network\",\n      \"message\": \"xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch\",\n      \"url\": \"http://localhost:<n>/api/v1/gui-logs/batch\",\n      \"details\": {\n        \"initiatortype\": \"xmlhttprequest\",\n        \"duration\": <n>,\n        \"transfersize\": <n>,\n        \"decodedbodysize\": <n>,\n        \"starttime\": <n>,\n        \"failed\": true\n      },\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; ",
+    "occurrences": 2,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734627242,
+    "last_seen": 1769734800725
+  },
+  {
+    "error_hash": "7af4819ed939762f",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0ehaqh-edighyl1w-ml0eiwmc-v9i6agdq0\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0ehaqh-edighyl1w-ml0eiwmc-v9i6agdq0\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748455838,
+    "last_seen": 1769748455838
+  },
+  {
+    "error_hash": "7686467e6bc1f10a",
+    "normalized_message": "slow api: post /gui-logs/batch - 2617ms",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "medium",
+    "first_seen": 1769748446313,
+    "last_seen": 1769748446313
+  },
+  {
+    "error_hash": "f32ed1f41f831f5a",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0ehaqh-edighyl1w-ml0eisr8-vok64s0ue\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0ehaqh-edighyl1w-ml0eisr8-vok64s0ue\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748446284,
+    "last_seen": 1769748446284
+  },
+  {
+    "error_hash": "c151f2f8b733c5d8",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0ehaqh-edighyl1w-ml0eiowo-h9q26qr1o\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0ehaqh-edighyl1w-ml0eiowo-h9q26qr1o\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748438440,
+    "last_seen": 1769748438440
+  },
+  {
+    "error_hash": "66e3f9af9c9c23ac",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0ehaqh-edighyl1w-ml0eil19-jxv1yym7a\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0ehaqh-edighyl1w-ml0eil19-jxv1yym7a\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748432243,
+    "last_seen": 1769748432243
+  },
+  {
+    "error_hash": "688225f024e8e788",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0ehaqh-edighyl1w-ml0eih6j-dzjzzto9h\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0ehaqh-edighyl1w-ml0eih6j-dzjzzto9h\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748426532,
+    "last_seen": 1769748426532
+  },
+  {
+    "error_hash": "49e7480273405885",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0ehaqh-edighyl1w-ml0eidbi-065imdhvn\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0ehaqh-edighyl1w-ml0eidbi-065imdhvn\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748421203,
+    "last_seen": 1769748421203
+  },
+  {
+    "error_hash": "14d4681911d78fee",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0ehaqh-edighyl1w-ml0ei9gn-mps78o9g2\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0ehaqh-edighyl1w-ml0ei9gn-mps78o9g2\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748416054,
+    "last_seen": 1769748416054
+  },
+  {
+    "error_hash": "4531e1f618249cf0",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0ehaqh-edighyl1w-ml0ei5lq-7w9j3cmm9\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0ehaqh-edighyl1w-ml0ei5lq-7w9j3cmm9\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748410964,
+    "last_seen": 1769748410964
+  },
+  {
+    "error_hash": "ed619e777776e745",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0ehaqh-edighyl1w-ml0ei1qu-p2l82avtu\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0ehaqh-edighyl1w-ml0ei1qu-p2l82avtu\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748405927,
+    "last_seen": 1769748405927
+  },
+  {
+    "error_hash": "19daf47fa013062f",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0ehaqh-edighyl1w-ml0ehxvx-9nk8n0xk3\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0ehaqh-edighyl1w-ml0ehxvx-9nk8n0xk3\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748400900,
+    "last_seen": 1769748400900
+  },
+  {
+    "error_hash": "014fb5228c2ce3b6",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0ehaqh-edighyl1w-ml0ehu12-ih4xk5gnz\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0ehaqh-edighyl1w-ml0ehu12-ih4xk5gnz\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748395890,
+    "last_seen": 1769748395890
+  },
+  {
+    "error_hash": "8529e9d26b33db68",
+    "normalized_message": "user action: click on browser logs",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748390896,
+    "last_seen": 1769748390896
+  },
+  {
+    "error_hash": "d25dcf3defd478d6",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0ehaqh-edighyl1w-ml0ehq65-24qv4753q\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0ehaqh-edighyl1w-ml0ehq65-24qv4753q\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748390885,
+    "last_seen": 1769748390885
+  },
+  {
+    "error_hash": "b7070705233e6fff",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0ehaqh-edighyl1w-ml0ehmbf-afedfp30e\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0ehaqh-edighyl1w-ml0ehmbf-afedfp30e\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748385881,
+    "last_seen": 1769748385881
+  },
+  {
+    "error_hash": "61965748de95af8e",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0ehaqh-edighyl1w-ml0ehigj-9euzj26ig\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0ehaqh-edighyl1w-ml0ehigj-9euzj26ig\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748380881,
+    "last_seen": 1769748380881
+  },
+  {
+    "error_hash": "c727dea7c116d8dd",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0ehaqh-edighyl1w-ml0ehelh-rltya2ktq\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0ehaqh-edighyl1w-ml0ehelh-rltya2ktq\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"info\\\",\\\"source\\\":\\\"console\\\",\\\"message\\\":\\\"[api] get /profiles/<",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748375884,
+    "last_seen": 1769748375884
+  },
+  {
+    "error_hash": "d3c8354427120845",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /profiles/<uuid>/status \",\n      \"url\": \"http://localhost:<n>/logs\",\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.<n>\",\n      \"correlation_id\": \"ml0ehaqh-edighyl1w\"\n    },\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: ",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748370885,
+    "last_seen": 1769748370885
+  },
+  {
+    "error_hash": "3bdbb0043f237c4e",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: get /runs\",\n      \"url\": \"/runs\",\n      \"request_id\": \"ml0ehaqh-edighyl1w-ml0ehauy-2kqmo06qb\",\n      \"details\": {\n        \"method\": \"get\",\n        \"endpoint\": \"/runs\",\n        \"requestid\": \"ml0ehaqh-edighyl1w-ml0ehauy-2kqmo06qb\",\n        \"timestamp\": \"<n>-<n>-30t04:<n>:<n>.018z\"\n      },\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748365886,
+    "last_seen": 1769748365886
+  },
+  {
+    "error_hash": "6d6ef618f258c386",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"memory\",\n      \"message\": \"memory monitoring started. current usage: <n>.<n>%\",\n      \"url\": \"http://localhost:<n>/logs\",\n      \"details\": {\n        \"status\": \"initialized\",\n        \"usedheap\": \"<n>.<n> mb\",\n        \"totalheap\": \"<n>.<n> mb\",\n        \"heaplimit\": \"<n>.<n> gb\",\n        \"usagepercent\": \"<n>.<n>%\"\n      },\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748361435,
+    "last_seen": 1769748361435
+  },
+  {
+    "error_hash": "4973ae66e1572c78",
+    "normalized_message": "api request: get /logs",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748361356,
+    "last_seen": 1769748361356
+  },
+  {
+    "error_hash": "63e38fe9c036bf72",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"error\",\n      \"source\": \"crash\",\n      \"message\": \"possible crash/abnormal termination detected. previous page: http://localhost:<n>/\",\n      \"url\": \"http://localhost:<n>/logs\",\n      \"details\": {\n        \"previouspage\": \"http://localhost:<n>/\",\n        \"lastknownmemory\": {\n          \"used\": \"<n>.<n> gb\",\n          \"total\": \"<n>.<n> gb\",\n          \"limit\": \"<n>.<n> gb\",\n          \"usagepercent\": \"<n>.<n>%\"\n        },\n        \"recover",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748361315,
+    "last_seen": 1769748361315
+  },
+  {
+    "error_hash": "18187a8908dc9a98",
+    "normalized_message": "slow api: post /gui-logs/batch - 8400ms",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "medium",
+    "first_seen": 1769748098128,
+    "last_seen": 1769748098128
+  },
+  {
+    "error_hash": "336c3e11b6519020",
+    "normalized_message": "slow api: get /profiles/<uuid>/status - 7168ms",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "medium",
+    "first_seen": 1769748098118,
+    "last_seen": 1769748098118
+  },
+  {
+    "error_hash": "119f9fd02e2235a3",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0eaicb-qcpckycbf-ml0eb6vb-3am2ff8l2\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0eaicb-qcpckycbf-ml0eb6vb-3am2ff8l2\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748098090,
+    "last_seen": 1769748098090
+  },
+  {
+    "error_hash": "81e275c77ab1923a",
+    "normalized_message": "slow api: post /gui-logs/batch - 4305ms",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "medium",
+    "first_seen": 1769748086054,
+    "last_seen": 1769748086054
+  },
+  {
+    "error_hash": "560d85d393ef6407",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0eaicb-qcpckycbf-ml0eb5x8-fs50loxfr\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0eaicb-qcpckycbf-ml0eb5x8-fs50loxfr\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748085996,
+    "last_seen": 1769748085996
+  },
+  {
+    "error_hash": "657a2b300516abb0",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0eaicb-qcpckycbf-ml0eb5fp-q79r7xtnl\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0eaicb-qcpckycbf-ml0eb5fp-q79r7xtnl\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748079789,
+    "last_seen": 1769748079789
+  },
+  {
+    "error_hash": "87d68c1b707196d9",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0eaicb-qcpckycbf-ml0eb3n4-gv3lks292\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0eaicb-qcpckycbf-ml0eb3n4-gv3lks292\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748076638,
+    "last_seen": 1769748076638
+  },
+  {
+    "error_hash": "e60e7806a17b93e2",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0eaicb-qcpckycbf-ml0eb3il-6n3gjgo9s\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0eaicb-qcpckycbf-ml0eb3il-6n3gjgo9s\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748075029,
+    "last_seen": 1769748075029
+  },
+  {
+    "error_hash": "f7fb5cb274cde119",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0eaicb-qcpckycbf-ml0eb1zl-kg3eqxk4q\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0eaicb-qcpckycbf-ml0eb1zl-kg3eqxk4q\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748072235,
+    "last_seen": 1769748072235
+  },
+  {
+    "error_hash": "2fdbe3281ddcd1c0",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0eaicb-qcpckycbf-ml0eb1mv-izwtl8r7l\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0eaicb-qcpckycbf-ml0eb1mv-izwtl8r7l\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748071829,
+    "last_seen": 1769748071829
+  },
+  {
+    "error_hash": "3b1587a3cca870fc",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0eaicb-qcpckycbf-ml0eb1je-a79atrwmk\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0eaicb-qcpckycbf-ml0eb1je-a79atrwmk\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748069732,
+    "last_seen": 1769748069732
+  },
+  {
+    "error_hash": "4e0535581b3232c8",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0eaicb-qcpckycbf-ml0eb0ge-07j55bzpc\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0eaicb-qcpckycbf-ml0eb0ge-07j55bzpc\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748069216,
+    "last_seen": 1769748069216
+  },
+  {
+    "error_hash": "81effa51fb5e7d74",
+    "normalized_message": "api request: post /profiles/<uuid>/stop",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748069110,
+    "last_seen": 1769748069110
+  },
+  {
+    "error_hash": "3e25aa5b610143f7",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0eaicb-qcpckycbf-ml0eb0ev-23p9mq3lp\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0eaicb-qcpckycbf-ml0eb0ev-23p9mq3lp\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748069057,
+    "last_seen": 1769748069057
+  },
+  {
+    "error_hash": "a60b467105633464",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0eaicb-qcpckycbf-ml0eayvi-0l0pmceoe\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0eaicb-qcpckycbf-ml0eayvi-0l0pmceoe\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748067635,
+    "last_seen": 1769748067635
+  },
+  {
+    "error_hash": "c2b70d37ad4235a5",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0eaicb-qcpckycbf-ml0eaxry-gtsd4dfnt\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0eaicb-qcpckycbf-ml0eaxry-gtsd4dfnt\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"info\\\",\\\"source\\\":\\\"console\\\",\\\"message\\\":\\\"[api] get /profiles/<",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748067572,
+    "last_seen": 1769748067572
+  },
+  {
+    "error_hash": "1e4c4a48447f0195",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /profiles \",\n      \"url\": \"http://localhost:<n>/\",\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.<n>\",\n      \"correlation_id\": \"ml0eaicb-qcpckycbf\"\n    },\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/bat",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748064177,
+    "last_seen": 1769748064177
+  },
+  {
+    "error_hash": "ec42df4669393ee4",
+    "normalized_message": "user action: navigation on /profiles",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748063571,
+    "last_seen": 1769748063571
+  },
+  {
+    "error_hash": "f15157cdc6e1526f",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0eaicb-qcpckycbf-ml0eatx3-6g6tv4umf\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0eaicb-qcpckycbf-ml0eatx3-6g6tv4umf\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748063560,
+    "last_seen": 1769748063560
+  },
+  {
+    "error_hash": "28ff16536f23c626",
+    "normalized_message": "user action: navigation on /",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748060709,
+    "last_seen": 1769748060709
+  },
+  {
+    "error_hash": "d108baaf991affc0",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0eaicb-qcpckycbf-ml0eaq27-8xgjfq17j\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0eaicb-qcpckycbf-ml0eaq27-8xgjfq17j\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748060699,
+    "last_seen": 1769748060699
+  },
+  {
+    "error_hash": "2ac39ce29e8eb6db",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0eaicb-qcpckycbf-ml0eam7a-7tg472cda\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0eaicb-qcpckycbf-ml0eam7a-7tg472cda\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"debug\\\",\\\"source\\\":\\\"api\\\",\\\"message\\\":\\\"api request: post /gui-l",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748059146,
+    "last_seen": 1769748059146
+  },
+  {
+    "error_hash": "d6705f043e954cd5",
+    "normalized_message": "user action: click on sync",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748054161,
+    "last_seen": 1769748054161
+  },
+  {
+    "error_hash": "e9c120d1b4c45866",
+    "normalized_message": "user action: navigation on /sync",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769748054152,
+    "last_seen": 1769748054152
+  },
+  {
+    "error_hash": "959a3e6f31328b41",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0eaicb-qcpckycbf-ml0eaif0-t2ke8zq6r\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0eaicb-qcpckycbf-ml0eaif0-t2ke8zq6r\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"info\\\",\\\"source\\\":\\\"memory\\\",\\\"message\\\":\\\"memory monitoring star",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748054141,
+    "last_seen": 1769748054141
+  },
+  {
+    "error_hash": "0e54ca58a1b92de6",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"debug\",\n      \"source\": \"api\",\n      \"message\": \"api request: post /gui-logs/batch\",\n      \"url\": \"/gui-logs/batch\",\n      \"request_id\": \"ml0eaicu-5tiv3lnvo-ml0eaihc-lzn4tgou6\",\n      \"details\": {\n        \"method\": \"post\",\n        \"endpoint\": \"/gui-logs/batch\",\n        \"requestid\": \"ml0eaicu-5tiv3lnvo-ml0eaihc-lzn4tgou6\",\n        \"requestbody\": \"{\\\"logs\\\":[{\\\"level\\\":\\\"info\\\",\\\"source\\\":\\\"memory\\\",\\\"message\\\":\\\"memory monitoring star",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769748049136,
+    "last_seen": 1769748049136
+  },
+  {
+    "error_hash": "11476c68b6995875",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/dns-resolvers?limit=<n>",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769746878517,
+    "last_seen": 1769746878517
+  },
+  {
+    "error_hash": "2b4da7eff4293fbe",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/tls-profiles?limit=<n>",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769746878510,
+    "last_seen": 1769746878510
+  },
+  {
+    "error_hash": "fc4d5130c43dd57b",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/extension-packs/<uuid>",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769746872678,
+    "last_seen": 1769746872678
+  },
+  {
+    "error_hash": "4e9c39a49408c084",
+    "normalized_message": "[api] post /profiles/<uuid>/extension-packs/<uuid> ",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769746872651,
+    "last_seen": 1769746872651
+  },
+  {
+    "error_hash": "fbd84b3481bea56e",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/extension-packs?limit=<n>",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769746867292,
+    "last_seen": 1769746867292
+  },
+  {
+    "error_hash": "a1ac845f41f56c5c",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies/export",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769746861936,
+    "last_seen": 1769746861936
+  },
+  {
+    "error_hash": "2b5649e2f697513f",
+    "normalized_message": "failed to export cookies: request failed with status code <n>",
+    "occurrences": 1,
+    "category": "runtime",
+    "severity": "high",
+    "first_seen": 1769746861928,
+    "last_seen": 1769746861928
+  },
+  {
+    "error_hash": "695055eee4e38979",
+    "normalized_message": "[api] post /profiles/<uuid>/cookies/export {}",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769746861920,
+    "last_seen": 1769746861920
+  },
+  {
+    "error_hash": "59deb3ccb520b0fa",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"error\",\n      \"source\": \"crash\",\n      \"message\": \"possible crash/abnormal termination detected. previous page: http://localhost:<n>/profiles\",\n      \"url\": \"http://localhost:<n>/profiles/<uuid>\",\n      \"details\": {\n        \"previouspage\": \"http://localhost:<n>/profiles\",\n        \"lastknownmemory\": {\n          \"used\": \"<n>.<n> mb\",\n          \"total\": \"<n>.<n> mb\",\n          \"limit\": \"<n>.<n> gb\",\n          \"usagepercent\": \"<n>.<n>%\"\n",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769746796829,
+    "last_seen": 1769746796829
+  },
+  {
+    "error_hash": "81db536c9e2dfd27",
+    "normalized_message": "possible crash/abnormal termination detected. previous page: http://localhost:<n>/profiles",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769746791800,
+    "last_seen": 1769746791800
+  },
+  {
+    "error_hash": "224ad0b9fda9948f",
+    "normalized_message": "[api] put /profiles/<uuid> {\n  \"name\": \"profile <n>\",\n  \"group_name\": null,\n  \"tags\": [],\n  \"config\": {\n    \"operating_system\": \"android13\",\n    \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n>\",\n    \"locale\": \"en-us\",\n    \"timezone_id\": \"america/denver\",\n    \"viewport\": {\n      \"width\": <n>,\n      \"height\": <n>,\n      \"devicepixelratio\": <n>\n    },\n    \"navigator\": {\n      \"platform\": \"linux x86_64\",\n  ",
+    "occurrences": 1,
+    "category": "validation",
+    "severity": "low",
+    "first_seen": 1769746767268,
+    "last_seen": 1769746767268
+  },
+  {
+    "error_hash": "407a0603be788f35",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"memory\",\n      \"message\": \"memory monitoring started. current usage: <n>.<n>%\",\n      \"url\": \"http://localhost:<n>/profiles\",\n      \"details\": {\n        \"status\": \"initialized\",\n        \"usedheap\": \"<n>.<n> mb\",\n        \"totalheap\": \"<n>.<n> mb\",\n        \"heaplimit\": \"<n>.<n> gb\",\n        \"usagepercent\": \"<n>.<n>%\"\n      },\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769746723329,
+    "last_seen": 1769746723329
+  },
+  {
+    "error_hash": "36195dfe219c3b46",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"error\",\n      \"source\": \"crash\",\n      \"message\": \"possible crash/abnormal termination detected. previous page: http://localhost:<n>/dns\",\n      \"url\": \"http://localhost:<n>/profiles\",\n      \"details\": {\n        \"previouspage\": \"http://localhost:<n>/dns\",\n        \"lastknownmemory\": {\n          \"used\": \"<n>.<n> gb\",\n          \"total\": \"<n>.<n> gb\",\n          \"limit\": \"<n>.<n> gb\",\n          \"usagepercent\": \"<n>.<n>%\"\n        },\n      ",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769746721280,
+    "last_seen": 1769746721280
+  },
+  {
+    "error_hash": "a3c42ae07ca0e100",
+    "normalized_message": "possible crash/abnormal termination detected. previous page: http://localhost:<n>/dns",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769746721026,
+    "last_seen": 1769746721026
+  },
+  {
+    "error_hash": "9b63eb688e008869",
+    "normalized_message": "failed to start profile: request failed with status code <n>",
+    "occurrences": 1,
+    "category": "runtime",
+    "severity": "high",
+    "first_seen": 1769746704373,
+    "last_seen": 1769746704373
+  },
+  {
+    "error_hash": "16a257a2c512fc2f",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] post /gui-logs/batch {\\\\n  \\\\\\\"logs\\\\\\\": [\\\\n    {\\\\n      \\\\\\\"level\\\\\\\": \\\\\\\"info\\\\\\\",\\\\n      \\\\\\\"source\\\\\\\": \\\\\\\"console\\\\\\\",\\\\n      \\\\\\\"message\\\\\\\": \\\\\\\"[api] get /profiles/<uuid>/status \\\\\\\",\\\\n      \\\\\\\"url\\\\\\\": \\\\\\\"http://localhost:<n>/co",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769746689458,
+    "last_seen": 1769746689458
+  },
+  {
+    "error_hash": "9e2fef56b47adbeb",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] get /profiles/<uuid>/status \\\",\\n      \\\"url\\\": \\\"http://localhost:<n>/cookies\\\",\\n      \\\"user_agent\\\": \\\"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769746687802,
+    "last_seen": 1769746687802
+  },
+  {
+    "error_hash": "ef9ad8f18fb2c43a",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /profiles/<uuid>/status \",\n      \"url\": \"http://localhost:<n>/cookies\",\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.<n>\"\n    },\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /profiles/<uuid>/status \",\n      \"url\": \"ht",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769746684425,
+    "last_seen": 1769746684425
+  },
+  {
+    "error_hash": "f49b69d4ffd266db",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/policies/<uuid>",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769746677232,
+    "last_seen": 1769746677232
+  },
+  {
+    "error_hash": "e578d94efad80717",
+    "normalized_message": "[api] put /anti-detection/policies/<uuid> {\n  \"name\": \"test policy\",\n  \"enabled\": true,\n  \"aggressiveness\": \"aggressive\"\n}",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769746677214,
+    "last_seen": 1769746677214
+  },
+  {
+    "error_hash": "1b22341f577dd41b",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/test",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769746669784,
+    "last_seen": 1769746669784
+  },
+  {
+    "error_hash": "50ca97d9371d76e9",
+    "normalized_message": "test result: {\n  \"test_id\": \"<uuid>\",\n  \"policy_id\": null,\n  \"ts\": <n>,\n  \"seed\": \"c159789a157a1561dcd2f62661e42011\",\n  \"aggressiveness\": \"balanced\",\n  \"techniques_applied\": [\n    \"canvas\",\n    \"webgl\",\n    \"audio\",\n    \"navigator\",\n    \"clientrects\",\n    \"fonts\",\n    \"media\",\n    \"webrtc\"\n  ],\n  \"script_size\": <n>,\n  \"validation\": {\n    \"valid\": true,\n    \"errors\": [],\n    \"warnings\": []\n  }\n}",
+    "occurrences": 1,
+    "category": "validation",
+    "severity": "low",
+    "first_seen": 1769746669775,
+    "last_seen": 1769746669775
+  },
+  {
+    "error_hash": "144cc218170f7b7c",
+    "normalized_message": "[api] post /anti-detection/test {}",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769746669766,
+    "last_seen": 1769746669766
+  },
+  {
+    "error_hash": "905ffbb6b10e1d62",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"memory\\\",\\n      \\\"message\\\": \\\"memory monitoring started. current usage: <n>.<n>%\\\",\\n      \\\"url\\\": \\\"http://localhost:<n>/dns\\\",\\n      \\\"details\\\": {\\n        \\\"status\\\": \\\"initialized\\\",\\n        \\\"usedheap\\\": \\\"<n>.<n> mb\\\",\\n        \\\"totalheap\\\": \\\"<n>.<n> mb\\\",\\n        \\\"hea",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769746664421,
+    "last_seen": 1769746664421
+  },
+  {
+    "error_hash": "83b13eb1c42e70f9",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"memory\",\n      \"message\": \"memory monitoring started. current usage: <n>.<n>%\",\n      \"url\": \"http://localhost:<n>/dns\",\n      \"details\": {\n        \"status\": \"initialized\",\n        \"usedheap\": \"<n>.<n> mb\",\n        \"totalheap\": \"<n>.<n> mb\",\n        \"heaplimit\": \"<n>.<n> gb\",\n        \"usagepercent\": \"<n>.<n>%\"\n      },\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (k",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769746659422,
+    "last_seen": 1769746659422
+  },
+  {
+    "error_hash": "2f71022b44369e57",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"error\",\n      \"source\": \"crash\",\n      \"message\": \"possible crash/abnormal termination detected. previous page: http://localhost:<n>/\",\n      \"url\": \"http://localhost:<n>/dns\",\n      \"details\": {\n        \"previouspage\": \"http://localhost:<n>/\",\n        \"lastknownmemory\": {\n          \"used\": \"<n>.<n> mb\",\n          \"total\": \"<n>.<n> mb\",\n          \"limit\": \"<n>.<n> gb\",\n          \"usagepercent\": \"<n>.<n>%\"\n        },\n        \"recovere",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769746656788,
+    "last_seen": 1769746656788
+  },
+  {
+    "error_hash": "90799fc20591c1c6",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/tls-profiles/<uuid>",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769746642985,
+    "last_seen": 1769746642985
+  },
+  {
+    "error_hash": "522c6605133ceb1a",
+    "normalized_message": "[api] put /tls-profiles/<uuid> {\n  \"name\": \"test ja3 profile\"\n}",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769746642967,
+    "last_seen": 1769746642967
+  },
+  {
+    "error_hash": "a2605adff092cae8",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/tls-profiles/<uuid>/test",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769746635460,
+    "last_seen": 1769746635460
+  },
+  {
+    "error_hash": "7c83bc4b61b155c0",
+    "normalized_message": "[api] post /tls-profiles/<uuid>/test ",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769746635450,
+    "last_seen": 1769746635450
+  },
+  {
+    "error_hash": "3839dce902712552",
+    "normalized_message": "[api] post /tls-profiles {\n  \"name\": \"mfouly@surgca.com\",\n  \"ja3_string\": null,\n  \"cipher_suites\": [],\n  \"extensions\": [],\n  \"curves\": []\n}",
+    "occurrences": 1,
+    "category": "validation",
+    "severity": "low",
+    "first_seen": 1769746626101,
+    "last_seen": 1769746626101
+  },
+  {
+    "error_hash": "c7f33b8c006f86cd",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"error\",\n      \"source\": \"crash\",\n      \"message\": \"possible crash/abnormal termination detected. previous page: http://localhost:<n>/\",\n      \"url\": \"http://localhost:<n>/profiles/<uuid>\",\n      \"details\": {\n        \"previouspage\": \"http://localhost:<n>/\",\n        \"lastknownmemory\": {\n          \"used\": \"<n>.<n> gb\",\n          \"total\": \"<n>.<n> gb\",\n          \"limit\": \"<n>.<n> gb\",\n          \"usagepercent\": \"<n>.<n>%\"\n        },\n     ",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769745605653,
+    "last_seen": 1769745605653
+  },
+  {
+    "error_hash": "1849737d7ebcf22a",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] post /gui-logs/batch {\\\\n  \\\\\\\"logs\\\\\\\": [\\\\n    {\\\\n      \\\\\\\"level\\\\\\\": \\\\\\\"info\\\\\\\",\\\\n      \\\\\\\"source\\\\\\\": \\\\\\\"console\\\\\\\",\\\\n      \\\\\\\"message\\\\\\\": \\\\\\\"[api] get /profiles \\\\\\\",\\\\n      \\\\\\\"url\\\\\\\": \\\\\\\"http://localhost:<n>/profiles\\\\\\\",\\\\n",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769745578759,
+    "last_seen": 1769745578759
+  },
+  {
+    "error_hash": "d0937a22c2aa6369",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] get /profiles \\\",\\n      \\\"url\\\": \\\"http://localhost:<n>/profiles\\\",\\n      \\\"user_agent\\\": \\\"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.<n>\\\"\\n  ",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769745577385,
+    "last_seen": 1769745577385
+  },
+  {
+    "error_hash": "322d90f1cb164d71",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /profiles \",\n      \"url\": \"http://localhost:<n>/profiles\",\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.<n>\"\n    },\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /profiles \",\n      \"url\": \"http://localhost:<n>/profiles",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769745571651,
+    "last_seen": 1769745571651
+  },
+  {
+    "error_hash": "955758a350e95694",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] post /gui-logs/batch {\\\\n  \\\\\\\"logs\\\\\\\": [\\\\n    {\\\\n      \\\\\\\"level\\\\\\\": \\\\\\\"info\\\\\\\",\\\\n      \\\\\\\"source\\\\\\\": \\\\\\\"console\\\\\\\",\\\\n      \\\\\\\"message\\\\\\\": \\\\\\\"[api] get /native-shim/endpoints \\\\\\\",\\\\n      \\\\\\\"url\\\\\\\": \\\\\\\"http://localhost:<n>/nat",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769745570755,
+    "last_seen": 1769745570755
+  },
+  {
+    "error_hash": "8a0f97d7196a91aa",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] get /native-shim/endpoints \\\",\\n      \\\"url\\\": \\\"http://localhost:<n>/native\\\",\\n      \\\"user_agent\\\": \\\"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769745570708,
+    "last_seen": 1769745570708
+  },
+  {
+    "error_hash": "76b27ab0c2b22d25",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /native-shim/endpoints \",\n      \"url\": \"http://localhost:<n>/native\",\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.<n>\"\n    },\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /os-helper/status \",\n      \"url\": \"http://loc",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769745570677,
+    "last_seen": 1769745570677
+  },
+  {
+    "error_hash": "776394ea58cfda85",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/auth/login",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769745520465,
+    "last_seen": 1769745520465
+  },
+  {
+    "error_hash": "cc32417829cc6394",
+    "normalized_message": "[api] put /profiles/<uuid> {\n  \"name\": \"profile <n>\",\n  \"group_name\": null,\n  \"tags\": [],\n  \"config\": {\n    \"operating_system\": \"android14\",\n    \"user_agent\": \"mozilla/<n>.<n> (macintosh; intel mac os x 10_15_7) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n>\",\n    \"locale\": \"en-us\",\n    \"viewport\": {\n      \"width\": <n>,\n      \"height\": <n>,\n      \"devicepixelratio\": <n>\n    },\n    \"navigator\": {\n      \"platform\": \"iphone\",\n      \"hardware_concurrency\": <n>,\n      \"",
+    "occurrences": 1,
+    "category": "validation",
+    "severity": "low",
+    "first_seen": 1769744060289,
+    "last_seen": 1769744060289
+  },
+  {
+    "error_hash": "464d09b938f44cff",
+    "normalized_message": "[api] put /profiles/<uuid> {\n  \"name\": \"profile <n>\",\n  \"group_name\": null,\n  \"tags\": [],\n  \"config\": {\n    \"operating_system\": \"win10\",\n    \"locale\": \"de-de\",\n    \"viewport\": {\n      \"width\": <n>,\n      \"height\": <n>,\n      \"devicepixelratio\": <n>\n    },\n    \"navigator\": {\n      \"platform\": \"win32\",\n      \"hardware_concurrency\": <n>,\n      \"device_memory\": <n>,\n      \"do_not_track\": false,\n      \"languages\": [\n        \"en-us\",\n        \"en\"\n      ]\n    },\n    \"geolocation\": {\n      \"enabled\": fa",
+    "occurrences": 1,
+    "category": "validation",
+    "severity": "low",
+    "first_seen": 1769741433377,
+    "last_seen": 1769741433377
+  },
+  {
+    "error_hash": "984ef68dbca21638",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] post /gui-logs/batch {\\\\n  \\\\\\\"logs\\\\\\\": [\\\\n    {\\\\n      \\\\\\\"level\\\\\\\": \\\\\\\"info\\\\\\\",\\\\n      \\\\\\\"source\\\\\\\": \\\\\\\"console\\\\\\\",\\\\n      \\\\\\\"message\\\\\\\": \\\\\\\"[api] get /anti-detection/presets \\\\\\\",\\\\n      \\\\\\\"url\\\\\\\": \\\\\\\"http://localhost:<n>/pr",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769740694630,
+    "last_seen": 1769740694630
+  },
+  {
+    "error_hash": "acfd64751415ece7",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] get /anti-detection/presets \\\",\\n      \\\"url\\\": \\\"http://localhost:<n>/profiles/<uuid>\\\",\\n      \\\"user_agent\\\": \\\"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769740689608,
+    "last_seen": 1769740689608
+  },
+  {
+    "error_hash": "433f57989d151ebf",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /anti-detection/presets \",\n      \"url\": \"http://localhost:<n>/profiles/<uuid>\",\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.<n>\"\n    },\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /profiles/<uuid>/cookies \",\n      \"",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769740687379,
+    "last_seen": 1769740687379
+  },
+  {
+    "error_hash": "60fea40d5a4c5e02",
+    "normalized_message": "[vite] hot updated: /src/index.css",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769739528822,
+    "last_seen": 1769739528822
+  },
+  {
+    "error_hash": "183ec93047ebaf36",
+    "normalized_message": "[vite] hot updated: /src/pages/profiledetailpage.tsx",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769739528814,
+    "last_seen": 1769739528814
+  },
+  {
+    "error_hash": "bf2e3fe5e9cc9bcb",
+    "normalized_message": "script: http://localhost:<n>/src/lib/api.ts?t=<n>",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769739528806,
+    "last_seen": 1769739528806
+  },
+  {
+    "error_hash": "48cafd487fd212fd",
+    "normalized_message": "script: http://localhost:<n>/src/index.css?t=<n>",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769739528798,
+    "last_seen": 1769739528798
+  },
+  {
+    "error_hash": "0d4d43db1153f222",
+    "normalized_message": "script: http://localhost:<n>/src/pages/profiledetailpage.tsx?t=<n>",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769739528790,
+    "last_seen": 1769739528790
+  },
+  {
+    "error_hash": "d4e182bc55532e53",
+    "normalized_message": "[api] put /profiles/<uuid> {\n  \"name\": \"profile <n>\",\n  \"group_name\": \"test-group\",\n  \"tags\": [\n    \"tag1\",\n    \"tag2\"\n  ],\n  \"config\": {\n    \"operating_system\": \"win10\",\n    \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n>\",\n    \"locale\": \"de-de\",\n    \"timezone_id\": \"america/anchorage\",\n    \"viewport\": {\n      \"width\": <n>,\n      \"height\": <n>,\n      \"devicepixelratio\": <n>\n    },\n    \"navigator\": {\n   ",
+    "occurrences": 1,
+    "category": "validation",
+    "severity": "low",
+    "first_seen": 1769738960355,
+    "last_seen": 1769738960355
+  },
+  {
+    "error_hash": "d2d49ace0ea600d6",
+    "normalized_message": "[api] put /profiles/<uuid> {\n  \"name\": \"profile <n>\",\n  \"group_name\": \"test-group\",\n  \"tags\": [\n    \"tag1\",\n    \"tag2\"\n  ],\n  \"config\": {\n    \"operating_system\": \"win10\",\n    \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n>\",\n    \"locale\": \"de-de\",\n    \"viewport\": {\n      \"width\": <n>,\n      \"height\": <n>,\n      \"devicepixelratio\": <n>\n    },\n    \"navigator\": {\n      \"platform\": \"win32\",\n      \"hardware_",
+    "occurrences": 1,
+    "category": "validation",
+    "severity": "low",
+    "first_seen": 1769738944819,
+    "last_seen": 1769738944819
+  },
+  {
+    "error_hash": "e4d468c8654f960e",
+    "normalized_message": "[api] put /profiles/<uuid> {\n  \"name\": \"profile <n>\",\n  \"group_name\": \"test-group\",\n  \"tags\": [\n    \"tag1\",\n    \"tag2\"\n  ],\n  \"config\": {\n    \"operating_system\": \"win10\",\n    \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n>\",\n    \"locale\": \"en-us\",\n    \"viewport\": {\n      \"width\": <n>,\n      \"height\": <n>,\n      \"devicepixelratio\": <n>\n    },\n    \"navigator\": {\n      \"platform\": \"win32\",\n      \"hardware_",
+    "occurrences": 1,
+    "category": "validation",
+    "severity": "low",
+    "first_seen": 1769738847888,
+    "last_seen": 1769738847888
+  },
+  {
+    "error_hash": "aa792df59988eca6",
+    "normalized_message": "[api] put /profiles/<uuid> {\n  \"name\": \"profile <n>\",\n  \"group_name\": \"test-group\",\n  \"tags\": [\n    \"tag1\",\n    \"tag2\"\n  ],\n  \"config\": {\n    \"operating_system\": \"win10\",\n    \"locale\": \"en-us\",\n    \"viewport\": {\n      \"width\": <n>,\n      \"height\": <n>,\n      \"devicepixelratio\": <n>\n    },\n    \"navigator\": {\n      \"platform\": \"win32\",\n      \"hardware_concurrency\": <n>,\n      \"device_memory\": <n>,\n      \"do_not_track\": false,\n      \"languages\": [\n        \"en-us\",\n        \"en\"\n      ]\n    },\n    \"g",
+    "occurrences": 1,
+    "category": "validation",
+    "severity": "low",
+    "first_seen": 1769738765211,
+    "last_seen": 1769738765211
+  },
+  {
+    "error_hash": "60309f94e74409d0",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] post /gui-logs/batch {\\\\n  \\\\\\\"logs\\\\\\\": [\\\\n    {\\\\n      \\\\\\\"level\\\\\\\": \\\\\\\"info\\\\\\\",\\\\n      \\\\\\\"source\\\\\\\": \\\\\\\"console\\\\\\\",\\\\n      \\\\\\\"message\\\\\\\": \\\\\\\"[api] get /extension-packs \\\\\\\",\\\\n      \\\\\\\"url\\\\\\\": \\\\\\\"http://localhost:<n>/profiles/",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769738762564,
+    "last_seen": 1769738762564
+  },
+  {
+    "error_hash": "b5d45e4ba667de29",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] get /extension-packs \\\",\\n      \\\"url\\\": \\\"http://localhost:<n>/profiles/<uuid>\\\",\\n      \\\"user_agent\\\": \\\"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769738757563,
+    "last_seen": 1769738757563
+  },
+  {
+    "error_hash": "a4e5564ddc50879e",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] post /gui-logs/batch {\\\\n  \\\\\\\"logs\\\\\\\": [\\\\n    {\\\\n      \\\\\\\"level\\\\\\\": \\\\\\\"error\\\\\\\",\\\\n      \\\\\\\"source\\\\\\\": \\\\\\\"network\\\\\\\",\\\\n      \\\\\\\"message\\\\\\\": \\\\\\\"xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/presets\\\\\\\",\\\\n      \\\\\\\"url",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769738726645,
+    "last_seen": 1769738726645
+  },
+  {
+    "error_hash": "e37d7b22db3daa65",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"error\\\",\\n      \\\"source\\\": \\\"network\\\",\\n      \\\"message\\\": \\\"xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/presets\\\",\\n      \\\"url\\\": \\\"http://localhost:<n>/api/v1/anti-detection/presets\\\",\\n      \\\"details\\\": {\\n        \\\"initiatortype\\\": \\\"xmlhttprequest\\\",\\n        \\\"duration\\\": <n>,\\n        \\\"",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769738720819,
+    "last_seen": 1769738720819
+  },
+  {
+    "error_hash": "a42176c0ddcef86b",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] post /gui-logs/batch {\\\\n  \\\\\\\"logs\\\\\\\": [\\\\n    {\\\\n      \\\\\\\"level\\\\\\\": \\\\\\\"error\\\\\\\",\\\\n      \\\\\\\"source\\\\\\\": \\\\\\\"network\\\\\\\",\\\\n      \\\\\\\"message\\\\\\\": \\\\\\\"xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies\\\\\\\",\\\\n      \\\\\\\"ur",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769736846135,
+    "last_seen": 1769736846135
+  },
+  {
+    "error_hash": "8c1d5e55ce69c6b2",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"error\\\",\\n      \\\"source\\\": \\\"network\\\",\\n      \\\"message\\\": \\\"xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies\\\",\\n      \\\"url\\\": \\\"http://localhost:<n>/api/v1/profiles/<uuid>/cookies\\\",\\n      \\\"details\\\": {\\n        \\\"initiatortype\\\": \\\"xmlhttprequest\\\",\\n        \\\"duration\\\": <n>,\\n        ",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769736841102,
+    "last_seen": 1769736841102
+  },
+  {
+    "error_hash": "4879b88d68f30cc5",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"error\",\n      \"source\": \"network\",\n      \"message\": \"xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies\",\n      \"url\": \"http://localhost:<n>/api/v1/profiles/<uuid>/cookies\",\n      \"details\": {\n        \"initiatortype\": \"xmlhttprequest\",\n        \"duration\": <n>,\n        \"transfersize\": <n>,\n        \"decodedbodysize\": <n>,\n        \"starttime\": <n>,\n        \"failed\": true\n      },\n      \"user_agent\": \"mozilla/<n>.<n> (wi",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769736836081,
+    "last_seen": 1769736836081
+  },
+  {
+    "error_hash": "3e202b99ea36a97b",
+    "normalized_message": "[api] post /dns-resolvers/<uuid>/test {\n  \"domain\": \"google.com\"\n}",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769735551959,
+    "last_seen": 1769735551959
+  },
+  {
+    "error_hash": "19fe0aa1eac054c7",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/dns-resolvers/<uuid>",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769735551935,
+    "last_seen": 1769735551935
+  },
+  {
+    "error_hash": "59c20292e7ae6e33",
+    "normalized_message": "[api] put /dns-resolvers/<uuid> {\n  \"name\": \"cloudflare doh\",\n  \"enabled\": true\n}",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769735551906,
+    "last_seen": 1769735551906
+  },
+  {
+    "error_hash": "074a3a526cfc0207",
+    "normalized_message": "warning: a component is changing an uncontrolled input to be controlled. this is likely caused by the value changing from undefined to a defined value, which should not happen. decide between using a controlled or uncontrolled input element for the lifetime of the component. more info: https://reactjs.org/link/controlled-components%s \n    at input\n    at div\n    at _c (http://localhost:<n>/src/components/ui/checkbox.tsx:<n>:<n>)\n    at div\n    at div\n    at div\n    at dialogportal (http://localh",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769735551869,
+    "last_seen": 1769735551869
+  },
+  {
+    "error_hash": "a4d940bf658dcacd",
+    "normalized_message": "[api] put /profiles/<uuid> {\n  \"name\": \"profile <n>\",\n  \"group_name\": null,\n  \"tags\": [],\n  \"config\": {\n    \"operating_system\": \"win11\",\n    \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n>\",\n    \"locale\": \"en-us\",\n    \"viewport\": {\n      \"width\": <n>,\n      \"height\": <n>,\n      \"devicepixelratio\": <n>\n    },\n    \"navigator\": {\n      \"platform\": \"macintel\",\n      \"hardware_concurrency\": <n>,\n      \"devic",
+    "occurrences": 1,
+    "category": "validation",
+    "severity": "low",
+    "first_seen": 1769735431965,
+    "last_seen": 1769735431965
+  },
+  {
+    "error_hash": "411cfcf4b7649970",
+    "normalized_message": "[api] put /profiles/<uuid> {\n  \"name\": \"profile <n>\",\n  \"group_name\": null,\n  \"tags\": [],\n  \"config\": {\n    \"operating_system\": \"win11\",\n    \"locale\": \"en-us\",\n    \"viewport\": {\n      \"width\": <n>,\n      \"height\": <n>,\n      \"devicepixelratio\": <n>\n    },\n    \"navigator\": {\n      \"platform\": \"win32\",\n      \"hardware_concurrency\": <n>,\n      \"device_memory\": <n>,\n      \"do_not_track\": false,\n      \"languages\": [\n        \"en-us\",\n        \"en\"\n      ]\n    },\n    \"geolocation\": {\n      \"enabled\": fa",
+    "occurrences": 1,
+    "category": "validation",
+    "severity": "low",
+    "first_seen": 1769735399509,
+    "last_seen": 1769735399509
+  },
+  {
+    "error_hash": "d185b107f4ccc023",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] get /profiles \",\n      \"url\": \"http://localhost:<n>/profiles\",\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.<n>\"\n    },\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769735369067,
+    "last_seen": 1769735369067
+  },
+  {
+    "error_hash": "4735bb634b1ec01f",
+    "normalized_message": "csp violation: worker-src - blob",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "high",
+    "first_seen": 1769734962985,
+    "last_seen": 1769734962985
+  },
+  {
+    "error_hash": "1cf5e434175c123b",
+    "normalized_message": "[vite] server connection lost. polling for restart...",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734962978,
+    "last_seen": 1769734962978
+  },
+  {
+    "error_hash": "145835c84a3e5654",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] post /gui-logs/batch {\\\\n  \\\\\\\"logs\\\\\\\": [\\\\n    {\\\\n      \\\\\\\"level\\\\\\\": \\\\\\\"info\\\\\\\",\\\\n      \\\\\\\"source\\\\\\\": \\\\\\\"console\\\\\\\",\\\\n      \\\\\\\"message\\\\\\\": \\\\\\\"gui logger initialized\\\\\\\",\\\\n      \\\\\\\"url\\\\\\\": \\\\\\\"http://localhost:<n>/settings\\\\\\\",\\",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734890316,
+    "last_seen": 1769734890316
+  },
+  {
+    "error_hash": "37732acca410ef40",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/browser-logs/run/<uuid>/summary",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "high",
+    "first_seen": 1769734885349,
+    "last_seen": 1769734885349
+  },
+  {
+    "error_hash": "0eb64a8c9f918308",
+    "normalized_message": "[api] get /browser-logs/run/<uuid>/summary ",
+    "occurrences": 1,
+    "category": "unknown",
+    "severity": "low",
+    "first_seen": 1769734885334,
+    "last_seen": 1769734885334
+  },
+  {
+    "error_hash": "43cf106751380c31",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"gui logger initialized\\\",\\n      \\\"url\\\": \\\"http://localhost:<n>/settings\\\",\\n      \\\"user_agent\\\": \\\"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.<n>\\\"\\n",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734885307,
+    "last_seen": 1769734885307
+  },
+  {
+    "error_hash": "2f6f56088a9bd440",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"gui logger initialized\",\n      \"url\": \"http://localhost:<n>/settings\",\n      \"user_agent\": \"mozilla/<n>.<n> (windows nt <n>.<n>; win64; x64) applewebkit/<n>.<n> (khtml, like gecko) chrome/<n>.<n>.<n>.<n> safari/<n>.<n> edg/<n>.<n>.<n>.<n>\"\n    },\n    {\n      \"level\": \"warn\",\n      \"source\": \"console\",\n      \"message\": \"⚠️ react router future flag warning: react router will begin wra",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734880306,
+    "last_seen": 1769734880306
+  },
+  {
+    "error_hash": "53c1df3cf7b28454",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] post /gui-logs/batch {\\\\n  \\\\\\\"logs\\\\\\\": [\\\\n    {\\\\n      \\\\\\\"level\\\\\\\": \\\\\\\"error\\\\\\\",\\\\n      \\\\\\\"source\\\\\\\": \\\\\\\"network\\\\\\\",\\\\n      \\\\\\\"message\\\\\\\": \\\\\\\"xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/policies\\\\\\\",\\\\n      \\\\\\\"ur",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734753147,
+    "last_seen": 1769734753147
+  },
+  {
+    "error_hash": "30d3ea01ccbf8461",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"error\\\",\\n      \\\"source\\\": \\\"network\\\",\\n      \\\"message\\\": \\\"xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/policies\\\",\\n      \\\"url\\\": \\\"http://localhost:<n>/api/v1/anti-detection/policies\\\",\\n      \\\"details\\\": {\\n        \\\"initiatortype\\\": \\\"xmlhttprequest\\\",\\n        \\\"duration\\\": <n>,\\n        ",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734751414,
+    "last_seen": 1769734751414
+  },
+  {
+    "error_hash": "ed6bed49292e0b88",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"error\",\n      \"source\": \"network\",\n      \"message\": \"xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/policies\",\n      \"url\": \"http://localhost:<n>/api/v1/anti-detection/policies\",\n      \"details\": {\n        \"initiatortype\": \"xmlhttprequest\",\n        \"duration\": <n>,\n        \"transfersize\": <n>,\n        \"decodedbodysize\": <n>,\n        \"starttime\": <n>,\n        \"failed\": true\n      },\n      \"user_agent\": \"mozilla/<n>.<n> (wi",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734749880,
+    "last_seen": 1769734749880
+  },
+  {
+    "error_hash": "3f544db9176612d1",
+    "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] post /gui-logs/batch {\\\\n  \\\\\\\"logs\\\\\\\": [\\\\n    {\\\\n      \\\\\\\"level\\\\\\\": \\\\\\\"error\\\\\\\",\\\\n      \\\\\\\"source\\\\\\\": \\\\\\\"network\\\\\\\",\\\\n      \\\\\\\"message\\\\\\\": \\\\\\\"xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status\\\\\\\",\\\\n      \\\\\\\"url",
+    "occurrences": 1,
+    "category": "network",
+    "severity": "low",
+    "first_seen": 1769734579761,
+    "last_seen": 1769734579761
+  }
+]

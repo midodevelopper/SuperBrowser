@@ -1,0 +1,46 @@
+# Timestamp Units Comparison Evidence
+# gui_logs, browser_logs use MILLISECONDS since epoch
+# audit_events, run_instances use SECONDS since epoch
+# When joining, multiply seconds * 1000 to convert to milliseconds
+
+table	column	raw_value	unit	readable_time
+gui_logs	ts	1769748455856	milliseconds	2026-01-30 04:47:35
+gui_logs	ts	1769748455847	milliseconds	2026-01-30 04:47:35
+gui_logs	ts	1769748455838	milliseconds	2026-01-30 04:47:35
+gui_logs	ts	1769748455827	milliseconds	2026-01-30 04:47:35
+gui_logs	ts	1769748446313	milliseconds	2026-01-30 04:47:26
+gui_logs	ts	1769748446304	milliseconds	2026-01-30 04:47:26
+gui_logs	ts	1769748446292	milliseconds	2026-01-30 04:47:26
+gui_logs	ts	1769748446284	milliseconds	2026-01-30 04:47:26
+gui_logs	ts	1769748446272	milliseconds	2026-01-30 04:47:26
+gui_logs	ts	1769748438458	milliseconds	2026-01-30 04:47:18
+audit_events	ts	1769748109	seconds	2026-01-30 04:41:49
+audit_events	ts	1769746885	seconds	2026-01-30 04:21:25
+audit_events	ts	1769746846	seconds	2026-01-30 04:20:46
+audit_events	ts	1769746834	seconds	2026-01-30 04:20:34
+audit_events	ts	1769746812	seconds	2026-01-30 04:20:12
+audit_events	ts	1769746761	seconds	2026-01-30 04:19:21
+audit_events	ts	1769746740	seconds	2026-01-30 04:19:00
+audit_events	ts	1769746730	seconds	2026-01-30 04:18:50
+audit_events	ts	1769745580	seconds	2026-01-30 03:59:40
+audit_events	ts	1769744171	seconds	2026-01-30 03:36:11
+run_instances	start_ts	1769748104	seconds	2026-01-30 04:41:44
+run_instances	start_ts	1769748093	seconds	2026-01-30 04:41:33
+run_instances	start_ts	1769748083	seconds	2026-01-30 04:41:23
+run_instances	start_ts	1769748078	seconds	2026-01-30 04:41:18
+run_instances	start_ts	1769746915	seconds	2026-01-30 04:21:55
+run_instances	start_ts	1769746893	seconds	2026-01-30 04:21:33
+run_instances	start_ts	1769746724	seconds	2026-01-30 04:18:44
+run_instances	start_ts	1769746703	seconds	2026-01-30 04:18:23
+run_instances	start_ts	1769745575	seconds	2026-01-30 03:59:35
+run_instances	start_ts	1769744429	seconds	2026-01-30 03:40:29
+profile_lifecycle_events	ts	1769748104000	milliseconds	2026-01-30 04:41:44
+profile_lifecycle_events	ts	1769748093000	milliseconds	2026-01-30 04:41:33
+profile_lifecycle_events	ts	1769748093000	milliseconds	2026-01-30 04:41:33
+profile_lifecycle_events	ts	1769748083000	milliseconds	2026-01-30 04:41:23
+profile_lifecycle_events	ts	1769748083000	milliseconds	2026-01-30 04:41:23
+profile_lifecycle_events	ts	1769748078000	milliseconds	2026-01-30 04:41:18
+profile_lifecycle_events	ts	1769748078000	milliseconds	2026-01-30 04:41:18
+profile_lifecycle_events	ts	1769746923000	milliseconds	2026-01-30 04:22:03
+profile_lifecycle_events	ts	1769746915000	milliseconds	2026-01-30 04:21:55
+profile_lifecycle_events	ts	1769746900000	milliseconds	2026-01-30 04:21:40

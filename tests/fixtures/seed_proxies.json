@@ -1,0 +1,122 @@
+[
+  {
+    "id": "test-proxy-001",
+    "name": "US Proxy 1",
+    "type": "http",
+    "host": "us1.proxy.example.com",
+    "port": 8080,
+    "username": null,
+    "password": null,
+    "group_name": "us-proxies",
+    "country": "US",
+    "city": "New York"
+  },
+  {
+    "id": "test-proxy-002",
+    "name": "US Proxy 2",
+    "type": "http",
+    "host": "us2.proxy.example.com",
+    "port": 8080,
+    "username": "testuser",
+    "password": "testpass",
+    "group_name": "us-proxies",
+    "country": "US",
+    "city": "Los Angeles"
+  },
+  {
+    "id": "test-proxy-003",
+    "name": "UK Proxy 1",
+    "type": "socks5",
+    "host": "uk1.proxy.example.com",
+    "port": 1080,
+    "username": null,
+    "password": null,
+    "group_name": "uk-proxies",
+    "country": "GB",
+    "city": "London"
+  },
+  {
+    "id": "test-proxy-004",
+    "name": "Germany Proxy 1",
+    "type": "http",
+    "host": "de1.proxy.example.com",
+    "port": 3128,
+    "username": "deuser",
+    "password": "depass",
+    "group_name": "eu-proxies",
+    "country": "DE",
+    "city": "Berlin"
+  },
+  {
+    "id": "test-proxy-005",
+    "name": "France Proxy 1",
+    "type": "socks5",
+    "host": "fr1.proxy.example.com",
+    "port": 1080,
+    "username": null,
+    "password": null,
+    "group_name": "eu-proxies",
+    "country": "FR",
+    "city": "Paris"
+  },
+  {
+    "id": "test-proxy-006",
+    "name": "Japan Proxy 1",
+    "type": "http",
+    "host": "jp1.proxy.example.com",
+    "port": 8888,
+    "username": null,
+    "password": null,
+    "group_name": "asia-proxies",
+    "country": "JP",
+    "city": "Tokyo"
+  },
+  {
+    "id": "test-proxy-007",
+    "name": "Australia Proxy 1",
+    "type": "http",
+    "host": "au1.proxy.example.com",
+    "port": 8080,
+    "username": "auuser",
+    "password": "aupass",
+    "group_name": "oceania-proxies",
+    "country": "AU",
+    "city": "Sydney"
+  },
+  {
+    "id": "test-proxy-008",
+    "name": "Canada Proxy 1",
+    "type": "socks5",
+    "host": "ca1.proxy.example.com",
+    "port": 1080,
+    "username": null,
+    "password": null,
+    "group_name": "us-proxies",
+    "country": "CA",
+    "city": "Toronto"
+  },
+  {
+    "id": "test-proxy-009",
+    "name": "Brazil Proxy 1",
+    "type": "http",
+    "host": "br1.proxy.example.com",
+    "port": 8080,
+    "username": null,
+    "password": null,
+    "group_name": "latam-proxies",
+    "country": "BR",
+    "city": "Sao Paulo"
+  },
+  {
+    "id": "test-proxy-010",
+    "name": "Singapore Proxy 1",
+    "type": "http",
+    "host": "sg1.proxy.example.com",
+    "port": 3128,
+    "username": "sguser",
+    "password": "sgpass",
+    "group_name": "asia-proxies",
+    "country": "SG",
+    "city": "Singapore"
+  }
+]

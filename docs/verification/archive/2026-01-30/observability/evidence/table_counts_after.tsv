@@ -1,0 +1,12 @@
+table_name	row_count
+gui_logs	5801
+browser_logs	283
+run_instances	68
+audit_events	141
+error_summaries	65
+profile_lifecycle_events	116
+api_request_logs	0
+performance_metrics	0
+profiles	7
+extensions	0
+browsing_sessions	0

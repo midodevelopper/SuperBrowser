@@ -1,0 +1,85 @@
+id	error_hash	error_category	error_severity	first_message	resolution_hint	occurrence_count	first_seen	last_seen	last_correlation_id	last_profile_id	is_resolved	resolved_at	resolution_notes	affected_components	affected_urls
+12	9091e068d14d39ed	network	medium	xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/status	Check network errors	747	1769734617582	1769742731261			0			[]	[]
+13	903cdda2c466b00a	network	medium	xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch	Check network errors	729	1769734617781	1769742731268			0			[]	[]
+14	d4ebcca0f60f4968	network	medium	xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running	Check network errors	99	1769734617564	1769748361446	ml0ehaqh-edighyl1w		0			[]	[]
+15	d23bb7671e4c0a2d	network	medium	xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11	Check network errors	83	1769734617573	1769746912423			0			[]	[]
+16	52e8aa9200b89003	network	medium	xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1	Check network errors	69	1769734751475	1769748063629	ml0eaicb-qcpckycbf		0			[]	[]
+17	883efa9d2400b1b6	network	medium	xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/cookies	Check network errors	63	1769734617709	1769746856883			0			[]	[]
+18	21187a4405e19510	network	medium	xmlhttprequest: http://localhost:8765/api/v1/anti-detection/policies	Check network errors	38	1769734617590	1769746664459			0			[]	[]
+19	625bd5419ab6fad1	network	medium	xmlhttprequest: http://localhost:8765/api/v1/anti-detection/presets	Check network errors	38	1769734617684	1769746664451			0			[]	[]
+20	4deed472c9ef9f3d	network	medium	xmlhttprequest: http://localhost:8765/api/v1/dns-resolvers	Check network errors	37	1769734617771	1769746656834			0			[]	[]
+21	459ff5ed3ca931db	network	medium	xmlhttprequest: http://localhost:8765/api/v1/tls-profiles	Check network errors	34	1769734617763	1769746628750			0			[]	[]
+22	d279beb0dba277fd	network	medium	xmlhttprequest: http://localhost:8765/api/v1/extension-packs	Check network errors	33	1769734617755	1769746659432			0			[]	[]
+23	541a0bf50c10ec9f	network	medium	xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/bookmarks	Check network errors	32	1769734617723	1769746866383			0			[]	[]
+24	d67cebf0cc040132	network	medium	xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/bookmarks/folders	Check network errors	32	1769734617731	1769746866374			0			[]	[]
+25	cef2a8471489f66a	network	medium	xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/extension-packs	Check network errors	32	1769734617747	1769746866410			0			[]	[]
+26	2d53d01211d1add9	network	medium	xmlhttprequest: http://localhost:8765/api/v1/health	Check network errors	26	1769734751467	1769748049454	ml0eaicb-qcpckycbf		0			[]	[]
+27	2837d31d61623769	network	medium	xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/start	Check network errors	6	1769735325626	1769746731063			0			[]	[]
+28	4c4dfd4ebcc1fcf7	network	medium	xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/test-fingerprint?test_url=https%3A%2F%2Fbrowserleaks.com%2Fjavascript	Check network errors	6	1769739147350	1769746927378			0			[]	[]
+29	6007762d1b4d8271	validation	medium	Failed to update profile: Request failed with status code 409	Check validation errors	6	1769745615675	1769745693080			0			[]	[]
+30	30d6c66e316589bc	network	medium	xmlhttprequest: http://localhost:8765/api/v1/logs?limit=100	Check network errors	5	1769734858744	1769748365897	ml0ehaqh-edighyl1w		0			[]	[]
+31	13be75fa172f7e28	network	medium	xmlhttprequest: http://localhost:8765/api/v1/audit?limit=100	Check network errors	5	1769734858755	1769748365915	ml0ehaqh-edighyl1w		0			[]	[]
+32	28714a1b4d41ae5a	network	medium	xmlhttprequest: http://localhost:8765/api/v1/runs?limit=100	Check network errors	5	1769734858764	1769748365933	ml0ehaqh-edighyl1w		0			[]	[]
+33	d35ef30dc905f093	network	medium	xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/stop	Check network errors	5	1769735368174	1769748069228	ml0eaicb-qcpckycbf		0			[]	[]
+34	cab1933d5e91eaca	network	medium	xmlhttprequest: http://localhost:8766/api/v1/auth/register	Check network errors	5	1769735500168	1769746567072			0			[]	[]
+35	620b64f38af5db5a	network	medium	⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.	Check network errors	4	1769734617410	1769734878833			0			[]	[]
+36	6769955a896479cc	network	medium	⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.	Check network errors	4	1769734617420	1769734878842			0			[]	[]
+37	975df40fb248188f	network	medium	xmlhttprequest: http://localhost:8765/api/v1/dns-resolvers/presets	Check network errors	4	1769735518791	1769746656843			0			[]	[]
+5	de67e3a39ef19135	unknown	medium	Failed to stop profile: Request failed with status code 400	Unknown error. Check console for more details	3	1769746693964	1769748069146	ml0eaicb-qcpckycbf		0			[]	["http://localhost:5173/profiles"]
+8	a7e767ecfb185be4	unknown	medium	Possible crash/abnormal termination detected. Previous page: http://localhost:5173/	Unknown error. Check console for more details	3	1769745600636	1769748361172	ml0ehaqh-edighyl1w		0			[]	["http://localhost:5173/logs"]
+38	738d0fde518abce7	network	medium	xmlhttprequest: http://localhost:8765/api/v1/proxies	Check network errors	3	1769738700033	1769746687821			0			[]	[]
+39	962a5f0ed3100f66	network	medium	Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s Asia/Shanghai 
+    at div
+    at div
+    at http://localhost:5173/src/components/ui/select.tsx:113:8
+    at div
+    at Select (http://localhost:5173/src/components/ui/select.tsx:29:26)
+    at div
+    at div
+    at _c9 (http	Check network errors	3	1769738951274	1769739021110			0			[]	[]
+40	b897403d29021ae8	network	medium	xmlhttprequest: http://localhost:8765/api/v1/browser-logs/run/d3919dbd-1d68-4a0f-bb2c-b28e490a960e?limit=500	Check network errors	2	1769734885341	1769734890344			0			[]	[]
+41	d073009b4f0a57d3	network	medium	[vite] failed to connect to websocket.
+your current setup:
+  (browser) localhost:5173/ <--[HTTP]--> localhost:5173/ (server)
+  (browser) localhost:5173/ <--[WebSocket (failing)]--> localhost:5173/ (server)
+Check out your Vite / network configuration and https://vite.dev/config/server-options.html#server-hmr .	Check network errors	2	1769745497238	1769745500020			0			[]	[]
+42	122bd285d7b95997	network	medium	xmlhttprequest: http://localhost:8765/api/v1/native-shim/endpoints	Check network errors	2	1769745571660	1769746628731			0			[]	[]
+43	39070cc0b0d9690b	network	medium	xmlhttprequest: http://localhost:8765/api/v1/os-helper/adapters	Check network errors	2	1769745571668	1769746628721			0			[]	[]
+44	fc4b535add9e2628	network	medium	xmlhttprequest: http://localhost:8765/api/v1/os-helper/actions?limit=20	Check network errors	2	1769745571677	1769746628740			0			[]	[]
+45	fdd08dfa0372bebb	network	medium	Possible crash/abnormal termination detected. Previous page: http://localhost:5173/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3	Check network errors	2	1769745711713	1769746907659			0			[]	[]
+46	3a3be5dd7fcd3a24	unknown	medium	Slow API: GET /profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status - 3675ms	Check unknown errors	2	1769748086025	1769748086063	ml0eaicb-qcpckycbf		0			[]	[]
+47	757caa7b26a437ea	unknown	medium	Slow API: GET /profiles/8b917592-4310-45d7-8def-0737365b5dd1/status - 3673ms	Check unknown errors	2	1769748086035	1769748086044	ml0eaicb-qcpckycbf		0			[]	[]
+4	d5020489ad715173	unknown	medium	API Error: POST /profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/stop - 400	Unknown error. Check console for more details	1	1769748069138	1769748069138	ml0eaicb-qcpckycbf		0			[]	["/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/stop"]
+7	2b2a563a284d48cd	validation	medium	API Error: POST /profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/start - 409	Resource conflict. Check if resource is locked or in use	1	1769748098165	1769748098165	ml0eaicb-qcpckycbf		0			[]	["/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/start"]
+48	37732acca410ef40	network	medium	xmlhttprequest: http://localhost:8765/api/v1/browser-logs/run/d3919dbd-1d68-4a0f-bb2c-b28e490a960e/summary	Check network errors	1	1769734885349	1769734885349			0			[]	[]
+49	4735bb634b1ec01f	unknown	medium	CSP Violation: worker-src - blob	Check unknown errors	1	1769734962985	1769734962985			0			[]	[]
+50	074a3a526cfc0207	network	medium	Warning: A component is changing an uncontrolled input to be controlled. This is likely caused by the value changing from undefined to a defined value, which should not happen. Decide between using a controlled or uncontrolled input element for the lifetime of the component. More info: https://reactjs.org/link/controlled-components%s 
+    at input
+    at div
+    at _c (http://localhost:5173/src/components/ui/checkbox.tsx:21:11)
+    at div
+    at div
+    at div
+    at DialogPortal (http://localho	Check network errors	1	1769735551869	1769735551869			0			[]	[]
+51	19fe0aa1eac054c7	network	medium	xmlhttprequest: http://localhost:8765/api/v1/dns-resolvers/0c765001-c523-4aab-875e-aa08b784e3a3	Check network errors	1	1769735551935	1769735551935			0			[]	[]
+52	0d4d43db1153f222	network	medium	script: http://localhost:5173/src/pages/ProfileDetailPage.tsx?t=1769739429946	Check network errors	1	1769739528790	1769739528790			0			[]	[]
+53	48cafd487fd212fd	network	medium	script: http://localhost:5173/src/index.css?t=1769739429946	Check network errors	1	1769739528798	1769739528798			0			[]	[]
+54	bf2e3fe5e9cc9bcb	network	medium	script: http://localhost:5173/src/lib/api.ts?t=1769739405285	Check network errors	1	1769739528806	1769739528806			0			[]	[]
+55	776394ea58cfda85	network	medium	xmlhttprequest: http://localhost:8766/api/v1/auth/login	Check network errors	1	1769745520465	1769745520465			0			[]	[]
+56	a2605adff092cae8	network	medium	xmlhttprequest: http://localhost:8765/api/v1/tls-profiles/545ee890-fae0-4809-9530-324dc5387ee0/test	Check network errors	1	1769746635460	1769746635460			0			[]	[]
+57	90799fc20591c1c6	network	medium	xmlhttprequest: http://localhost:8765/api/v1/tls-profiles/545ee890-fae0-4809-9530-324dc5387ee0	Check network errors	1	1769746642985	1769746642985			0			[]	[]
+58	1b22341f577dd41b	network	medium	xmlhttprequest: http://localhost:8765/api/v1/anti-detection/test	Check network errors	1	1769746669784	1769746669784			0			[]	[]
+59	f49b69d4ffd266db	network	medium	xmlhttprequest: http://localhost:8765/api/v1/anti-detection/policies/5b0b96bd-8a91-43fe-92ed-fd90daedffd0	Check network errors	1	1769746677232	1769746677232			0			[]	[]
+60	9b63eb688e008869	validation	medium	Failed to start profile: Request failed with status code 409	Check validation errors	1	1769746704373	1769746704373			0			[]	[]
+61	a3c42ae07ca0e100	network	medium	Possible crash/abnormal termination detected. Previous page: http://localhost:5173/dns	Check network errors	1	1769746721026	1769746721026			0			[]	[]
+62	81db536c9e2dfd27	network	medium	Possible crash/abnormal termination detected. Previous page: http://localhost:5173/profiles	Check network errors	1	1769746791800	1769746791800			0			[]	[]
+63	2b5649e2f697513f	runtime	medium	Failed to export cookies: Request failed with status code 400	Check runtime errors	1	1769746861928	1769746861928			0			[]	[]
+64	a1ac845f41f56c5c	network	medium	xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/cookies/export	Check network errors	1	1769746861936	1769746861936			0			[]	[]
+65	fbd84b3481bea56e	network	medium	xmlhttprequest: http://localhost:8765/api/v1/extension-packs?limit=100	Check network errors	1	1769746867292	1769746867292			0			[]	[]
+66	fc4d5130c43dd57b	network	medium	xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/extension-packs/4919ff26-08a8-4c15-8bbc-437ef02ee6d5	Check network errors	1	1769746872678	1769746872678			0			[]	[]
+67	2b4da7eff4293fbe	network	medium	xmlhttprequest: http://localhost:8765/api/v1/tls-profiles?limit=100	Check network errors	1	1769746878510	1769746878510			0			[]	[]
+68	11476c68b6995875	network	medium	xmlhttprequest: http://localhost:8765/api/v1/dns-resolvers?limit=100	Check network errors	1	1769746878517	1769746878517			0			[]	[]
+69	81e275c77ab1923a	unknown	medium	Slow API: POST /gui-logs/batch - 4305ms	Check unknown errors	1	1769748086054	1769748086054	ml0eaicb-qcpckycbf		0			[]	[]
+70	336c3e11b6519020	unknown	medium	Slow API: GET /profiles/5bc16eb6-ca39-42ae-aeea-62fa14faa51d/status - 7168ms	Check unknown errors	1	1769748098118	1769748098118	ml0eaicb-qcpckycbf		0			[]	[]
+71	18187a8908dc9a98	unknown	medium	Slow API: POST /gui-logs/batch - 8400ms	Check unknown errors	1	1769748098128	1769748098128	ml0eaicb-qcpckycbf		0			[]	[]
+72	7686467e6bc1f10a	unknown	medium	Slow API: POST /gui-logs/batch - 2617ms	Check unknown errors	1	1769748446313	1769748446313	ml0ehaqh-edighyl1w		0			[]	[]

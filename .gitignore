@@ -1,0 +1,57 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Node
+gui/node_modules/
+gui/dist/
+
+# Caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.playwright-mcp/
+
+# Rust
+native/network-shim/target/
+
+# Go
+native/os-helper/bin/
+
+# Generated artifacts
+out/
+data/verification/
+*.db
+
+# Runtime artifacts
+*.log
+nul
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.claude/
+
+# Secrets
+.env
+*.pem
+
+# Temporary files
+*.tmp
+*.temp
+openapi_temp.json

@@ -1,0 +1,75 @@
+[
+  {
+    "id": "test-profile-001",
+    "name": "Test Marketing Profile",
+    "group_name": "marketing",
+    "tags": ["facebook", "ads", "social"],
+    "config_json": {
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+      "viewport": {"width": 1920, "height": 1080},
+      "locale": "en-US",
+      "timezone": "America/New_York"
+    },
+    "engine_type": "chromium",
+    "anti_detection_policy_id": null
+  },
+  {
+    "id": "test-profile-002",
+    "name": "Test QA Profile",
+    "group_name": "qa",
+    "tags": ["testing", "automation"],
+    "config_json": {
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
+      "viewport": {"width": 1440, "height": 900},
+      "locale": "en-GB",
+      "timezone": "Europe/London"
+    },
+    "engine_type": "chromium",
+    "anti_detection_policy_id": null
+  },
+  {
+    "id": "test-profile-003",
+    "name": "Test E-commerce Profile",
+    "group_name": "ecommerce",
+    "tags": ["amazon", "shopping"],
+    "config_json": {
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+      "viewport": {"width": 1366, "height": 768},
+      "locale": "de-DE",
+      "timezone": "Europe/Berlin"
+    },
+    "engine_type": "chromium",
+    "anti_detection_policy_id": "policy-stealth-001"
+  },
+  {
+    "id": "test-profile-004",
+    "name": "Test Development Profile",
+    "group_name": "development",
+    "tags": ["dev", "debug"],
+    "config_json": {
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36",
+      "viewport": {"width": 1920, "height": 1080},
+      "locale": "en-US",
+      "timezone": "America/Los_Angeles",
+      "devtools": true
+    },
+    "engine_type": "chromium",
+    "anti_detection_policy_id": null
+  },
+  {
+    "id": "test-profile-005",
+    "name": "Test Mobile Profile",
+    "group_name": "mobile",
+    "tags": ["mobile", "responsive"],
+    "config_json": {
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_0 like Mac OS X) AppleWebKit/605.1.15",
+      "viewport": {"width": 390, "height": 844},
+      "locale": "en-US",
+      "timezone": "America/Chicago",
+      "isMobile": true,
+      "hasTouch": true
+    },
+    "engine_type": "webkit",
+    "anti_detection_policy_id": null
+  }
+]

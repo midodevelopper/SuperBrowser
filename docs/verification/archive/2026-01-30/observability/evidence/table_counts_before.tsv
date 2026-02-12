@@ -1,0 +1,11 @@
+table	count
+audit_events	141
+gui_logs	5801
+browser_logs	283
+api_request_logs	0
+error_summaries	11
+performance_metrics	0
+profile_lifecycle_events	0
+run_instances	68
+user_sessions	0
+feature_usage	0

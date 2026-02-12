@@ -1,0 +1,68 @@
+[
+  {
+    "error_hash": "2c8f1161af201915",
+    "issue": "orphaned_summary",
+    "summary_value": 5,
+    "computed_value": 0
+  },
+  {
+    "error_hash": "1c31ab65adc20ef7",
+    "issue": "orphaned_summary",
+    "summary_value": 5,
+    "computed_value": 0
+  },
+  {
+    "error_hash": "cf0926b48a7e16db",
+    "issue": "orphaned_summary",
+    "summary_value": 2,
+    "computed_value": 0
+  },
+  {
+    "error_hash": "de67e3a39ef19135",
+    "issue": "occurrence_count_mismatch",
+    "summary_value": 1,
+    "computed_value": 3
+  },
+  {
+    "error_hash": "de67e3a39ef19135",
+    "issue": "first_seen_mismatch",
+    "summary_value": 1769748069156,
+    "computed_value": 1769746693964
+  },
+  {
+    "error_hash": "78f18864f8c38886",
+    "issue": "orphaned_summary",
+    "summary_value": 1,
+    "computed_value": 0
+  },
+  {
+    "error_hash": "a7e767ecfb185be4",
+    "issue": "occurrence_count_mismatch",
+    "summary_value": 1,
+    "computed_value": 3
+  },
+  {
+    "error_hash": "a7e767ecfb185be4",
+    "issue": "first_seen_mismatch",
+    "summary_value": 1769748361185,
+    "computed_value": 1769745600636
+  },
+  {
+    "error_hash": "39976da2cb0bc928",
+    "issue": "orphaned_summary",
+    "summary_value": 1,
+    "computed_value": 0
+  },
+  {
+    "error_hash": "0cf56d819b727a75",
+    "issue": "orphaned_summary",
+    "summary_value": 1,
+    "computed_value": 0
+  },
+  {
+    "error_hash": "5c14069cf6b78e17",
+    "issue": "orphaned_summary",
+    "summary_value": 1,
+    "computed_value": 0
+  }
+]

@@ -1,0 +1,327 @@
+================================================================================
+SUPER BROWSER OBSERVABILITY SYSTEM - AUDIT REPORT
+================================================================================
+Generated: 2026-01-30T05:10:02
+Database: C:\ProgramData\SuperBrowser\data\superbrowser.sqlite
+
+================================================================================
+EXECUTIVE SUMMARY
+================================================================================
+
+The observability system has SIGNIFICANT GAPS requiring immediate attention:
+
+- 12 of 26 tables are EMPTY (46%) - critical telemetry missing
+- 94% of GUI logs (5,466 of 5,801) lack correlation_ids
+- Error aggregation broken: 247 of 251 unique errors NOT in error_summaries
+- 17 crashed run instances detected but lifecycle events not recorded
+- No API request logging, no performance metrics, no user session tracking
+
+OVERALL OBSERVABILITY COVERAGE: 35% (Critical blind spots in API, performance)
+
+================================================================================
+A) KNOWLEDGE GAPS FOUND AND FILLED
+================================================================================
+
+TABLE STATISTICS:
+-----------------
+| Table                      | Count | Status      |
+|----------------------------|-------|-------------|
+| gui_logs                   | 5,801 | POPULATED   |
+| browser_logs               |   283 | POPULATED   |
+| audit_events               |   141 | POPULATED   |
+| run_instances              |    68 | POPULATED   |
+| error_summaries            |    11 | SPARSE      |
+| profiles                   |     7 | POPULATED   |
+| api_request_logs           |     0 | EMPTY       |
+| api_metrics_hourly         |     0 | EMPTY       |
+| performance_metrics        |     0 | EMPTY       |
+| profile_lifecycle_events   |     0 | EMPTY       |
+| system_health_metrics      |     0 | EMPTY       |
+| user_sessions              |     0 | EMPTY       |
+| feature_usage              |     0 | EMPTY       |
+| fingerprint_db_entries     |     0 | EMPTY       |
+| jobs                       |     0 | EMPTY       |
+| native_shim_instances      |     0 | EMPTY       |
+| os_helper_actions          |     0 | EMPTY       |
+| proxies                    |     0 | EMPTY       |
+
+GAPS IDENTIFIED:
+1. API REQUEST LOGGING: Zero visibility into backend request/response cycles
+2. PERFORMANCE METRICS: No page load, render time, or memory tracking
+3. USER SESSIONS: No session tracking or user journey analysis
+4. PROFILE LIFECYCLE: 68 run instances but 0 lifecycle events recorded
+5. ERROR AGGREGATION: Only 11 summaries for 251 unique errors (4% coverage)
+6. CORRELATION: 94% of logs missing correlation_id for cross-system tracing
+
+================================================================================
+B) TOP 10 ERROR CLUSTERS
+================================================================================
+
+Rank | Hash             | Occurrences | Severity | Category | Summary
+-----|------------------|-------------|----------|----------|------------------------
+  1  | 6a0a835b0be8e2b7 |       1,445 | low      | unknown  | API polling: /profiles/{id}/status
+  2  | 62d699df3c1c47d0 |         765 | low      | unknown  | RECURSIVE LOG BUG: logs logging logs
+  3  | 9091e068d14d39ed |         747 | high     | network  | XHR failed: /profiles/{id}/status
+  4  | 903cdda2c466b00a |         729 | high     | network  | XHR failed: /gui-logs/batch
+  5  | d888b454f7e99b52 |         209 | low      | unknown  | API call: GET /profiles
+  6  | d4ebcca0f60f4968 |          99 | high     | network  | XHR failed: /profiles?status=running
+  7  | 841716706c1a896a |          87 | low      | unknown  | API call: GET /profiles/{id}
+  8  | d23bb7671e4c0a2d |          83 | high     | network  | XHR failed: /profiles/{id}
+  9  | acc979f0ed6c8a52 |          73 | low      | unknown  | API request: /profiles/{id}/status
+ 10  | 52e8aa9200b89003 |          69 | high     | network  | XHR failed: /profiles?limit=N
+
+TOTAL HIGH-SEVERITY ERRORS: 1,727 (network failures when backend offline)
+TOTAL INFO/DEBUG LOGS MISCLASSIFIED AS ERRORS: 2,579
+
+================================================================================
+C) ROOT-CAUSE HYPOTHESES PER CLUSTER
+================================================================================
+
+CLUSTER 1: API Polling Logs (1,445 occurrences)
+  ROOT CAUSE: Info-level API request logs being stored in gui_logs with source=console
+  IMPACT: Noise pollution - 25% of logs are not errors
+  EVIDENCE: Messages are "[API] GET /profiles/..." with level=info
+  FIX: Filter info-level API logs from gui_logs OR create separate api_request_logs
+
+CLUSTER 2: Recursive Log Bug (765 occurrences)
+  ROOT CAUSE: gui-logger.ts logs API request payloads which include previous logs
+  IMPACT: Exponential log growth, storage waste, makes debugging harder
+  EVIDENCE: Messages contain nested JSON: "[API] POST /gui-logs/batch {logs:[{message:...}]}"
+  FIX: Exclude log payloads from console logging, or filter /gui-logs from logging
+
+CLUSTER 3-4,6,8,10: Network XHR Failures (1,727 total occurrences)
+  ROOT CAUSE: Backend engine offline or unreachable
+  IMPACT: GUI shows errors when engine not running (expected during development)
+  EVIDENCE: All errors are XMLHttpRequest failures to localhost:8000
+  TIME WINDOW: Clustered during specific periods (backend restart/shutdown)
+  FIX:
+    - Add connection state indicator in GUI
+    - Implement exponential backoff for retries
+    - Don't log expected "backend offline" errors at error level
+
+CLUSTER 5,7,9: API Call Logs (369 occurrences)
+  ROOT CAUSE: Same as Cluster 1 - info logs stored as if errors
+  IMPACT: Noise in error tracking
+  FIX: Same as Cluster 1
+
+================================================================================
+D) ERROR_SUMMARIES INCONSISTENCIES
+================================================================================
+
+ORPHANED SUMMARIES (7 total):
+  - error_hash=2c8f1161af201915: 5 occurrences in summary, 0 in gui_logs
+  - error_hash=1c31ab65adc20ef7: 5 occurrences in summary, 0 in gui_logs
+  - error_hash=cf0926b48a7e16db: 2 occurrences in summary, 0 in gui_logs
+  - error_hash=78f18864f8c38886: 1 occurrence in summary, 0 in gui_logs
+  - error_hash=39976da2cb0bc928: 1 occurrence in summary, 0 in gui_logs
+  - error_hash=0cf56d819b727a75: 1 occurrence in summary, 0 in gui_logs
+  - error_hash=5c14069cf6b78e17: 1 occurrence in summary, 0 in gui_logs
+
+HYPOTHESIS: These summaries were created from logs that have since been deleted
+            OR the normalization algorithm changed, producing different hashes
+
+COUNT MISMATCHES (2 total):
+  - error_hash=de67e3a39ef19135: summary=1, actual=3 (undercounted)
+  - error_hash=a7e767ecfb185be4: summary=1, actual=3 (undercounted)
+
+HYPOTHESIS: Aggregation job not running regularly, counts are stale
+
+================================================================================
+E) PRIORITIZED REMEDIATION PLAN
+================================================================================
+
+SHORT-TERM (This Week) - Difficulty: Low, Effort: S
+-----------------------------------------------
+
+1. FIX RECURSIVE LOG BUG [CRITICAL]
+   File: gui/src/lib/gui-logger.ts
+   Change: Filter out /gui-logs/batch from API request logging
+
+   ```typescript
+   // In the axios interceptor, add:
+   if (config.url?.includes('/gui-logs')) {
+     return config; // Don't log log requests
+   }
+   ```
+
+2. STOP LOGGING INFO AS ERRORS
+   File: gui/src/lib/gui-logger.ts
+   Change: Only send level='error' or level='warn' to gui_logs table
+
+   ```typescript
+   // In sendBatch, filter:
+   const errorLogs = logs.filter(l => ['error', 'warn'].includes(l.level));
+   ```
+
+3. ADD CORRELATION_ID TO ALL REQUESTS
+   File: gui/src/lib/axios.ts
+   Status: Already implemented but not propagating to logs
+
+   ```typescript
+   // Ensure correlation_id is included in every log entry
+   config.headers['X-Correlation-ID'] = sessionCorrelationId;
+   ```
+
+4. RUN ERROR AGGREGATION JOB
+   Create: src/jobs/aggregate_errors.py
+   Schedule: Every 5 minutes via background task
+
+   ```python
+   async def aggregate_errors():
+       """Recompute error_summaries from gui_logs."""
+       # See implementation in tools/analyze_observability.py
+       pass
+   ```
+
+MID-TERM (This Month) - Difficulty: Medium, Effort: M
+----------------------------------------------------
+
+5. POPULATE api_request_logs TABLE
+   File: src/api/main.py (middleware already exists, needs to write to DB)
+
+   ```python
+   @app.middleware("http")
+   async def api_logging_middleware(request: Request, call_next):
+       start = time.time()
+       response = await call_next(request)
+       duration_ms = (time.time() - start) * 1000
+
+       await APIRequestLogRepository.record(
+           method=request.method,
+           endpoint=request.url.path,
+           status_code=response.status_code,
+           duration_ms=duration_ms,
+           request_id=request.headers.get('X-Request-ID'),
+           correlation_id=request.headers.get('X-Correlation-ID'),
+       )
+       return response
+   ```
+
+6. IMPLEMENT PERFORMANCE METRICS
+   File: gui/src/lib/gui-logger.ts (trackPageLoad, trackRenderTime exist)
+   Change: Actually call these functions and send to backend
+
+   ```typescript
+   // On route change:
+   trackPageLoad(window.location.pathname, performance.now() - navigationStart);
+
+   // In React components:
+   useEffect(() => {
+     const renderTime = performance.now() - componentMountStart;
+     trackRenderTime('ProfilesPage', renderTime);
+   }, []);
+   ```
+
+7. ADD PROFILE LIFECYCLE EVENT RECORDING
+   File: src/api/routes/sessions.py
+   Change: Record to profile_lifecycle_events on start/stop/crash
+
+   ```python
+   await ProfileLifecycleRepository.record_event(
+       profile_id=profile_id,
+       event_type='start',  # or 'stop', 'crash'
+       event_category='lifecycle',
+       run_id=run_id,
+       browser_pid=pid,
+   )
+   ```
+
+8. CREATE SYSTEM HEALTH SNAPSHOT JOB
+   File: src/jobs/health_snapshot.py
+   Schedule: Every 1 minute
+
+   ```python
+   async def record_health_snapshot():
+       import psutil
+       await SystemHealthRepository.record_health_snapshot()
+   ```
+
+LONG-TERM (This Quarter) - Difficulty: High, Effort: L
+-----------------------------------------------------
+
+9. IMPLEMENT REAL-TIME ERROR ALERTING
+   - Add WebSocket endpoint for live error streaming
+   - Implement sliding window detection algorithm (see Section F)
+   - Send alerts to GUI notification system
+
+10. ADD USER SESSION TRACKING
+    - Generate session_id on GUI init
+    - Track page views, actions, errors per session
+    - Record session duration and profile interactions
+
+11. IMPLEMENT LOG RETENTION POLICY
+    - Add automated cleanup of logs older than 30 days
+    - Archive to compressed files before deletion
+    - Keep error_summaries indefinitely
+
+12. ADD EXTERNAL ALERTING INTEGRATION
+    - Webhook support for critical errors
+    - Optional Sentry/Datadog integration
+    - Email alerts for threshold breaches
+
+================================================================================
+F) MIGRATION/DDL SNIPPETS FOR REMEDIATIONS
+================================================================================
+
+-- Migration 0020: Add api_request_logs population trigger
+-- (Alternative to middleware if you want DB-level logging)
+
+CREATE TRIGGER IF NOT EXISTS trg_profile_start_lifecycle
+AFTER INSERT ON run_instances
+BEGIN
+    INSERT INTO profile_lifecycle_events (
+        ts, profile_id, event_type, event_category, severity, run_id, browser_pid
+    ) VALUES (
+        strftime('%s', 'now') * 1000,
+        NEW.profile_id,
+        'start',
+        'lifecycle',
+        'info',
+        NEW.id,
+        NEW.pid
+    );
+END;
+
+CREATE TRIGGER IF NOT EXISTS trg_profile_stop_lifecycle
+AFTER UPDATE OF status ON run_instances
+WHEN NEW.status IN ('stopped', 'crashed') AND OLD.status = 'running'
+BEGIN
+    INSERT INTO profile_lifecycle_events (
+        ts, profile_id, event_type, event_category, severity, run_id, exit_code,
+        crash_reason
+    ) VALUES (
+        strftime('%s', 'now') * 1000,
+        NEW.profile_id,
+        NEW.status,
+        'lifecycle',
+        CASE WHEN NEW.status = 'crashed' THEN 'error' ELSE 'info' END,
+        NEW.id,
+        NULL,
+        NEW.error_message
+    );
+END;
+
+-- Index for faster correlation lookups
+CREATE INDEX IF NOT EXISTS idx_guilogs_correlation ON gui_logs(correlation_id)
+WHERE correlation_id IS NOT NULL;
+
+CREATE INDEX IF NOT EXISTS idx_guilogs_profile ON gui_logs(profile_id)
+WHERE profile_id IS NOT NULL;
+
+================================================================================
+G) ALERT THRESHOLDS (Recommended)
+================================================================================
+
+METRIC                          | WARNING    | CRITICAL  | ACTION
+--------------------------------|------------|-----------|------------------------
+Memory Usage (%)                | > 85%      | > 95%     | Restart browser
+API Latency (ms)                | > 2000     | > 5000    | Check backend load
+Error Rate (per 5min)           | > 50       | > 200     | Investigate cluster
+XHR Failure Rate (%)            | > 10%      | > 50%     | Check network/backend
+Crash Rate (per hour)           | > 2        | > 5       | Check browser stability
+GUI Log Batch Failures (per hr) | > 5        | > 20      | Check backend health
+Missing Correlation IDs (%)     | > 20%      | > 50%     | Fix instrumentation
+
+================================================================================
+END OF AUDIT REPORT
+================================================================================

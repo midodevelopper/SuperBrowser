@@ -1,0 +1,196 @@
+{
+  "analysis_timestamp": "2026-01-30T05:10:02.313076",
+  "database_path": "C:\\ProgramData\\SuperBrowser\\data\\superbrowser.sqlite",
+  "table_statistics": {
+    "total_tables": 26,
+    "empty_tables": [
+      "api_metrics_hourly",
+      "api_request_logs",
+      "feature_usage",
+      "fingerprint_db_entries",
+      "jobs",
+      "native_shim_instances",
+      "os_helper_actions",
+      "performance_metrics",
+      "profile_lifecycle_events",
+      "proxies",
+      "system_health_metrics",
+      "user_sessions"
+    ],
+    "populated_tables": {
+      "anti_detection_policies": 22,
+      "audit_events": 141,
+      "bookmarks": 39,
+      "browser_logs": 283,
+      "dns_resolvers": 1,
+      "error_summaries": 11,
+      "extension_packs": 36,
+      "gui_logs": 5801,
+      "profile_extension_packs": 19,
+      "profiles": 7,
+      "run_instances": 68,
+      "settings": 4,
+      "sqlite_sequence": 3,
+      "tls_profiles": 2
+    }
+  },
+  "error_analysis": {
+    "total_gui_logs": 5801,
+    "total_errors": 2202,
+    "unique_error_hashes": 251,
+    "errors_in_summaries": 11,
+    "missing_from_summaries": 247,
+    "inconsistencies": 11
+  },
+  "top_10_errors": [
+    {
+      "error_hash": "6a0a835b0be8e2b7",
+      "normalized_message": "[api] get /profiles/<uuid>/status ",
+      "computed_md5_16": "6a0a835b0be8e2b7",
+      "category_suggested": "unknown",
+      "severity_suggested": "low",
+      "total_occurrences": 1445,
+      "first_seen": 1769734617455,
+      "last_seen": 1769748455856,
+      "sample_correlation_ids": [
+        "ml0ehaqh-edighyl1w",
+        "ml0eaicb-qcpckycbf"
+      ],
+      "sample_profiles": [],
+      "sample_stack_traces": []
+    },
+    {
+      "error_hash": "62d699df3c1c47d0",
+      "normalized_message": "[api] post /gui-logs/batch {\n  \"logs\": [\n    {\n      \"level\": \"info\",\n      \"source\": \"console\",\n      \"message\": \"[api] post /gui-logs/batch {\\n  \\\"logs\\\": [\\n    {\\n      \\\"level\\\": \\\"info\\\",\\n      \\\"source\\\": \\\"console\\\",\\n      \\\"message\\\": \\\"[api] post /gui-logs/batch {\\\\n  \\\\\\\"logs\\\\\\\": [\\\\n    {\\\\n      \\\\\\\"level\\\\\\\": \\\\\\\"info\\\\\\\",\\\\n      \\\\\\\"source\\\\\\\": \\\\\\\"console\\\\\\\",\\\\n      \\\\\\\"message\\\\\\\": \\\\\\\"[api] post /gui-logs/batch {\\\\\\\\n  \\\\\\\\\\\\\\\"logs\\\\\\\\\\\\\\\": [\\\\\\\\n    {\\\\\\\\n      \\\\\\\\\\\\\\\"l",
+      "computed_md5_16": "62d699df3c1c47d0",
+      "category_suggested": "unknown",
+      "severity_suggested": "low",
+      "total_occurrences": 765,
+      "first_seen": 1769734642252,
+      "last_seen": 1769747025528,
+      "sample_correlation_ids": [],
+      "sample_profiles": [],
+      "sample_stack_traces": []
+    },
+    {
+      "error_hash": "9091e068d14d39ed",
+      "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+      "computed_md5_16": "9091e068d14d39ed",
+      "category_suggested": "network",
+      "severity_suggested": "high",
+      "total_occurrences": 747,
+      "first_seen": 1769734617582,
+      "last_seen": 1769742731261,
+      "sample_correlation_ids": [],
+      "sample_profiles": [],
+      "sample_stack_traces": []
+    },
+    {
+      "error_hash": "903cdda2c466b00a",
+      "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+      "computed_md5_16": "903cdda2c466b00a",
+      "category_suggested": "network",
+      "severity_suggested": "high",
+      "total_occurrences": 729,
+      "first_seen": 1769734617781,
+      "last_seen": 1769742731268,
+      "sample_correlation_ids": [],
+      "sample_profiles": [],
+      "sample_stack_traces": []
+    },
+    {
+      "error_hash": "d888b454f7e99b52",
+      "normalized_message": "[api] get /profiles ",
+      "computed_md5_16": "d888b454f7e99b52",
+      "category_suggested": "unknown",
+      "severity_suggested": "low",
+      "total_occurrences": 209,
+      "first_seen": 1769734617435,
+      "last_seen": 1769748361338,
+      "sample_correlation_ids": [
+        "ml0ehaqh-edighyl1w",
+        "ml0eaicb-qcpckycbf",
+        "ml0eaicu-5tiv3lnvo"
+      ],
+      "sample_profiles": [],
+      "sample_stack_traces": []
+    },
+    {
+      "error_hash": "d4ebcca0f60f4968",
+      "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+      "computed_md5_16": "d4ebcca0f60f4968",
+      "category_suggested": "network",
+      "severity_suggested": "high",
+      "total_occurrences": 99,
+      "first_seen": 1769734617564,
+      "last_seen": 1769748361446,
+      "sample_correlation_ids": [
+        "ml0ehaqh-edighyl1w",
+        "ml0eaicb-qcpckycbf",
+        "ml0eaicu-5tiv3lnvo"
+      ],
+      "sample_profiles": [],
+      "sample_stack_traces": []
+    },
+    {
+      "error_hash": "841716706c1a896a",
+      "normalized_message": "[api] get /profiles/<uuid> ",
+      "computed_md5_16": "841716706c1a896a",
+      "category_suggested": "unknown",
+      "severity_suggested": "low",
+      "total_occurrences": 87,
+      "first_seen": 1769734571972,
+      "last_seen": 1769746912395,
+      "sample_correlation_ids": [],
+      "sample_profiles": [],
+      "sample_stack_traces": []
+    },
+    {
+      "error_hash": "d23bb7671e4c0a2d",
+      "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>",
+      "computed_md5_16": "d23bb7671e4c0a2d",
+      "category_suggested": "network",
+      "severity_suggested": "high",
+      "total_occurrences": 83,
+      "first_seen": 1769734617573,
+      "last_seen": 1769746912423,
+      "sample_correlation_ids": [],
+      "sample_profiles": [],
+      "sample_stack_traces": []
+    },
+    {
+      "error_hash": "acc979f0ed6c8a52",
+      "normalized_message": "api request: get /profiles/<uuid>/status",
+      "computed_md5_16": "acc979f0ed6c8a52",
+      "category_suggested": "unknown",
+      "severity_suggested": "low",
+      "total_occurrences": 73,
+      "first_seen": 1769748063548,
+      "last_seen": 1769748455847,
+      "sample_correlation_ids": [
+        "ml0ehaqh-edighyl1w",
+        "ml0eaicb-qcpckycbf"
+      ],
+      "sample_profiles": [],
+      "sample_stack_traces": []
+    },
+    {
+      "error_hash": "52e8aa9200b89003",
+      "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>",
+      "computed_md5_16": "52e8aa9200b89003",
+      "category_suggested": "network",
+      "severity_suggested": "high",
+      "total_occurrences": 69,
+      "first_seen": 1769734751475,
+      "last_seen": 1769748063629,
+      "sample_correlation_ids": [
+        "ml0eaicb-qcpckycbf",
+        "ml0eaicu-5tiv3lnvo"
+      ],
+      "sample_profiles": [],
+      "sample_stack_traces": []
+    }
+  ],
+  "crashed_runs": 17,
+  "missing_correlation_ids": 5466
+}

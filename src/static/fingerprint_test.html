@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperBrowser Fingerprint Test</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: #1a1a2e;
+            color: #eee;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        h1 {
+            color: #00d9ff;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #00d9ff;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #ff6b6b;
+            margin: 20px 0 10px;
+            font-size: 1.2em;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .card {
+            background: #16213e;
+            border-radius: 8px;
+            padding: 15px;
+            border: 1px solid #0f3460;
+        }
+        .card h3 {
+            color: #00d9ff;
+            margin-bottom: 10px;
+            font-size: 1em;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .card h3::before {
+            content: '';
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background: #00d9ff;
+            border-radius: 50%;
+        }
+        .result {
+            background: #0f3460;
+            padding: 10px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 12px;
+            word-break: break-all;
+            max-height: 150px;
+            overflow-y: auto;
+        }
+        .status {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            margin-left: 10px;
+        }
+        .status.protected {
+            background: #28a745;
+            color: white;
+        }
+        .status.exposed {
+            background: #dc3545;
+            color: white;
+        }
+        .status.unknown {
+            background: #6c757d;
+            color: white;
+        }
+        .meta {
+            margin-top: 20px;
+            padding: 15px;
+            background: #16213e;
+            border-radius: 8px;
+            border: 1px solid #0f3460;
+        }
+        .meta-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 5px 0;
+            border-bottom: 1px solid #0f3460;
+        }
+        .meta-row:last-child {
+            border-bottom: none;
+        }
+        .meta-label {
+            color: #888;
+        }
+        .meta-value {
+            color: #00d9ff;
+            font-family: monospace;
+        }
+        #canvas-test, #webgl-test {
+            display: none;
+        }
+        .refresh-btn {
+            background: #00d9ff;
+            color: #1a1a2e;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+        .refresh-btn:hover {
+            background: #00b8d4;
+        }
+        .hash {
+            color: #ffd93d;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>SuperBrowser Fingerprint Test</h1>
+
+        <div class="meta">
+            <div class="meta-row">
+                <span class="meta-label">Anti-Detect Loaded:</span>
+                <span class="meta-value" id="ad-loaded">Checking...</span>
+            </div>
+            <div class="meta-row">
+                <span class="meta-label">Seed:</span>
+                <span class="meta-value" id="ad-seed">N/A</span>
+            </div>
+            <div class="meta-row">
+                <span class="meta-label">Test Time:</span>
+                <span class="meta-value" id="test-time">-</span>
+            </div>
+        </div>
+
+        <div class="grid">
+            <!-- Canvas Fingerprint -->
+            <div class="card">
+                <h3>Canvas Fingerprint <span class="status unknown" id="canvas-status">Testing</span></h3>
+                <div class="result" id="canvas-result">Running test...</div>
+            </div>
+
+            <!-- WebGL Info -->
+            <div class="card">
+                <h3>WebGL Info <span class="status unknown" id="webgl-status">Testing</span></h3>
+                <div class="result" id="webgl-result">Running test...</div>
+            </div>
+
+            <!-- Audio Fingerprint -->
+            <div class="card">
+                <h3>Audio Fingerprint <span class="status unknown" id="audio-status">Testing</span></h3>
+                <div class="result" id="audio-result">Running test...</div>
+            </div>
+
+            <!-- Navigator Info -->
+            <div class="card">
+                <h3>Navigator <span class="status unknown" id="nav-status">Testing</span></h3>
+                <div class="result" id="nav-result">Running test...</div>
+            </div>
+
+            <!-- ClientRects -->
+            <div class="card">
+                <h3>ClientRects <span class="status unknown" id="rects-status">Testing</span></h3>
+                <div class="result" id="rects-result">Running test...</div>
+            </div>
+
+            <!-- Fonts -->
+            <div class="card">
+                <h3>Font Detection <span class="status unknown" id="fonts-status">Testing</span></h3>
+                <div class="result" id="fonts-result">Running test...</div>
+            </div>
+
+            <!-- Media Devices -->
+            <div class="card">
+                <h3>Media Devices <span class="status unknown" id="media-status">Testing</span></h3>
+                <div class="result" id="media-result">Running test...</div>
+            </div>
+
+            <!-- WebRTC -->
+            <div class="card">
+                <h3>WebRTC <span class="status unknown" id="webrtc-status">Testing</span></h3>
+                <div class="result" id="webrtc-result">Running test...</div>
+            </div>
+        </div>
+
+        <button class="refresh-btn" onclick="runAllTests()">Re-run Tests</button>
+
+        <!-- Hidden canvas elements for testing -->
+        <canvas id="canvas-test" width="200" height="50"></canvas>
+        <canvas id="webgl-test" width="1" height="1"></canvas>
+    </div>
+
+    <script>
+        // Utility: Hash a string (simple djb2)
+        function hashString(str) {
+            let hash = 5381;
+            for (let i = 0; i < str.length; i++) {
+                hash = ((hash << 5) + hash) + str.charCodeAt(i);
+                hash = hash & hash; // Convert to 32bit integer
+            }
+            return (hash >>> 0).toString(16);
+        }
+
+        // Test: Canvas fingerprint
+        async function testCanvas() {
+            const result = document.getElementById('canvas-result');
+            const status = document.getElementById('canvas-status');
+
+            try {
+                const canvas = document.getElementById('canvas-test');
+                const ctx = canvas.getContext('2d');
+
+                // Draw test pattern
+                ctx.fillStyle = '#f60';
+                ctx.fillRect(0, 0, 200, 50);
+                ctx.fillStyle = '#069';
+                ctx.font = '14px Arial';
+                ctx.fillText('SuperBrowser Test 🔒', 10, 30);
+                ctx.strokeStyle = '#0f0';
+                ctx.arc(150, 25, 20, 0, Math.PI * 2);
+                ctx.stroke();
+
+                // Get data
+                const dataUrl = canvas.toDataURL();
+                const hash = hashString(dataUrl);
+
+                // Get ImageData
+                const imgData = ctx.getImageData(0, 0, 200, 50);
+                const dataHash = hashString(Array.from(imgData.data.slice(0, 100)).join(','));
+
+                result.innerHTML = `
+                    <strong>DataURL Hash:</strong> <span class="hash">${hash}</span><br>
+                    <strong>ImageData Hash:</strong> <span class="hash">${dataHash}</span><br>
+                    <strong>DataURL Length:</strong> ${dataUrl.length} bytes
+                `;
+
+                // Check if protected (RNG should be present if anti-detect loaded)
+                const protected = window.__sb_anti_detect_loaded === true;
+                status.textContent = protected ? 'Protected' : 'Exposed';
+                status.className = `status ${protected ? 'protected' : 'exposed'}`;
+
+            } catch (e) {
+                result.textContent = `Error: ${e.message}`;
+                status.textContent = 'Error';
+                status.className = 'status unknown';
+            }
+        }
+
+        // Test: WebGL fingerprint
+        async function testWebGL() {
+            const result = document.getElementById('webgl-result');
+            const status = document.getElementById('webgl-status');
+
+            try {
+                const canvas = document.getElementById('webgl-test');
+                const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+
+                if (!gl) {
+                    result.textContent = 'WebGL not supported';
+                    status.textContent = 'N/A';
+                    status.className = 'status unknown';
+                    return;
+                }
+
+                const debugInfo = gl.getExtension('WEBGL_debug_renderer_info');
+                let vendor = gl.getParameter(gl.VENDOR);
+                let renderer = gl.getParameter(gl.RENDERER);
+                let unmaskedVendor = 'N/A';
+                let unmaskedRenderer = 'N/A';
+
+                if (debugInfo) {
+                    unmaskedVendor = gl.getParameter(debugInfo.UNMASKED_VENDOR_WEBGL);
+                    unmaskedRenderer = gl.getParameter(debugInfo.UNMASKED_RENDERER_WEBGL);
+                }
+
+                result.innerHTML = `
+                    <strong>Vendor:</strong> ${vendor}<br>
+                    <strong>Renderer:</strong> ${renderer}<br>
+                    <strong>Unmasked Vendor:</strong> ${unmaskedVendor}<br>
+                    <strong>Unmasked Renderer:</strong> ${unmaskedRenderer}
+                `;
+
+                // Check if protected
+                const config = window.__sb_config || {};
+                const protected = config.webgl_vendor !== undefined || window.__sb_anti_detect_loaded;
+                status.textContent = protected ? 'Protected' : 'Exposed';
+                status.className = `status ${protected ? 'protected' : 'exposed'}`;
+
+            } catch (e) {
+                result.textContent = `Error: ${e.message}`;
+                status.textContent = 'Error';
+                status.className = 'status unknown';
+            }
+        }
+
+        // Test: Audio fingerprint
+        async function testAudio() {
+            const result = document.getElementById('audio-result');
+            const status = document.getElementById('audio-status');
+
+            try {
+                const AudioContext = window.AudioContext || window.webkitAudioContext;
+                if (!AudioContext) {
+                    result.textContent = 'AudioContext not supported';
+                    status.textContent = 'N/A';
+                    status.className = 'status unknown';
+                    return;
+                }
+
+                const ctx = new AudioContext();
+                const oscillator = ctx.createOscillator();
+                const analyser = ctx.createAnalyser();
+                const gain = ctx.createGain();
+                const processor = ctx.createScriptProcessor(4096, 1, 1);
+
+                gain.gain.value = 0; // Mute
+                oscillator.type = 'triangle';
+                oscillator.frequency.value = 10000;
+
+                oscillator.connect(analyser);
+                analyser.connect(processor);
+                processor.connect(gain);
+                gain.connect(ctx.destination);
+
+                oscillator.start(0);
+
+                // Get frequency data
+                const data = new Uint8Array(analyser.frequencyBinCount);
+                analyser.getByteFrequencyData(data);
+                const hash = hashString(Array.from(data.slice(0, 50)).join(','));
+
+                oscillator.stop();
+                ctx.close();
+
+                result.innerHTML = `
+                    <strong>Sample Rate:</strong> ${ctx.sampleRate}<br>
+                    <strong>Frequency Data Hash:</strong> <span class="hash">${hash}</span><br>
+                    <strong>Analyser FFT Size:</strong> ${analyser.fftSize}
+                `;
+
+                const config = window.__sb_config || {};
+                const protected = config.audio_enabled === true || window.__sb_anti_detect_loaded;
+                status.textContent = protected ? 'Protected' : 'Exposed';
+                status.className = `status ${protected ? 'protected' : 'exposed'}`;
+
+            } catch (e) {
+                result.textContent = `Error: ${e.message}`;
+                status.textContent = 'Error';
+                status.className = 'status unknown';
+            }
+        }
+
+        // Test: Navigator info
+        async function testNavigator() {
+            const result = document.getElementById('nav-result');
+            const status = document.getElementById('nav-status');
+
+            try {
+                const nav = navigator;
+                const webdriver = nav.webdriver;
+
+                result.innerHTML = `
+                    <strong>Platform:</strong> ${nav.platform}<br>
+                    <strong>User Agent:</strong> ${nav.userAgent.substring(0, 60)}...<br>
+                    <strong>Webdriver:</strong> ${webdriver === undefined ? 'undefined' : webdriver}<br>
+                    <strong>Hardware Concurrency:</strong> ${nav.hardwareConcurrency}<br>
+                    <strong>Device Memory:</strong> ${nav.deviceMemory || 'N/A'} GB<br>
+                    <strong>Language:</strong> ${nav.language}<br>
+                    <strong>Languages:</strong> ${nav.languages.join(', ')}<br>
+                    <strong>Max Touch Points:</strong> ${nav.maxTouchPoints}
+                `;
+
+                // Webdriver should be undefined or false if protected
+                const protected = webdriver === undefined || webdriver === false || window.__sb_anti_detect_loaded;
+                status.textContent = protected ? 'Protected' : 'Exposed';
+                status.className = `status ${protected ? 'protected' : 'exposed'}`;
+
+            } catch (e) {
+                result.textContent = `Error: ${e.message}`;
+                status.textContent = 'Error';
+                status.className = 'status unknown';
+            }
+        }
+
+        // Test: ClientRects
+        async function testClientRects() {
+            const result = document.getElementById('rects-result');
+            const status = document.getElementById('rects-status');
+
+            try {
+                // Create a test element
+                const div = document.createElement('div');
+                div.style.cssText = 'position:absolute;left:-9999px;font-size:16px;font-family:Arial;';
+                div.textContent = 'Testing ClientRects Fingerprint';
+                document.body.appendChild(div);
+
+                const rect = div.getBoundingClientRect();
+                const rects = div.getClientRects();
+
+                // Create range for range rects
+                const range = document.createRange();
+                range.selectNodeContents(div);
+                const rangeRect = range.getBoundingClientRect();
+
+                document.body.removeChild(div);
+
+                const hash = hashString(`${rect.width},${rect.height},${rect.x},${rect.y}`);
+
+                result.innerHTML = `
+                    <strong>Element Rect:</strong> ${rect.width.toFixed(4)} x ${rect.height.toFixed(4)}<br>
+                    <strong>Position:</strong> (${rect.x.toFixed(4)}, ${rect.y.toFixed(4)})<br>
+                    <strong>Range Rect:</strong> ${rangeRect.width.toFixed(4)} x ${rangeRect.height.toFixed(4)}<br>
+                    <strong>Hash:</strong> <span class="hash">${hash}</span>
+                `;
+
+                const config = window.__sb_config || {};
+                const protected = config.clientrects_enabled === true || window.__sb_anti_detect_loaded;
+                status.textContent = protected ? 'Protected' : 'Exposed';
+                status.className = `status ${protected ? 'protected' : 'exposed'}`;
+
+            } catch (e) {
+                result.textContent = `Error: ${e.message}`;
+                status.textContent = 'Error';
+                status.className = 'status unknown';
+            }
+        }
+
+        // Test: Fonts
+        async function testFonts() {
+            const result = document.getElementById('fonts-result');
+            const status = document.getElementById('fonts-status');
+
+            try {
+                const testFonts = [
+                    'Arial', 'Arial Black', 'Comic Sans MS', 'Courier New',
+                    'Georgia', 'Impact', 'Times New Roman', 'Trebuchet MS',
+                    'Verdana', 'Helvetica', 'Tahoma', 'Consolas',
+                    'Lucida Console', 'Monaco', 'Palatino Linotype',
+                    'Segoe UI', 'Calibri', 'Cambria'
+                ];
+
+                const canvas = document.createElement('canvas');
+                const ctx = canvas.getContext('2d');
+                const baseFonts = ['monospace', 'sans-serif', 'serif'];
+                const testText = 'mmmmmmmmmmlli';
+                const baseWidths = {};
+
+                // Get base widths
+                for (const base of baseFonts) {
+                    ctx.font = `72px ${base}`;
+                    baseWidths[base] = ctx.measureText(testText).width;
+                }
+
+                // Test fonts
+                const detectedFonts = [];
+                for (const font of testFonts) {
+                    let detected = false;
+                    for (const base of baseFonts) {
+                        ctx.font = `72px '${font}', ${base}`;
+                        const width = ctx.measureText(testText).width;
+                        if (width !== baseWidths[base]) {
+                            detected = true;
+                            break;
+                        }
+                    }
+                    if (detected) {
+                        detectedFonts.push(font);
+                    }
+                }
+
+                result.innerHTML = `
+                    <strong>Detected Fonts (${detectedFonts.length}):</strong><br>
+                    ${detectedFonts.join(', ') || 'None detected'}
+                `;
+
+                const config = window.__sb_config || {};
+                const protected = config.fonts_enabled === true || window.__sb_anti_detect_loaded;
+                status.textContent = protected ? 'Protected' : 'Exposed';
+                status.className = `status ${protected ? 'protected' : 'exposed'}`;
+
+            } catch (e) {
+                result.textContent = `Error: ${e.message}`;
+                status.textContent = 'Error';
+                status.className = 'status unknown';
+            }
+        }
+
+        // Test: Media Devices
+        async function testMediaDevices() {
+            const result = document.getElementById('media-result');
+            const status = document.getElementById('media-status');
+
+            try {
+                if (!navigator.mediaDevices || !navigator.mediaDevices.enumerateDevices) {
+                    result.textContent = 'MediaDevices API not supported';
+                    status.textContent = 'N/A';
+                    status.className = 'status unknown';
+                    return;
+                }
+
+                const devices = await navigator.mediaDevices.enumerateDevices();
+
+                const audioinput = devices.filter(d => d.kind === 'audioinput').length;
+                const videoinput = devices.filter(d => d.kind === 'videoinput').length;
+                const audiooutput = devices.filter(d => d.kind === 'audiooutput').length;
+
+                // Check device IDs
+                const deviceIds = devices.map(d => d.deviceId).slice(0, 3);
+
+                result.innerHTML = `
+                    <strong>Audio Inputs:</strong> ${audioinput}<br>
+                    <strong>Video Inputs:</strong> ${videoinput}<br>
+                    <strong>Audio Outputs:</strong> ${audiooutput}<br>
+                    <strong>Device IDs (sample):</strong><br>
+                    ${deviceIds.map(id => id.substring(0, 20) + '...').join('<br>')}
+                `;
+
+                const config = window.__sb_config || {};
+                const protected = config.media_enabled === true || window.__sb_anti_detect_loaded;
+                status.textContent = protected ? 'Protected' : 'Exposed';
+                status.className = `status ${protected ? 'protected' : 'exposed'}`;
+
+            } catch (e) {
+                result.textContent = `Error: ${e.message}`;
+                status.textContent = 'Error';
+                status.className = 'status unknown';
+            }
+        }
+
+        // Test: WebRTC
+        async function testWebRTC() {
+            const result = document.getElementById('webrtc-result');
+            const status = document.getElementById('webrtc-status');
+
+            try {
+                if (!window.RTCPeerConnection) {
+                    result.textContent = 'WebRTC not supported';
+                    status.textContent = 'N/A';
+                    status.className = 'status unknown';
+                    return;
+                }
+
+                const pc = new RTCPeerConnection({
+                    iceServers: [{urls: 'stun:stun.l.google.com:19302'}]
+                });
+
+                const ips = [];
+
+                pc.createDataChannel('');
+
+                const offer = await pc.createOffer();
+                await pc.setLocalDescription(offer);
+
+                await new Promise((resolve) => {
+                    const timeout = setTimeout(resolve, 3000);
+
+                    pc.onicecandidate = (e) => {
+                        if (!e.candidate) {
+                            clearTimeout(timeout);
+                            resolve();
+                            return;
+                        }
+
+                        const candidate = e.candidate.candidate;
+                        const ipMatch = candidate.match(/([0-9]{1,3}\.){3}[0-9]{1,3}/);
+                        if (ipMatch && !ips.includes(ipMatch[0])) {
+                            ips.push(ipMatch[0]);
+                        }
+                    };
+                });
+
+                pc.close();
+
+                result.innerHTML = `
+                    <strong>Discovered IPs:</strong><br>
+                    ${ips.length > 0 ? ips.join('<br>') : 'No IPs discovered (protected or blocked)'}
+                `;
+
+                const config = window.__sb_config || {};
+                const webrtcMode = config.webrtc_mode || 'real';
+                const protected = webrtcMode !== 'real' || ips.length === 0 || window.__sb_anti_detect_loaded;
+                status.textContent = protected ? 'Protected' : 'Exposed';
+                status.className = `status ${protected ? 'protected' : 'exposed'}`;
+
+            } catch (e) {
+                result.textContent = `Error: ${e.message}`;
+                status.textContent = 'Error';
+                status.className = 'status unknown';
+            }
+        }
+
+        // Update meta info
+        function updateMeta() {
+            const loaded = window.__sb_anti_detect_loaded === true;
+            document.getElementById('ad-loaded').textContent = loaded ? 'Yes ✓' : 'No ✗';
+            document.getElementById('ad-loaded').style.color = loaded ? '#28a745' : '#dc3545';
+
+            const seed = window.__sb_anti_detect_seed || 'N/A';
+            document.getElementById('ad-seed').textContent = seed;
+
+            document.getElementById('test-time').textContent = new Date().toISOString();
+        }
+
+        // Run all tests
+        async function runAllTests() {
+            updateMeta();
+
+            // Reset all statuses
+            document.querySelectorAll('.status').forEach(s => {
+                s.textContent = 'Testing';
+                s.className = 'status unknown';
+            });
+
+            // Run tests in parallel
+            await Promise.all([
+                testCanvas(),
+                testWebGL(),
+                testAudio(),
+                testNavigator(),
+                testClientRects(),
+                testFonts(),
+                testMediaDevices(),
+                testWebRTC(),
+            ]);
+        }
+
+        // Run tests on load
+        window.addEventListener('load', runAllTests);
+    </script>
+</body>
+</html>

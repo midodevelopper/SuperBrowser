@@ -1,0 +1,683 @@
+{
+  "timestamp": "2026-01-30T05:30:05Z",
+  "db_path": "C:\\ProgramData\\SuperBrowser\\data\\superbrowser.sqlite",
+  "total_error_logs": 2202,
+  "computed_unique_hashes": 65,
+  "existing_summaries": 11,
+  "orphaned_summaries": [
+    {
+      "error_hash": "2c8f1161af201915",
+      "occurrence_count": 5,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running",
+      "reason": "No matching gui_logs found with this hash"
+    },
+    {
+      "error_hash": "1c31ab65adc20ef7",
+      "occurrence_count": 5,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1",
+      "reason": "No matching gui_logs found with this hash"
+    },
+    {
+      "error_hash": "cf0926b48a7e16db",
+      "occurrence_count": 2,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/health",
+      "reason": "No matching gui_logs found with this hash"
+    },
+    {
+      "error_hash": "78f18864f8c38886",
+      "occurrence_count": 1,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/stop",
+      "reason": "No matching gui_logs found with this hash"
+    },
+    {
+      "error_hash": "39976da2cb0bc928",
+      "occurrence_count": 1,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/logs?limit=100",
+      "reason": "No matching gui_logs found with this hash"
+    },
+    {
+      "error_hash": "0cf56d819b727a75",
+      "occurrence_count": 1,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/audit?limit=100",
+      "reason": "No matching gui_logs found with this hash"
+    },
+    {
+      "error_hash": "5c14069cf6b78e17",
+      "occurrence_count": 1,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/runs?limit=100",
+      "reason": "No matching gui_logs found with this hash"
+    }
+  ],
+  "missing_from_summaries": [
+    {
+      "error_hash": "620b64f38af5db5a",
+      "computed_count": 4,
+      "first_message": "\u26a0\ufe0f React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more informa",
+      "sample_ids": [
+        342,
+        443,
+        621,
+        718
+      ]
+    },
+    {
+      "error_hash": "6769955a896479cc",
+      "computed_count": 4,
+      "first_message": "\u26a0\ufe0f React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see http",
+      "sample_ids": [
+        343,
+        444,
+        622,
+        719
+      ]
+    },
+    {
+      "error_hash": "d4ebcca0f60f4968",
+      "computed_count": 99,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running",
+      "sample_ids": [
+        357,
+        409,
+        468,
+        488,
+        636
+      ]
+    },
+    {
+      "error_hash": "d23bb7671e4c0a2d",
+      "computed_count": 83,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11",
+      "sample_ids": [
+        358,
+        408,
+        410,
+        411,
+        466
+      ]
+    },
+    {
+      "error_hash": "9091e068d14d39ed",
+      "computed_count": 747,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/status",
+      "sample_ids": [
+        359,
+        379,
+        383,
+        387,
+        391
+      ]
+    },
+    {
+      "error_hash": "21187a4405e19510",
+      "computed_count": 38,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/anti-detection/policies",
+      "sample_ids": [
+        360,
+        453,
+        639,
+        1386,
+        1500
+      ]
+    },
+    {
+      "error_hash": "625bd5419ab6fad1",
+      "computed_count": 38,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/anti-detection/presets",
+      "sample_ids": [
+        361,
+        464,
+        640,
+        1384,
+        1501
+      ]
+    },
+    {
+      "error_hash": "883efa9d2400b1b6",
+      "computed_count": 63,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/cookies",
+      "sample_ids": [
+        362,
+        375,
+        455,
+        476,
+        641
+      ]
+    },
+    {
+      "error_hash": "541a0bf50c10ec9f",
+      "computed_count": 32,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/bookmarks",
+      "sample_ids": [
+        363,
+        457,
+        642,
+        1388,
+        1503
+      ]
+    },
+    {
+      "error_hash": "d67cebf0cc040132",
+      "computed_count": 32,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/bookmarks/folders",
+      "sample_ids": [
+        364,
+        459,
+        643,
+        1389,
+        1504
+      ]
+    },
+    {
+      "error_hash": "cef2a8471489f66a",
+      "computed_count": 32,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/extension-packs",
+      "sample_ids": [
+        366,
+        461,
+        644,
+        1390,
+        1509
+      ]
+    },
+    {
+      "error_hash": "d279beb0dba277fd",
+      "computed_count": 33,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/extension-packs",
+      "sample_ids": [
+        367,
+        463,
+        645,
+        1391,
+        1505
+      ]
+    },
+    {
+      "error_hash": "459ff5ed3ca931db",
+      "computed_count": 34,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/tls-profiles",
+      "sample_ids": [
+        368,
+        465,
+        647,
+        1392,
+        1506
+      ]
+    },
+    {
+      "error_hash": "4deed472c9ef9f3d",
+      "computed_count": 37,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/dns-resolvers",
+      "sample_ids": [
+        369,
+        467,
+        648,
+        1393,
+        1507
+      ]
+    },
+    {
+      "error_hash": "903cdda2c466b00a",
+      "computed_count": 729,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch",
+      "sample_ids": [
+        370,
+        371,
+        373,
+        377,
+        381
+      ]
+    },
+    {
+      "error_hash": "2d53d01211d1add9",
+      "computed_count": 26,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/health",
+      "sample_ids": [
+        484,
+        723,
+        778,
+        787,
+        957
+      ]
+    },
+    {
+      "error_hash": "52e8aa9200b89003",
+      "computed_count": 69,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1",
+      "sample_ids": [
+        485,
+        489,
+        497,
+        498,
+        784
+      ]
+    },
+    {
+      "error_hash": "30d6c66e316589bc",
+      "computed_count": 5,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/logs?limit=100",
+      "sample_ids": [
+        710,
+        728,
+        5124,
+        5382,
+        6039
+      ]
+    },
+    {
+      "error_hash": "13be75fa172f7e28",
+      "computed_count": 5,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/audit?limit=100",
+      "sample_ids": [
+        711,
+        729,
+        5126,
+        5383,
+        6040
+      ]
+    },
+    {
+      "error_hash": "28714a1b4d41ae5a",
+      "computed_count": 5,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/runs?limit=100",
+      "sample_ids": [
+        712,
+        730,
+        5128,
+        5384,
+        6041
+      ]
+    },
+    {
+      "error_hash": "b897403d29021ae8",
+      "computed_count": 2,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/browser-logs/run/d3919dbd-1d68-4a0f-bb2c-b28e490a960e?limit=500",
+      "sample_ids": [
+        736,
+        741
+      ]
+    },
+    {
+      "error_hash": "37732acca410ef40",
+      "computed_count": 1,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/browser-logs/run/d3919dbd-1d68-4a0f-bb2c-b28e490a960e/summary",
+      "sample_ids": [
+        737
+      ]
+    },
+    {
+      "error_hash": "4735bb634b1ec01f",
+      "computed_count": 1,
+      "first_message": "CSP Violation: worker-src - blob",
+      "sample_ids": [
+        770
+      ]
+    },
+    {
+      "error_hash": "2837d31d61623769",
+      "computed_count": 6,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/start",
+      "sample_ids": [
+        1106,
+        1471,
+        4504,
+        5187,
+        5543
+      ]
+    },
+    {
+      "error_hash": "d35ef30dc905f093",
+      "computed_count": 5,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/stop",
+      "sample_ids": [
+        1329,
+        4819,
+        5497,
+        5643,
+        5920
+      ]
+    },
+    {
+      "error_hash": "cab1933d5e91eaca",
+      "computed_count": 5,
+      "first_message": "xmlhttprequest: http://localhost:8766/api/v1/auth/register",
+      "sample_ids": [
+        1542,
+        1549,
+        1558,
+        5101,
+        5361
+      ]
+    },
+    {
+      "error_hash": "975df40fb248188f",
+      "computed_count": 4,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/dns-resolvers/presets",
+      "sample_ids": [
+        1576,
+        5148,
+        5422,
+        5436
+      ]
+    },
+    {
+      "error_hash": "074a3a526cfc0207",
+      "computed_count": 1,
+      "first_message": "Warning: A component is changing an uncontrolled input to be controlled. This is likely caused by the value changing from undefined to a defined value, which should not happen. Decide between using a ",
+      "sample_ids": [
+        1591
+      ]
+    },
+    {
+      "error_hash": "19fe0aa1eac054c7",
+      "computed_count": 1,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/dns-resolvers/0c765001-c523-4aab-875e-aa08b784e3a3",
+      "sample_ids": [
+        1596
+      ]
+    },
+    {
+      "error_hash": "738d0fde518abce7",
+      "computed_count": 3,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/proxies",
+      "sample_ids": [
+        1924,
+        5155,
+        5467
+      ]
+    },
+    {
+      "error_hash": "962a5f0ed3100f66",
+      "computed_count": 3,
+      "first_message": "Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or o",
+      "sample_ids": [
+        2342,
+        2383,
+        2431
+      ]
+    },
+    {
+      "error_hash": "4c4dfd4ebcc1fcf7",
+      "computed_count": 6,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/test-fingerprint?test_url=https%3A%2F%2Fbrowserleaks.com%2Fjavascript",
+      "sample_ids": [
+        2606,
+        2669,
+        4968,
+        5009,
+        5264
+      ]
+    },
+    {
+      "error_hash": "0d4d43db1153f222",
+      "computed_count": 1,
+      "first_message": "script: http://localhost:5173/src/pages/ProfileDetailPage.tsx?t=1769739429946",
+      "sample_ids": [
+        2720
+      ]
+    },
+    {
+      "error_hash": "48cafd487fd212fd",
+      "computed_count": 1,
+      "first_message": "script: http://localhost:5173/src/index.css?t=1769739429946",
+      "sample_ids": [
+        2721
+      ]
+    },
+    {
+      "error_hash": "bf2e3fe5e9cc9bcb",
+      "computed_count": 1,
+      "first_message": "script: http://localhost:5173/src/lib/api.ts?t=1769739405285",
+      "sample_ids": [
+        2722
+      ]
+    },
+    {
+      "error_hash": "d073009b4f0a57d3",
+      "computed_count": 2,
+      "first_message": "[vite] failed to connect to websocket.\nyour current setup:\n  (browser) localhost:5173/ <--[HTTP]--> localhost:5173/ (server)\n  (browser) localhost:5173/ <--[WebSocket (failing)]--> localhost:5173/ (se",
+      "sample_ids": [
+        5051,
+        5064
+      ]
+    },
+    {
+      "error_hash": "776394ea58cfda85",
+      "computed_count": 1,
+      "first_message": "xmlhttprequest: http://localhost:8766/api/v1/auth/login",
+      "sample_ids": [
+        5096
+      ]
+    },
+    {
+      "error_hash": "122bd285d7b95997",
+      "computed_count": 2,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/native-shim/endpoints",
+      "sample_ids": [
+        5145,
+        5407
+      ]
+    },
+    {
+      "error_hash": "39070cc0b0d9690b",
+      "computed_count": 2,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/os-helper/adapters",
+      "sample_ids": [
+        5146,
+        5406
+      ]
+    },
+    {
+      "error_hash": "fc4b535add9e2628",
+      "computed_count": 2,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/os-helper/actions?limit=20",
+      "sample_ids": [
+        5147,
+        5408
+      ]
+    },
+    {
+      "error_hash": "6007762d1b4d8271",
+      "computed_count": 6,
+      "first_message": "Failed to update profile: Request failed with status code 409",
+      "sample_ids": [
+        5207,
+        5214,
+        5224,
+        5238,
+        5248
+      ]
+    },
+    {
+      "error_hash": "fdd08dfa0372bebb",
+      "computed_count": 2,
+      "first_message": "Possible crash/abnormal termination detected. Previous page: http://localhost:5173/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3",
+      "sample_ids": [
+        5265,
+        5758
+      ]
+    },
+    {
+      "error_hash": "a2605adff092cae8",
+      "computed_count": 1,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/tls-profiles/545ee890-fae0-4809-9530-324dc5387ee0/test",
+      "sample_ids": [
+        5414
+      ]
+    },
+    {
+      "error_hash": "90799fc20591c1c6",
+      "computed_count": 1,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/tls-profiles/545ee890-fae0-4809-9530-324dc5387ee0",
+      "sample_ids": [
+        5419
+      ]
+    },
+    {
+      "error_hash": "1b22341f577dd41b",
+      "computed_count": 1,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/anti-detection/test",
+      "sample_ids": [
+        5448
+      ]
+    },
+    {
+      "error_hash": "f49b69d4ffd266db",
+      "computed_count": 1,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/anti-detection/policies/5b0b96bd-8a91-43fe-92ed-fd90daedffd0",
+      "sample_ids": [
+        5453
+      ]
+    },
+    {
+      "error_hash": "9b63eb688e008869",
+      "computed_count": 1,
+      "first_message": "Failed to start profile: Request failed with status code 409",
+      "sample_ids": [
+        5541
+      ]
+    },
+    {
+      "error_hash": "a3c42ae07ca0e100",
+      "computed_count": 1,
+      "first_message": "Possible crash/abnormal termination detected. Previous page: http://localhost:5173/dns",
+      "sample_ids": [
+        5567
+      ]
+    },
+    {
+      "error_hash": "81db536c9e2dfd27",
+      "computed_count": 1,
+      "first_message": "Possible crash/abnormal termination detected. Previous page: http://localhost:5173/profiles",
+      "sample_ids": [
+        5682
+      ]
+    },
+    {
+      "error_hash": "2b5649e2f697513f",
+      "computed_count": 1,
+      "first_message": "Failed to export cookies: Request failed with status code 400",
+      "sample_ids": [
+        5724
+      ]
+    },
+    {
+      "error_hash": "a1ac845f41f56c5c",
+      "computed_count": 1,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/cookies/export",
+      "sample_ids": [
+        5725
+      ]
+    },
+    {
+      "error_hash": "fbd84b3481bea56e",
+      "computed_count": 1,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/extension-packs?limit=100",
+      "sample_ids": [
+        5737
+      ]
+    },
+    {
+      "error_hash": "fc4d5130c43dd57b",
+      "computed_count": 1,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/extension-packs/4919ff26-08a8-4c15-8bbc-437ef02ee6d5",
+      "sample_ids": [
+        5743
+      ]
+    },
+    {
+      "error_hash": "2b4da7eff4293fbe",
+      "computed_count": 1,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/tls-profiles?limit=100",
+      "sample_ids": [
+        5747
+      ]
+    },
+    {
+      "error_hash": "11476c68b6995875",
+      "computed_count": 1,
+      "first_message": "xmlhttprequest: http://localhost:8765/api/v1/dns-resolvers?limit=100",
+      "sample_ids": [
+        5748
+      ]
+    },
+    {
+      "error_hash": "3a3be5dd7fcd3a24",
+      "computed_count": 2,
+      "first_message": "Slow API: GET /profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status - 3675ms",
+      "sample_ids": [
+        5979,
+        5983
+      ]
+    },
+    {
+      "error_hash": "757caa7b26a437ea",
+      "computed_count": 2,
+      "first_message": "Slow API: GET /profiles/8b917592-4310-45d7-8def-0737365b5dd1/status - 3673ms",
+      "sample_ids": [
+        5980,
+        5981
+      ]
+    },
+    {
+      "error_hash": "81e275c77ab1923a",
+      "computed_count": 1,
+      "first_message": "Slow API: POST /gui-logs/batch - 4305ms",
+      "sample_ids": [
+        5982
+      ]
+    },
+    {
+      "error_hash": "336c3e11b6519020",
+      "computed_count": 1,
+      "first_message": "Slow API: GET /profiles/5bc16eb6-ca39-42ae-aeea-62fa14faa51d/status - 7168ms",
+      "sample_ids": [
+        5990
+      ]
+    },
+    {
+      "error_hash": "18187a8908dc9a98",
+      "computed_count": 1,
+      "first_message": "Slow API: POST /gui-logs/batch - 8400ms",
+      "sample_ids": [
+        5991
+      ]
+    },
+    {
+      "error_hash": "7686467e6bc1f10a",
+      "computed_count": 1,
+      "first_message": "Slow API: POST /gui-logs/batch - 2617ms",
+      "sample_ids": [
+        6125
+      ]
+    }
+  ],
+  "count_mismatches": [
+    {
+      "error_hash": "a7e767ecfb185be4",
+      "summary_count": 1,
+      "computed_count": 3,
+      "difference": 2
+    },
+    {
+      "error_hash": "de67e3a39ef19135",
+      "summary_count": 1,
+      "computed_count": 3,
+      "difference": 2
+    }
+  ],
+  "timestamp_mismatches": [
+    {
+      "error_hash": "a7e767ecfb185be4",
+      "field": "first_seen",
+      "summary_value": 1769748361185,
+      "computed_value": 1769745600636
+    },
+    {
+      "error_hash": "de67e3a39ef19135",
+      "field": "first_seen",
+      "summary_value": 1769748069156,
+      "computed_value": 1769746693964
+    }
+  ],
+  "rows_fixed": 70
+}

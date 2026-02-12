@@ -1,0 +1,60 @@
+[
+  {
+    "id": "test-pack-001",
+    "name": "Privacy Pack",
+    "description": "Extensions for enhanced privacy and ad blocking",
+    "extensions": [
+      {
+        "id": "ext-ublock",
+        "name": "uBlock Origin",
+        "version": "1.54.0",
+        "enabled": true,
+        "path": "extensions/ublock-origin",
+        "manifest_version": 3
+      },
+      {
+        "id": "ext-privacy-badger",
+        "name": "Privacy Badger",
+        "version": "2023.11.1",
+        "enabled": true,
+        "path": "extensions/privacy-badger",
+        "manifest_version": 3
+      },
+      {
+        "id": "ext-decentraleyes",
+        "name": "Decentraleyes",
+        "version": "2.0.18",
+        "enabled": true,
+        "path": "extensions/decentraleyes",
+        "manifest_version": 2
+      }
+    ],
+    "created_at": "2024-01-15T10:00:00Z",
+    "updated_at": "2024-01-20T15:30:00Z"
+  },
+  {
+    "id": "test-pack-002",
+    "name": "Automation Pack",
+    "description": "Extensions useful for automation and testing",
+    "extensions": [
+      {
+        "id": "ext-xpath-helper",
+        "name": "XPath Helper",
+        "version": "2.0.3",
+        "enabled": true,
+        "path": "extensions/xpath-helper",
+        "manifest_version": 2
+      },
+      {
+        "id": "ext-json-viewer",
+        "name": "JSON Viewer",
+        "version": "1.1.0",
+        "enabled": true,
+        "path": "extensions/json-viewer",
+        "manifest_version": 3
+      }
+    ],
+    "created_at": "2024-01-10T08:00:00Z",
+    "updated_at": "2024-01-18T12:00:00Z"
+  }
+]

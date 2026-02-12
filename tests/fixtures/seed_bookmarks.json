@@ -1,0 +1,162 @@
+[
+  {
+    "id": "bm-001",
+    "profile_id": "test-profile-001",
+    "title": "Google",
+    "url": "https://www.google.com",
+    "folder": "Search Engines",
+    "created_at": "2024-01-01T10:00:00Z"
+  },
+  {
+    "id": "bm-002",
+    "profile_id": "test-profile-001",
+    "title": "Facebook Ads Manager",
+    "url": "https://business.facebook.com/adsmanager",
+    "folder": "Marketing",
+    "created_at": "2024-01-02T11:00:00Z"
+  },
+  {
+    "id": "bm-003",
+    "profile_id": "test-profile-001",
+    "title": "Twitter Analytics",
+    "url": "https://analytics.twitter.com",
+    "folder": "Marketing",
+    "created_at": "2024-01-03T09:00:00Z"
+  },
+  {
+    "id": "bm-004",
+    "profile_id": "test-profile-002",
+    "title": "Playwright Documentation",
+    "url": "https://playwright.dev/docs/intro",
+    "folder": "Testing",
+    "created_at": "2024-01-04T14:00:00Z"
+  },
+  {
+    "id": "bm-005",
+    "profile_id": "test-profile-002",
+    "title": "Jest Documentation",
+    "url": "https://jestjs.io/docs/getting-started",
+    "folder": "Testing",
+    "created_at": "2024-01-05T10:30:00Z"
+  },
+  {
+    "id": "bm-006",
+    "profile_id": "test-profile-003",
+    "title": "Amazon Seller Central",
+    "url": "https://sellercentral.amazon.com",
+    "folder": "E-commerce",
+    "created_at": "2024-01-06T08:00:00Z"
+  },
+  {
+    "id": "bm-007",
+    "profile_id": "test-profile-003",
+    "title": "eBay Seller Hub",
+    "url": "https://www.ebay.com/sh/ovw",
+    "folder": "E-commerce",
+    "created_at": "2024-01-07T09:15:00Z"
+  },
+  {
+    "id": "bm-008",
+    "profile_id": "test-profile-003",
+    "title": "Shopify Admin",
+    "url": "https://admin.shopify.com",
+    "folder": "E-commerce",
+    "created_at": "2024-01-08T11:00:00Z"
+  },
+  {
+    "id": "bm-009",
+    "profile_id": "test-profile-004",
+    "title": "GitHub",
+    "url": "https://github.com",
+    "folder": "Development",
+    "created_at": "2024-01-09T10:00:00Z"
+  },
+  {
+    "id": "bm-010",
+    "profile_id": "test-profile-004",
+    "title": "Stack Overflow",
+    "url": "https://stackoverflow.com",
+    "folder": "Development",
+    "created_at": "2024-01-10T13:00:00Z"
+  },
+  {
+    "id": "bm-011",
+    "profile_id": "test-profile-004",
+    "title": "MDN Web Docs",
+    "url": "https://developer.mozilla.org",
+    "folder": "Documentation",
+    "created_at": "2024-01-11T08:30:00Z"
+  },
+  {
+    "id": "bm-012",
+    "profile_id": "test-profile-004",
+    "title": "Python Documentation",
+    "url": "https://docs.python.org/3/",
+    "folder": "Documentation",
+    "created_at": "2024-01-12T09:00:00Z"
+  },
+  {
+    "id": "bm-013",
+    "profile_id": "test-profile-005",
+    "title": "Apple Developer",
+    "url": "https://developer.apple.com",
+    "folder": "Mobile",
+    "created_at": "2024-01-13T10:00:00Z"
+  },
+  {
+    "id": "bm-014",
+    "profile_id": "test-profile-005",
+    "title": "Android Developers",
+    "url": "https://developer.android.com",
+    "folder": "Mobile",
+    "created_at": "2024-01-14T11:00:00Z"
+  },
+  {
+    "id": "bm-015",
+    "profile_id": "test-profile-001",
+    "title": "LinkedIn",
+    "url": "https://www.linkedin.com",
+    "folder": "Social",
+    "created_at": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "bm-016",
+    "profile_id": "test-profile-001",
+    "title": "Instagram Business",
+    "url": "https://business.instagram.com",
+    "folder": "Marketing",
+    "created_at": "2024-01-16T14:00:00Z"
+  },
+  {
+    "id": "bm-017",
+    "profile_id": "test-profile-002",
+    "title": "Selenium Documentation",
+    "url": "https://www.selenium.dev/documentation/",
+    "folder": "Testing",
+    "created_at": "2024-01-17T09:00:00Z"
+  },
+  {
+    "id": "bm-018",
+    "profile_id": "test-profile-003",
+    "title": "AliExpress",
+    "url": "https://www.aliexpress.com",
+    "folder": "E-commerce",
+    "created_at": "2024-01-18T10:30:00Z"
+  },
+  {
+    "id": "bm-019",
+    "profile_id": "test-profile-004",
+    "title": "VS Code Documentation",
+    "url": "https://code.visualstudio.com/docs",
+    "folder": "Development",
+    "created_at": "2024-01-19T11:00:00Z"
+  },
+  {
+    "id": "bm-020",
+    "profile_id": "test-profile-005",
+    "title": "React Native Docs",
+    "url": "https://reactnative.dev/docs/getting-started",
+    "folder": "Mobile",
+    "created_at": "2024-01-20T08:00:00Z"
+  }
+]

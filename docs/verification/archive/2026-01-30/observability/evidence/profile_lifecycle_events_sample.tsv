@@ -1,0 +1,51 @@
+id	ts	profile_id	event_type	event_category	severity	description	previous_value	new_value	run_id	browser_pid	exit_code	crash_reason	details_json
+59	1769748104000	86ceaf26-4498-4541-a508-9da573d2df11	start	lifecycle	info				f4eecfc2-6ba5-47b7-ab71-e6ef7eef4512	0			
+58	1769748093000	5a38f31e-04e1-4411-9706-a2fa9aa38da3	start	lifecycle	info				8f58b2a9-e6dc-49e5-b85d-5e84c00ea849				
+116	1769748093000	5a38f31e-04e1-4411-9706-a2fa9aa38da3	stop_failed	lifecycle	error				8f58b2a9-e6dc-49e5-b85d-5e84c00ea849			Profile is locked by another session	
+57	1769748083000	5a38f31e-04e1-4411-9706-a2fa9aa38da3	start	lifecycle	info				774b58d9-dea7-496e-aa9e-446e1e13b648				
+115	1769748083000	5a38f31e-04e1-4411-9706-a2fa9aa38da3	stop_failed	lifecycle	error				774b58d9-dea7-496e-aa9e-446e1e13b648			Profile is locked by another session	
+56	1769748078000	5a38f31e-04e1-4411-9706-a2fa9aa38da3	start	lifecycle	info				c0d13ade-3fa4-4afa-8a63-1a9dc7fa9298				
+114	1769748078000	5a38f31e-04e1-4411-9706-a2fa9aa38da3	stop_failed	lifecycle	error				c0d13ade-3fa4-4afa-8a63-1a9dc7fa9298			Profile is locked by another session	
+113	1769746923000	86ceaf26-4498-4541-a508-9da573d2df11	stop	lifecycle	info				00e02275-a93e-4fbe-abca-2b0c26e5cffc				
+55	1769746915000	86ceaf26-4498-4541-a508-9da573d2df11	start	lifecycle	info				00e02275-a93e-4fbe-abca-2b0c26e5cffc	0			
+112	1769746900000	86ceaf26-4498-4541-a508-9da573d2df11	stop	lifecycle	info				6396d534-9c22-4497-bcda-632cac28be6a				
+54	1769746893000	86ceaf26-4498-4541-a508-9da573d2df11	start	lifecycle	info				6396d534-9c22-4497-bcda-632cac28be6a	0			
+111	1769746740000	86ceaf26-4498-4541-a508-9da573d2df11	stop	lifecycle	info				e13e0419-c568-4b66-8413-106b2b5e2eea				
+53	1769746724000	86ceaf26-4498-4541-a508-9da573d2df11	start	lifecycle	info				e13e0419-c568-4b66-8413-106b2b5e2eea	0			
+52	1769746703000	5a38f31e-04e1-4411-9706-a2fa9aa38da3	start	lifecycle	info				6adb6e73-9717-490b-887b-108619beccd5				
+110	1769746703000	5a38f31e-04e1-4411-9706-a2fa9aa38da3	stop_failed	lifecycle	error				6adb6e73-9717-490b-887b-108619beccd5			Profile is locked by another session	
+51	1769745575000	5a38f31e-04e1-4411-9706-a2fa9aa38da3	start	lifecycle	info				ee1f4712-b08b-4a31-a9fb-1b632855d634	0			
+109	1769744436000	86ceaf26-4498-4541-a508-9da573d2df11	stop	lifecycle	info				221167af-b299-4b1c-8681-214a7b04681f				
+50	1769744429000	86ceaf26-4498-4541-a508-9da573d2df11	start	lifecycle	info				221167af-b299-4b1c-8681-214a7b04681f	0			
+108	1769744277000	86ceaf26-4498-4541-a508-9da573d2df11	stop	lifecycle	info				edffbef6-6be2-4c47-8c3d-6b47284c9661				
+49	1769744270000	86ceaf26-4498-4541-a508-9da573d2df11	start	lifecycle	info				edffbef6-6be2-4c47-8c3d-6b47284c9661	0			
+107	1769744252000	86ceaf26-4498-4541-a508-9da573d2df11	stop	lifecycle	info				a74a6f45-e90d-4abd-9f12-75412aa99f65				
+48	1769744243000	86ceaf26-4498-4541-a508-9da573d2df11	start	lifecycle	info				a74a6f45-e90d-4abd-9f12-75412aa99f65	0			
+106	1769743952000	86ceaf26-4498-4541-a508-9da573d2df11	stop	lifecycle	info				cefaa75c-7e90-461a-9d18-f4c6bec0f9b6				
+47	1769743828000	86ceaf26-4498-4541-a508-9da573d2df11	start	lifecycle	info				cefaa75c-7e90-461a-9d18-f4c6bec0f9b6	0			
+94	1769740645000	86ceaf26-4498-4541-a508-9da573d2df11	stop_failed	lifecycle	error				eefefa79-eaf1-4371-9f02-ed320c468e3e			Marked as stale during cleanup	
+105	1769739562000	86ceaf26-4498-4541-a508-9da573d2df11	stop	lifecycle	info				f7567b71-3eed-474b-95e2-2b89d194f4b0				
+46	1769739536000	86ceaf26-4498-4541-a508-9da573d2df11	start	lifecycle	info				f7567b71-3eed-474b-95e2-2b89d194f4b0	0			
+104	1769739195000	5d192d5c-9016-4de3-a865-f0ac15e85c7a	stop	lifecycle	info				6a3c1946-1b15-472f-9d09-c9fb3fb4ead6				
+45	1769739188000	5d192d5c-9016-4de3-a865-f0ac15e85c7a	start	lifecycle	info				6a3c1946-1b15-472f-9d09-c9fb3fb4ead6	0			
+103	1769739143000	5d192d5c-9016-4de3-a865-f0ac15e85c7a	stop	lifecycle	info				002059f1-e64f-40b0-ab1c-d03163a095fd				
+44	1769739131000	5d192d5c-9016-4de3-a865-f0ac15e85c7a	start	lifecycle	info				002059f1-e64f-40b0-ab1c-d03163a095fd	0			
+102	1769738002000	86ceaf26-4498-4541-a508-9da573d2df11	stop	lifecycle	info				4778fdf0-ed01-4742-9c96-8e2cac7c6663				
+43	1769737966000	86ceaf26-4498-4541-a508-9da573d2df11	start	lifecycle	info				4778fdf0-ed01-4742-9c96-8e2cac7c6663	0			
+101	1769737438000	86ceaf26-4498-4541-a508-9da573d2df11	stop	lifecycle	info				dde2c126-b6c8-496d-92bd-0b573eca9914				
+42	1769737403000	86ceaf26-4498-4541-a508-9da573d2df11	start	lifecycle	info				dde2c126-b6c8-496d-92bd-0b573eca9914	0			
+100	1769737253000	86ceaf26-4498-4541-a508-9da573d2df11	stop	lifecycle	info				168e4c61-b2eb-44c3-82e0-2f8b11212bc7				
+41	1769737242000	86ceaf26-4498-4541-a508-9da573d2df11	start	lifecycle	info				168e4c61-b2eb-44c3-82e0-2f8b11212bc7	0			
+92	1769736792000	8b8de01b-e7f9-48ec-88f6-a99c06645895	stop_failed	lifecycle	error				d3919dbd-1d68-4a0f-bb2c-b28e490a960e			Marked as stale during cleanup	
+99	1769736599000	86ceaf26-4498-4541-a508-9da573d2df11	stop	lifecycle	info				28c32ea5-a937-41a8-bc73-d9aa631d2444				
+40	1769736569000	86ceaf26-4498-4541-a508-9da573d2df11	start	lifecycle	info				28c32ea5-a937-41a8-bc73-d9aa631d2444	0			
+39	1769736541000	86ceaf26-4498-4541-a508-9da573d2df11	start	lifecycle	info				2339160e-15dd-4ab5-beab-067131a23281				
+98	1769736541000	86ceaf26-4498-4541-a508-9da573d2df11	stop_failed	lifecycle	error				2339160e-15dd-4ab5-beab-067131a23281			Profile is locked by another session	
+97	1769736412000	86ceaf26-4498-4541-a508-9da573d2df11	stop	lifecycle	info				6c84d254-2ba5-497d-9d65-5d704e0f620d				
+38	1769736397000	86ceaf26-4498-4541-a508-9da573d2df11	start	lifecycle	info				6c84d254-2ba5-497d-9d65-5d704e0f620d	0			
+37	1769736287000	86ceaf26-4498-4541-a508-9da573d2df11	start	lifecycle	info				24829877-adab-4bd9-a7b1-1a593bdb4c08				
+96	1769736287000	86ceaf26-4498-4541-a508-9da573d2df11	stop_failed	lifecycle	error				24829877-adab-4bd9-a7b1-1a593bdb4c08			NotImplementedError: Unknown error	
+36	1769736251000	86ceaf26-4498-4541-a508-9da573d2df11	start	lifecycle	info				ce83fc89-1c75-4051-8031-4e0f1715919e				
+95	1769736251000	86ceaf26-4498-4541-a508-9da573d2df11	stop_failed	lifecycle	error				ce83fc89-1c75-4051-8031-4e0f1715919e			Profile is locked by another session	
+35	1769735447000	86ceaf26-4498-4541-a508-9da573d2df11	start	lifecycle	info				eefefa79-eaf1-4371-9f02-ed320c468e3e	0			
+93	1769735367000	86ceaf26-4498-4541-a508-9da573d2df11	stop	lifecycle	info				eae33118-ba84-4c60-b235-edb30e38c38d				

@@ -1,0 +1,1 @@
+id	request_id	correlation_id	ts	method	endpoint	profile_id	status_code	duration_ms	request_size	response_size	error_message	error_category	client_ip	user_agent	request_headers_json	response_headers_json

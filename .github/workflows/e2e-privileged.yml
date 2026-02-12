@@ -1,0 +1,78 @@
+name: Privileged E2E Tests
+
+on:
+  schedule:
+    # Run nightly at 3 AM UTC
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+    # Allow manual trigger
+
+jobs:
+  e2e-privileged:
+    runs-on: [self-hosted, windows, x64, lab-vm]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+        shell: pwsh
+
+      - name: Install Playwright browsers
+        run: |
+          # Use the packaged exe if available, otherwise use python
+          if (Test-Path "dist/super-browser/super-browser.exe") {
+            ./dist/super-browser/super-browser.exe --install-playwright
+          } else {
+            python -m playwright install
+          }
+        shell: pwsh
+
+      - name: Run unit tests
+        run: |
+          pytest tests/unit -v --tb=short
+        shell: pwsh
+
+      - name: Run integration tests
+        run: |
+          pytest tests/integration -v --tb=short
+        shell: pwsh
+
+      - name: Run E2E tests
+        run: |
+          pytest tests/e2e -v --tb=short -m "e2e and selfhosted"
+        shell: pwsh
+        continue-on-error: true
+
+      - name: Collect logs
+        if: always()
+        run: |
+          # Create artifacts directory
+          New-Item -ItemType Directory -Force -Path artifacts
+
+          # Copy engine logs if they exist
+          $logsDir = "$env:ProgramData\SuperBrowser\logs"
+          if (Test-Path $logsDir) {
+            Copy-Item -Path "$logsDir\*" -Destination "artifacts\" -Recurse -Force
+          }
+
+          # Copy test output
+          if (Test-Path ".pytest_cache") {
+            Copy-Item -Path ".pytest_cache" -Destination "artifacts\" -Recurse -Force
+          }
+        shell: pwsh
+
+      - name: Upload artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-artifacts
+          path: artifacts/
+          retention-days: 30

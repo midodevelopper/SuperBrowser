@@ -1,0 +1,4391 @@
+[
+  {
+    "ts": 1769734627253,
+    "error_hash": "903cdda2c466b00a",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769734637269,
+    "error_hash": "9091e068d14d39ed",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769734657305,
+    "error_hash": "d23bb7671e4c0a2d",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769734690305,
+    "error_hash": "903cdda2c466b00a",
+    "score": 14.45,
+    "occurrences_in_window": 17,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769734697743,
+    "error_hash": "9091e068d14d39ed",
+    "score": 13.86,
+    "occurrences_in_window": 15,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769734745559,
+    "error_hash": "d23bb7671e4c0a2d",
+    "score": 8.96,
+    "occurrences_in_window": 5,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769734749913,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769734751424,
+    "error_hash": "903cdda2c466b00a",
+    "score": 15.68,
+    "occurrences_in_window": 22,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769734753158,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769734753200,
+    "error_hash": "52e8aa9200b89003",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769734759267,
+    "error_hash": "9091e068d14d39ed",
+    "score": 17.92,
+    "occurrences_in_window": 35,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/8b917592-4310-45d7-8def-0737365b5dd1/status",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/status",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769734815744,
+    "error_hash": "903cdda2c466b00a",
+    "score": 18.92,
+    "occurrences_in_window": 43,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769734820751,
+    "error_hash": "9091e068d14d39ed",
+    "score": 21.38,
+    "occurrences_in_window": 71,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769734878870,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 9.73,
+    "occurrences_in_window": 6,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769734880339,
+    "error_hash": "903cdda2c466b00a",
+    "score": 20.13,
+    "occurrences_in_window": 55,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769734940471,
+    "error_hash": "903cdda2c466b00a",
+    "score": 20.64,
+    "occurrences_in_window": 61,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735257485,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735261935,
+    "error_hash": "52e8aa9200b89003",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735266942,
+    "error_hash": "903cdda2c466b00a",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735271368,
+    "error_hash": "9091e068d14d39ed",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/8b917592-4310-45d7-8def-0737365b5dd1/status",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735322073,
+    "error_hash": "2d53d01211d1add9",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/health",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/health"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735325633,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 9.73,
+    "occurrences_in_window": 6,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735325642,
+    "error_hash": "52e8aa9200b89003",
+    "score": 11.51,
+    "occurrences_in_window": 9,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735327149,
+    "error_hash": "903cdda2c466b00a",
+    "score": 19.25,
+    "occurrences_in_window": 46,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735333023,
+    "error_hash": "9091e068d14d39ed",
+    "score": 23.68,
+    "occurrences_in_window": 113,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/8b917592-4310-45d7-8def-0737365b5dd1/status",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/2ef0d2cc-a7d7-43e0-8b88-35d331ed024d/status",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5bc16eb6-ca39-42ae-aeea-62fa14faa51d/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735386314,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 12.42,
+    "occurrences_in_window": 11,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735387224,
+    "error_hash": "903cdda2c466b00a",
+    "score": 21.65,
+    "occurrences_in_window": 75,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735395627,
+    "error_hash": "9091e068d14d39ed",
+    "score": 26.18,
+    "occurrences_in_window": 187,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/status",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/2ef0d2cc-a7d7-43e0-8b88-35d331ed024d/status",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5bc16eb6-ca39-42ae-aeea-62fa14faa51d/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735400614,
+    "error_hash": "d23bb7671e4c0a2d",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735452704,
+    "error_hash": "903cdda2c466b00a",
+    "score": 22.61,
+    "occurrences_in_window": 91,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735452737,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 13.54,
+    "occurrences_in_window": 14,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735459883,
+    "error_hash": "9091e068d14d39ed",
+    "score": 26.49,
+    "occurrences_in_window": 199,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735470698,
+    "error_hash": "d23bb7671e4c0a2d",
+    "score": 10.99,
+    "occurrences_in_window": 8,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735475159,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735510205,
+    "error_hash": "2d53d01211d1add9",
+    "score": 9.73,
+    "occurrences_in_window": 6,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/health",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/health"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735515194,
+    "error_hash": "903cdda2c466b00a",
+    "score": 23.27,
+    "occurrences_in_window": 104,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735515210,
+    "error_hash": "52e8aa9200b89003",
+    "score": 13.86,
+    "occurrences_in_window": 15,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735518806,
+    "error_hash": "4deed472c9ef9f3d",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/dns-resolvers",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/dns-resolvers"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769735520340,
+    "error_hash": "9091e068d14d39ed",
+    "score": 26.95,
+    "occurrences_in_window": 218,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769736826646,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769736829568,
+    "error_hash": "52e8aa9200b89003",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769736829684,
+    "error_hash": "9091e068d14d39ed",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/8b917592-4310-45d7-8def-0737365b5dd1/status",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769736831099,
+    "error_hash": "903cdda2c466b00a",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769736890370,
+    "error_hash": "9091e068d14d39ed",
+    "score": 17.17,
+    "occurrences_in_window": 30,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769736891214,
+    "error_hash": "903cdda2c466b00a",
+    "score": 17.48,
+    "occurrences_in_window": 32,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769736891232,
+    "error_hash": "2d53d01211d1add9",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/health",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/health"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769736891396,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 8.96,
+    "occurrences_in_window": 5,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769736896231,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769736951480,
+    "error_hash": "903cdda2c466b00a",
+    "score": 19.85,
+    "occurrences_in_window": 52,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769736951495,
+    "error_hash": "9091e068d14d39ed",
+    "score": 18.81,
+    "occurrences_in_window": 42,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738685585,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738690038,
+    "error_hash": "52e8aa9200b89003",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738695031,
+    "error_hash": "903cdda2c466b00a",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738702213,
+    "error_hash": "9091e068d14d39ed",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/8b917592-4310-45d7-8def-0737365b5dd1/status",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738753274,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 8.96,
+    "occurrences_in_window": 5,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738757572,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738757579,
+    "error_hash": "903cdda2c466b00a",
+    "score": 18.05,
+    "occurrences_in_window": 36,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738762591,
+    "error_hash": "9091e068d14d39ed",
+    "score": 17.92,
+    "occurrences_in_window": 35,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738767564,
+    "error_hash": "d23bb7671e4c0a2d",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738818605,
+    "error_hash": "903cdda2c466b00a",
+    "score": 19.66,
+    "occurrences_in_window": 50,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738825012,
+    "error_hash": "9091e068d14d39ed",
+    "score": 19.36,
+    "occurrences_in_window": 47,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738842227,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 10.4,
+    "occurrences_in_window": 7,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738842236,
+    "error_hash": "d23bb7671e4c0a2d",
+    "score": 9.73,
+    "occurrences_in_window": 6,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738842272,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 8.96,
+    "occurrences_in_window": 5,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738882021,
+    "error_hash": "903cdda2c466b00a",
+    "score": 20.95,
+    "occurrences_in_window": 65,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738887068,
+    "error_hash": "9091e068d14d39ed",
+    "score": 20.39,
+    "occurrences_in_window": 58,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738931467,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 11.51,
+    "occurrences_in_window": 9,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738931475,
+    "error_hash": "d23bb7671e4c0a2d",
+    "score": 11.99,
+    "occurrences_in_window": 10,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738931493,
+    "error_hash": "21187a4405e19510",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/policies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/anti-detection/policies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738931502,
+    "error_hash": "625bd5419ab6fad1",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/presets",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/anti-detection/presets"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738931510,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 10.4,
+    "occurrences_in_window": 7,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738932359,
+    "error_hash": "541a0bf50c10ec9f",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/bookmarks"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738932368,
+    "error_hash": "d67cebf0cc040132",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks/folders",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/bookmarks/folders"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738932375,
+    "error_hash": "cef2a8471489f66a",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/extension-packs",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/extension-packs"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738932391,
+    "error_hash": "d279beb0dba277fd",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/extension-packs",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/extension-packs"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738932399,
+    "error_hash": "459ff5ed3ca931db",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/tls-profiles",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/tls-profiles"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738932408,
+    "error_hash": "4deed472c9ef9f3d",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/dns-resolvers",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/dns-resolvers"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738944794,
+    "error_hash": "903cdda2c466b00a",
+    "score": 21.91,
+    "occurrences_in_window": 79,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769738951266,
+    "error_hash": "9091e068d14d39ed",
+    "score": 21.24,
+    "occurrences_in_window": 69,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739006954,
+    "error_hash": "903cdda2c466b00a",
+    "score": 21.91,
+    "occurrences_in_window": 79,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739011314,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 10.99,
+    "occurrences_in_window": 8,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739011323,
+    "error_hash": "d23bb7671e4c0a2d",
+    "score": 14.17,
+    "occurrences_in_window": 16,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739011332,
+    "error_hash": "9091e068d14d39ed",
+    "score": 19.85,
+    "occurrences_in_window": 52,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739011340,
+    "error_hash": "21187a4405e19510",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/policies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/anti-detection/policies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739011349,
+    "error_hash": "625bd5419ab6fad1",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/presets",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/anti-detection/presets"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739011357,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 10.99,
+    "occurrences_in_window": 8,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739012195,
+    "error_hash": "541a0bf50c10ec9f",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/bookmarks"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739012203,
+    "error_hash": "d67cebf0cc040132",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks/folders",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/bookmarks/folders"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739012211,
+    "error_hash": "cef2a8471489f66a",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/extension-packs",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/extension-packs"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739012219,
+    "error_hash": "d279beb0dba277fd",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/extension-packs",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/extension-packs"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739012233,
+    "error_hash": "459ff5ed3ca931db",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/tls-profiles",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/tls-profiles"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739012241,
+    "error_hash": "4deed472c9ef9f3d",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/dns-resolvers",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/dns-resolvers"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739067497,
+    "error_hash": "903cdda2c466b00a",
+    "score": 21.38,
+    "occurrences_in_window": 71,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739074233,
+    "error_hash": "9091e068d14d39ed",
+    "score": 20.04,
+    "occurrences_in_window": 54,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739086555,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 11.99,
+    "occurrences_in_window": 10,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739086564,
+    "error_hash": "d23bb7671e4c0a2d",
+    "score": 15.68,
+    "occurrences_in_window": 22,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739086583,
+    "error_hash": "21187a4405e19510",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/policies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/anti-detection/policies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739086593,
+    "error_hash": "625bd5419ab6fad1",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/presets",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/anti-detection/presets"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739086602,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 10.4,
+    "occurrences_in_window": 7,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739087422,
+    "error_hash": "541a0bf50c10ec9f",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/bookmarks"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739087433,
+    "error_hash": "d67cebf0cc040132",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks/folders",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/bookmarks/folders"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739087444,
+    "error_hash": "cef2a8471489f66a",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/extension-packs",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/extension-packs"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739087454,
+    "error_hash": "d279beb0dba277fd",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/extension-packs",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/extension-packs"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739087472,
+    "error_hash": "459ff5ed3ca931db",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/tls-profiles",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/tls-profiles"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739087481,
+    "error_hash": "4deed472c9ef9f3d",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/dns-resolvers",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/dns-resolvers"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739131453,
+    "error_hash": "903cdda2c466b00a",
+    "score": 21.52,
+    "occurrences_in_window": 73,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739136658,
+    "error_hash": "9091e068d14d39ed",
+    "score": 20.04,
+    "occurrences_in_window": 54,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739170832,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 12.42,
+    "occurrences_in_window": 11,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739170841,
+    "error_hash": "d23bb7671e4c0a2d",
+    "score": 16.29,
+    "occurrences_in_window": 25,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739170862,
+    "error_hash": "21187a4405e19510",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/policies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/anti-detection/policies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739170872,
+    "error_hash": "625bd5419ab6fad1",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/presets",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/anti-detection/presets"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739170882,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 10.4,
+    "occurrences_in_window": 7,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739171793,
+    "error_hash": "541a0bf50c10ec9f",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/bookmarks"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739171801,
+    "error_hash": "d67cebf0cc040132",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks/folders",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/bookmarks/folders"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739171810,
+    "error_hash": "cef2a8471489f66a",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/extension-packs",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/extension-packs"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739171817,
+    "error_hash": "d279beb0dba277fd",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/extension-packs",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/extension-packs"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739171824,
+    "error_hash": "459ff5ed3ca931db",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/tls-profiles",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/tls-profiles"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739171832,
+    "error_hash": "4deed472c9ef9f3d",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/dns-resolvers",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/dns-resolvers"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739195708,
+    "error_hash": "903cdda2c466b00a",
+    "score": 21.31,
+    "occurrences_in_window": 70,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739200716,
+    "error_hash": "9091e068d14d39ed",
+    "score": 19.94,
+    "occurrences_in_window": 53,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739263909,
+    "error_hash": "9091e068d14d39ed",
+    "score": 19.94,
+    "occurrences_in_window": 53,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739263917,
+    "error_hash": "903cdda2c466b00a",
+    "score": 20.95,
+    "occurrences_in_window": 65,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769739528783,
+    "error_hash": "903cdda2c466b00a",
+    "score": 10.4,
+    "occurrences_in_window": 7,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740680079,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740681555,
+    "error_hash": "52e8aa9200b89003",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740681637,
+    "error_hash": "9091e068d14d39ed",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/8b917592-4310-45d7-8def-0737365b5dd1/status",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5d192d5c-9016-4de3-a865-f0ac15e85c7a/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740683892,
+    "error_hash": "903cdda2c466b00a",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740699983,
+    "error_hash": "d23bb7671e4c0a2d",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740740214,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 9.73,
+    "occurrences_in_window": 6,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740744535,
+    "error_hash": "903cdda2c466b00a",
+    "score": 17.92,
+    "occurrences_in_window": 35,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740744972,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740750000,
+    "error_hash": "9091e068d14d39ed",
+    "score": 17.33,
+    "occurrences_in_window": 31,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740805796,
+    "error_hash": "903cdda2c466b00a",
+    "score": 19.56,
+    "occurrences_in_window": 49,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740810994,
+    "error_hash": "9091e068d14d39ed",
+    "score": 18.92,
+    "occurrences_in_window": 43,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740842606,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 10.4,
+    "occurrences_in_window": 7,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740842615,
+    "error_hash": "d23bb7671e4c0a2d",
+    "score": 9.73,
+    "occurrences_in_window": 6,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740842649,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 8.96,
+    "occurrences_in_window": 5,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740867386,
+    "error_hash": "903cdda2c466b00a",
+    "score": 20.64,
+    "occurrences_in_window": 61,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740872407,
+    "error_hash": "9091e068d14d39ed",
+    "score": 19.85,
+    "occurrences_in_window": 52,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740935600,
+    "error_hash": "9091e068d14d39ed",
+    "score": 20.79,
+    "occurrences_in_window": 63,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740935608,
+    "error_hash": "903cdda2c466b00a",
+    "score": 21.59,
+    "occurrences_in_window": 74,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740937034,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 10.99,
+    "occurrences_in_window": 8,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740937041,
+    "error_hash": "d23bb7671e4c0a2d",
+    "score": 10.4,
+    "occurrences_in_window": 7,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740937056,
+    "error_hash": "21187a4405e19510",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/policies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/anti-detection/policies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740937064,
+    "error_hash": "625bd5419ab6fad1",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/presets",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/anti-detection/presets"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740937073,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 10.4,
+    "occurrences_in_window": 7,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740937951,
+    "error_hash": "541a0bf50c10ec9f",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/bookmarks"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740937960,
+    "error_hash": "d67cebf0cc040132",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks/folders",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/bookmarks/folders"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740937967,
+    "error_hash": "cef2a8471489f66a",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/extension-packs",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/extension-packs"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740937983,
+    "error_hash": "d279beb0dba277fd",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/extension-packs",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/extension-packs"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740937991,
+    "error_hash": "459ff5ed3ca931db",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/tls-profiles",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/tls-profiles"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740937999,
+    "error_hash": "4deed472c9ef9f3d",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/dns-resolvers",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/dns-resolvers"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740997106,
+    "error_hash": "903cdda2c466b00a",
+    "score": 21.52,
+    "occurrences_in_window": 73,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769740997123,
+    "error_hash": "9091e068d14d39ed",
+    "score": 19.94,
+    "occurrences_in_window": 53,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741035008,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741035017,
+    "error_hash": "d23bb7671e4c0a2d",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741035037,
+    "error_hash": "21187a4405e19510",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/policies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/anti-detection/policies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741035048,
+    "error_hash": "625bd5419ab6fad1",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/presets",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/anti-detection/presets"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741035057,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 10.4,
+    "occurrences_in_window": 7,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741035874,
+    "error_hash": "541a0bf50c10ec9f",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/bookmarks"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741035884,
+    "error_hash": "d67cebf0cc040132",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks/folders",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/bookmarks/folders"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741035892,
+    "error_hash": "cef2a8471489f66a",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/extension-packs",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/extension-packs"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741035911,
+    "error_hash": "d279beb0dba277fd",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/extension-packs",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/extension-packs"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741035919,
+    "error_hash": "459ff5ed3ca931db",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/tls-profiles",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/tls-profiles"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741035927,
+    "error_hash": "4deed472c9ef9f3d",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/dns-resolvers",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/dns-resolvers"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741059774,
+    "error_hash": "903cdda2c466b00a",
+    "score": 20.87,
+    "occurrences_in_window": 64,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741059790,
+    "error_hash": "9091e068d14d39ed",
+    "score": 19.94,
+    "occurrences_in_window": 53,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741128048,
+    "error_hash": "9091e068d14d39ed",
+    "score": 19.85,
+    "occurrences_in_window": 52,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741128057,
+    "error_hash": "903cdda2c466b00a",
+    "score": 20.72,
+    "occurrences_in_window": 62,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741225185,
+    "error_hash": "9091e068d14d39ed",
+    "score": 18.19,
+    "occurrences_in_window": 37,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741225201,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 8.96,
+    "occurrences_in_window": 5,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741226119,
+    "error_hash": "903cdda2c466b00a",
+    "score": 19.03,
+    "occurrences_in_window": 44,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741290126,
+    "error_hash": "903cdda2c466b00a",
+    "score": 18.81,
+    "occurrences_in_window": 42,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741290142,
+    "error_hash": "9091e068d14d39ed",
+    "score": 18.19,
+    "occurrences_in_window": 37,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741319116,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 8.96,
+    "occurrences_in_window": 5,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741353860,
+    "error_hash": "903cdda2c466b00a",
+    "score": 18.81,
+    "occurrences_in_window": 42,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741353877,
+    "error_hash": "9091e068d14d39ed",
+    "score": 18.32,
+    "occurrences_in_window": 38,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741413451,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 8.96,
+    "occurrences_in_window": 5,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741414402,
+    "error_hash": "903cdda2c466b00a",
+    "score": 18.69,
+    "occurrences_in_window": 41,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741423258,
+    "error_hash": "9091e068d14d39ed",
+    "score": 18.19,
+    "occurrences_in_window": 37,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741433412,
+    "error_hash": "d23bb7671e4c0a2d",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741433420,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741479588,
+    "error_hash": "903cdda2c466b00a",
+    "score": 20.04,
+    "occurrences_in_window": 54,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741485307,
+    "error_hash": "9091e068d14d39ed",
+    "score": 19.46,
+    "occurrences_in_window": 48,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741525142,
+    "error_hash": "625bd5419ab6fad1",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/presets",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/anti-detection/presets"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741525151,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 8.96,
+    "occurrences_in_window": 5,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741525159,
+    "error_hash": "d23bb7671e4c0a2d",
+    "score": 10.4,
+    "occurrences_in_window": 7,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741525166,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 10.4,
+    "occurrences_in_window": 7,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741525181,
+    "error_hash": "21187a4405e19510",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/anti-detection/policies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/anti-detection/policies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741525996,
+    "error_hash": "541a0bf50c10ec9f",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/bookmarks"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741526006,
+    "error_hash": "d67cebf0cc040132",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/bookmarks/folders",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/bookmarks/folders"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741526015,
+    "error_hash": "cef2a8471489f66a",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/extension-packs",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/extension-packs"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741526024,
+    "error_hash": "d279beb0dba277fd",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/extension-packs",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/extension-packs"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741526032,
+    "error_hash": "459ff5ed3ca931db",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/tls-profiles",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/tls-profiles"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741526040,
+    "error_hash": "4deed472c9ef9f3d",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/dns-resolvers",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/dns-resolvers"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741539609,
+    "error_hash": "903cdda2c466b00a",
+    "score": 20.47,
+    "occurrences_in_window": 59,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741549632,
+    "error_hash": "9091e068d14d39ed",
+    "score": 19.76,
+    "occurrences_in_window": 51,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741601589,
+    "error_hash": "903cdda2c466b00a",
+    "score": 20.47,
+    "occurrences_in_window": 59,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741617489,
+    "error_hash": "9091e068d14d39ed",
+    "score": 19.76,
+    "occurrences_in_window": 51,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741637382,
+    "error_hash": "d23bb7671e4c0a2d",
+    "score": 9.73,
+    "occurrences_in_window": 6,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741637398,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741637420,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 8.96,
+    "occurrences_in_window": 5,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741661841,
+    "error_hash": "903cdda2c466b00a",
+    "score": 20.13,
+    "occurrences_in_window": 55,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741681887,
+    "error_hash": "9091e068d14d39ed",
+    "score": 19.36,
+    "occurrences_in_window": 47,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741730078,
+    "error_hash": "903cdda2c466b00a",
+    "score": 19.94,
+    "occurrences_in_window": 53,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741737413,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 8.96,
+    "occurrences_in_window": 5,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741747161,
+    "error_hash": "9091e068d14d39ed",
+    "score": 19.25,
+    "occurrences_in_window": 46,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741792269,
+    "error_hash": "903cdda2c466b00a",
+    "score": 20.04,
+    "occurrences_in_window": 54,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741808136,
+    "error_hash": "9091e068d14d39ed",
+    "score": 19.46,
+    "occurrences_in_window": 48,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741835126,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 8.96,
+    "occurrences_in_window": 5,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769741854859,
+    "error_hash": "903cdda2c466b00a",
+    "score": 20.13,
+    "occurrences_in_window": 55,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742008792,
+    "error_hash": "903cdda2c466b00a",
+    "score": 18.57,
+    "occurrences_in_window": 40,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742054508,
+    "error_hash": "9091e068d14d39ed",
+    "score": 15.22,
+    "occurrences_in_window": 20,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742059196,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742069195,
+    "error_hash": "903cdda2c466b00a",
+    "score": 17.92,
+    "occurrences_in_window": 35,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742136572,
+    "error_hash": "903cdda2c466b00a",
+    "score": 17.92,
+    "occurrences_in_window": 35,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742167345,
+    "error_hash": "9091e068d14d39ed",
+    "score": 9.73,
+    "occurrences_in_window": 6,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742172094,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742197106,
+    "error_hash": "903cdda2c466b00a",
+    "score": 17.17,
+    "occurrences_in_window": 30,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742227365,
+    "error_hash": "9091e068d14d39ed",
+    "score": 14.45,
+    "occurrences_in_window": 17,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742260419,
+    "error_hash": "903cdda2c466b00a",
+    "score": 18.44,
+    "occurrences_in_window": 39,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742299863,
+    "error_hash": "9091e068d14d39ed",
+    "score": 15.89,
+    "occurrences_in_window": 23,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742299888,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 8.96,
+    "occurrences_in_window": 5,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742324630,
+    "error_hash": "903cdda2c466b00a",
+    "score": 19.14,
+    "occurrences_in_window": 45,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742359889,
+    "error_hash": "9091e068d14d39ed",
+    "score": 17.63,
+    "occurrences_in_window": 33,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742392928,
+    "error_hash": "903cdda2c466b00a",
+    "score": 19.25,
+    "occurrences_in_window": 46,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742433413,
+    "error_hash": "9091e068d14d39ed",
+    "score": 17.92,
+    "occurrences_in_window": 35,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742433441,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 8.96,
+    "occurrences_in_window": 5,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742453158,
+    "error_hash": "903cdda2c466b00a",
+    "score": 19.03,
+    "occurrences_in_window": 44,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742493440,
+    "error_hash": "9091e068d14d39ed",
+    "score": 18.69,
+    "occurrences_in_window": 41,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742517394,
+    "error_hash": "903cdda2c466b00a",
+    "score": 19.03,
+    "occurrences_in_window": 44,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742638930,
+    "error_hash": "9091e068d14d39ed",
+    "score": 16.84,
+    "occurrences_in_window": 28,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742639859,
+    "error_hash": "903cdda2c466b00a",
+    "score": 17.01,
+    "occurrences_in_window": 29,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742643359,
+    "error_hash": "883efa9d2400b1b6",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/cookies",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/cookies"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742703852,
+    "error_hash": "903cdda2c466b00a",
+    "score": 17.78,
+    "occurrences_in_window": 34,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/gui-logs/batch",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769742703869,
+    "error_hash": "9091e068d14d39ed",
+    "score": 17.17,
+    "occurrences_in_window": 30,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles/<uuid>/status",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/status"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769743823101,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769743824875,
+    "error_hash": "52e8aa9200b89003",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769743887504,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 8.96,
+    "occurrences_in_window": 5,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769743887520,
+    "error_hash": "52e8aa9200b89003",
+    "score": 9.73,
+    "occurrences_in_window": 6,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769743949100,
+    "error_hash": "52e8aa9200b89003",
+    "score": 11.51,
+    "occurrences_in_window": 9,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769744040840,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 10.4,
+    "occurrences_in_window": 7,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769744151803,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769745500000,
+    "error_hash": "52e8aa9200b89003",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769745505595,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769745605687,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 10.99,
+    "occurrences_in_window": 8,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769745665733,
+    "error_hash": "6007762d1b4d8271",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "runtime",
+    "normalized_message": "failed to update profile: request failed with status code <n>",
+    "sample_messages": [
+      "Failed to update profile: Request failed with status code 409"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Review error logs and recent changes"
+  },
+  {
+    "ts": 1769745716758,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 11.51,
+    "occurrences_in_window": 9,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769746547058,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769746547077,
+    "error_hash": "52e8aa9200b89003",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769746656825,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 8.96,
+    "occurrences_in_window": 5,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769746677247,
+    "error_hash": "52e8aa9200b89003",
+    "score": 9.73,
+    "occurrences_in_window": 6,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769746721317,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 9.73,
+    "occurrences_in_window": 6,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769746796861,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 10.4,
+    "occurrences_in_window": 7,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=1000&status=running",
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  },
+  {
+    "ts": 1769746912415,
+    "error_hash": "d4ebcca0f60f4968",
+    "score": 8.05,
+    "occurrences_in_window": 4,
+    "distinct_sessions": 0,
+    "severity": "high",
+    "category": "network",
+    "normalized_message": "xmlhttprequest: http://localhost:<n>/api/v1/profiles?limit=<n>&status=running",
+    "sample_messages": [
+      "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    ],
+    "sample_profiles": [],
+    "sample_correlation_ids": [],
+    "is_spike": false,
+    "suggested_action": "Check backend health and network connectivity"
+  }
+]

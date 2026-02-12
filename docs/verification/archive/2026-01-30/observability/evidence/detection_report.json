@@ -1,0 +1,196 @@
+{
+  "timestamp": "2026-01-30T05:39:35.876954Z",
+  "window": {
+    "start_ms": 1769665175849,
+    "end_ms": 1769751575849,
+    "minutes": 1440
+  },
+  "summary": {
+    "total_errors": 2202,
+    "unique_patterns": 46,
+    "anomaly_count": 18,
+    "health_status": "CRITICAL"
+  },
+  "anomalies": [
+    {
+      "error_hash": "9091e068d14d39ed",
+      "category": "unknown",
+      "error_stub": "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9d",
+      "count": 1165,
+      "sessions": 1,
+      "score": 1747.5,
+      "severity": "CRITICAL",
+      "sample": "xmlhttprequest: http://localhost:8765/api/v1/profiles/86ceaf26-4498-4541-a508-9da573d2df11/test-fingerprint?test_url=https%3A%2F%2Fbrowserleaks.com%2Fjavascript"
+    },
+    {
+      "error_hash": "903cdda2c466b00a",
+      "category": "unknown",
+      "error_stub": "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch",
+      "count": 729,
+      "sessions": 1,
+      "score": 1093.5,
+      "severity": "CRITICAL",
+      "sample": "xmlhttprequest: http://localhost:8765/api/v1/gui-logs/batch"
+    },
+    {
+      "error_hash": "21187a4405e19510",
+      "category": "unknown",
+      "error_stub": "xmlhttprequest: http://localhost:8765/api/v1/anti-detection/policies/5b0b96bd-8a",
+      "count": 78,
+      "sessions": 1,
+      "score": 117.0,
+      "severity": "CRITICAL",
+      "sample": "xmlhttprequest: http://localhost:8765/api/v1/anti-detection/policies/5b0b96bd-8a91-43fe-92ed-fd90daedffd0"
+    },
+    {
+      "error_hash": "4deed472c9ef9f3d",
+      "category": "unknown",
+      "error_stub": "xmlhttprequest: http://localhost:8765/api/v1/dns-resolvers?limit=100",
+      "count": 43,
+      "sessions": 1,
+      "score": 64.5,
+      "severity": "WARNING",
+      "sample": "xmlhttprequest: http://localhost:8765/api/v1/dns-resolvers?limit=100"
+    },
+    {
+      "error_hash": "459ff5ed3ca931db",
+      "category": "unknown",
+      "error_stub": "xmlhttprequest: http://localhost:8765/api/v1/tls-profiles?limit=100",
+      "count": 37,
+      "sessions": 1,
+      "score": 55.5,
+      "severity": "WARNING",
+      "sample": "xmlhttprequest: http://localhost:8765/api/v1/tls-profiles?limit=100"
+    },
+    {
+      "error_hash": "d279beb0dba277fd",
+      "category": "unknown",
+      "error_stub": "xmlhttprequest: http://localhost:8765/api/v1/extension-packs?limit=100",
+      "count": 34,
+      "sessions": 1,
+      "score": 51.0,
+      "severity": "WARNING",
+      "sample": "xmlhttprequest: http://localhost:8765/api/v1/extension-packs?limit=100"
+    },
+    {
+      "error_hash": "2d53d01211d1add9",
+      "category": "unknown",
+      "error_stub": "xmlhttprequest: http://localhost:8765/api/v1/health",
+      "count": 24,
+      "sessions": 1,
+      "score": 36.0,
+      "severity": "WARNING",
+      "sample": "xmlhttprequest: http://localhost:8765/api/v1/health"
+    },
+    {
+      "error_hash": "6007762d1b4d8271",
+      "category": "unknown",
+      "error_stub": "Failed to update profile: Request failed with status code 409",
+      "count": 6,
+      "sessions": 1,
+      "score": 9.0,
+      "severity": "INFO",
+      "sample": "Failed to update profile: Request failed with status code 409"
+    },
+    {
+      "error_hash": "9091e068d14d39ed",
+      "category": "unknown",
+      "error_stub": "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2",
+      "count": 6,
+      "sessions": 2,
+      "score": 12.0,
+      "severity": "INFO",
+      "sample": "xmlhttprequest: http://localhost:8765/api/v1/profiles/5a38f31e-04e1-4411-9706-a2fa9aa38da3/stop"
+    },
+    {
+      "error_hash": "a7e767ecfb185be4",
+      "category": "unknown",
+      "error_stub": "Possible crash/abnormal termination detected. Previous page: http://localhost:51",
+      "count": 6,
+      "sessions": 1,
+      "score": 9.0,
+      "severity": "INFO",
+      "sample": "Possible crash/abnormal termination detected. Previous page: http://localhost:5173/profiles/86ceaf26-4498-4541-a508-9da573d2df11"
+    },
+    {
+      "error_hash": "cab1933d5e91eaca",
+      "category": "unknown",
+      "error_stub": "xmlhttprequest: http://localhost:8766/api/v1/auth/register",
+      "count": 6,
+      "sessions": 1,
+      "score": 9.0,
+      "severity": "INFO",
+      "sample": "xmlhttprequest: http://localhost:8766/api/v1/auth/register"
+    },
+    {
+      "error_hash": "9091e068d14d39ed",
+      "category": "validation",
+      "error_stub": "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running",
+      "count": 5,
+      "sessions": 3,
+      "score": 10.0,
+      "severity": "INFO",
+      "sample": "xmlhttprequest: http://localhost:8765/api/v1/profiles?limit=100&status=running"
+    },
+    {
+      "error_hash": "13be75fa172f7e28",
+      "category": "unknown",
+      "error_stub": "xmlhttprequest: http://localhost:8765/api/v1/audit?limit=100",
+      "count": 4,
+      "sessions": 1,
+      "score": 6.0,
+      "severity": "INFO",
+      "sample": "xmlhttprequest: http://localhost:8765/api/v1/audit?limit=100"
+    },
+    {
+      "error_hash": "28714a1b4d41ae5a",
+      "category": "unknown",
+      "error_stub": "xmlhttprequest: http://localhost:8765/api/v1/runs?limit=100",
+      "count": 4,
+      "sessions": 1,
+      "score": 6.0,
+      "severity": "INFO",
+      "sample": "xmlhttprequest: http://localhost:8765/api/v1/runs?limit=100"
+    },
+    {
+      "error_hash": "30d6c66e316589bc",
+      "category": "unknown",
+      "error_stub": "xmlhttprequest: http://localhost:8765/api/v1/logs?limit=100",
+      "count": 4,
+      "sessions": 1,
+      "score": 6.0,
+      "severity": "INFO",
+      "sample": "xmlhttprequest: http://localhost:8765/api/v1/logs?limit=100"
+    },
+    {
+      "error_hash": "39070cc0b0d9690b",
+      "category": "unknown",
+      "error_stub": "xmlhttprequest: http://localhost:8765/api/v1/os-helper/actions?limit=20",
+      "count": 4,
+      "sessions": 1,
+      "score": 6.0,
+      "severity": "INFO",
+      "sample": "xmlhttprequest: http://localhost:8765/api/v1/os-helper/actions?limit=20"
+    },
+    {
+      "error_hash": "620b64f38af5db5a",
+      "category": "unknown",
+      "error_stub": "\u26a0\ufe0f React Router Future Flag Warning: React Router will begin wrapping state upda",
+      "count": 4,
+      "sessions": 1,
+      "score": 6.0,
+      "severity": "INFO",
+      "sample": "\u26a0\ufe0f React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more informa"
+    },
+    {
+      "error_hash": "6769955a896479cc",
+      "category": "unknown",
+      "error_stub": "\u26a0\ufe0f React Router Future Flag Warning: Relative route resolution within Splat rout",
+      "count": 4,
+      "sessions": 1,
+      "score": 6.0,
+      "severity": "INFO",
+      "sample": "\u26a0\ufe0f React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see http"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+# Super Browser - Python Dependencies
+# Python 3.11+ required (target: 3.11, tested up to 3.14)
+
+# Core Framework
+fastapi>=0.109.0,<1.0.0
+uvicorn[standard]>=0.25.0,<1.0.0
+pydantic>=2.5.0,<3.0.0
+pydantic-settings>=2.1.0,<3.0.0
+python-multipart>=0.0.6,<1.0.0
+
+# Browser Automation
+playwright>=1.40.0,<1.55.0
+
+# Database
+aiosqlite>=0.19.0,<1.0.0
+
+# CLI
+click>=8.1.0,<9.0.0
+
+# Async utilities
+anyio>=4.0.0,<5.0.0
+
+# Windows-specific (optional, for DPAPI)
+pywin32>=306;sys_platform=="win32"
+
+# Logging
+structlog>=24.1.0,<25.0.0
+
+# Monitoring/Observability
+psutil>=5.9.0,<7.0.0
+
+# Security
+cryptography>=41.0.0,<43.0.0
+
+# HTTP client (for native client communication)
+httpx>=0.26.0,<1.0.0
+
+# File locking
+portalocker>=2.8.0,<3.0.0
+
+# Development dependencies
+pytest>=7.4.0,<9.0.0
+pytest-asyncio>=0.23.0,<1.0.0
+pytest-cov>=4.1.0,<6.0.0
+httpx>=0.26.0,<1.0.0  # for TestClient
+ruff>=0.1.0,<1.0.0
+mypy>=1.8.0,<2.0.0
+
+# Packaging
+pyinstaller>=6.3.0,<7.0.0

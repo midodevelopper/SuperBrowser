@@ -1,0 +1,1089 @@
+openapi: 3.0.3
+info:
+  title: Super Browser Engine API
+  version: "0.1.0"
+  description: |
+    **NOTICE (2026-01-26):** This static OpenAPI spec is OUTDATED. It contains 21 paths
+    while the live server has 54 endpoints. For accurate API documentation, fetch from
+    the running server at /openapi.json or /api/v1/docs.
+
+    Local engine API for Super Browser. Authentication uses a local API key header
+    X-Local-Token. All endpoints are versioned under /api/v1. This OpenAPI document
+    defines REST endpoints, schemas, pagination and canonical error envelopes.
+
+servers:
+  - url: http://127.0.0.1:8000/api/v1
+    description: Local engine (default)
+
+security:
+  - ApiKeyAuth: []
+
+paths:
+  /health:
+    get:
+      summary: Health check
+      description: Returns the overall health status of the Super Browser Engine.
+      tags:
+        - Health
+      security: []
+      responses:
+        '200':
+          description: Health status
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HealthResponse'
+
+  /health/detailed:
+    get:
+      summary: Detailed health check
+      description: Returns detailed health status with component-level information.
+      tags:
+        - Health
+      security: []
+      responses:
+        '200':
+          description: Detailed health status
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DetailedHealthResponse'
+
+  /profiles:
+    get:
+      summary: List profiles
+      description: Returns paginated list of profiles.
+      tags:
+        - Profiles
+      parameters:
+        - name: limit
+          in: query
+          schema:
+            type: integer
+            default: 100
+            maximum: 1000
+        - name: offset
+          in: query
+          schema:
+            type: integer
+            default: 0
+        - name: group
+          in: query
+          schema:
+            type: string
+        - name: tag
+          in: query
+          schema:
+            type: string
+        - name: status
+          in: query
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Profiles list
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedProfiles'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+
+    post:
+      summary: Create profile
+      tags:
+        - Profiles
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ProfileCreateRequest'
+      responses:
+        '201':
+          description: Profile created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ProfileResponse'
+        '400':
+          $ref: '#/components/responses/ValidationError'
+        '501':
+          description: Not implemented (M1 milestone)
+
+  /profiles/{id}:
+    parameters:
+      - $ref: '#/components/parameters/profileId'
+    get:
+      summary: Get profile details
+      tags:
+        - Profiles
+      responses:
+        '200':
+          description: Profile details
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ProfileResponse'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '501':
+          description: Not implemented (M1 milestone)
+
+    put:
+      summary: Update profile
+      tags:
+        - Profiles
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ProfileUpdateRequest'
+      responses:
+        '200':
+          description: Updated profile
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ProfileResponse'
+        '400':
+          $ref: '#/components/responses/ValidationError'
+        '501':
+          description: Not implemented (M1 milestone)
+
+    delete:
+      summary: Delete profile
+      tags:
+        - Profiles
+      responses:
+        '204':
+          description: Deleted
+        '501':
+          description: Not implemented (M1 milestone)
+
+  /profiles/{id}/start:
+    post:
+      summary: Start profile (launch persistent context)
+      tags:
+        - Profiles
+      parameters:
+        - $ref: '#/components/parameters/profileId'
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                openUrls:
+                  type: array
+                  items:
+                    type: string
+                headless:
+                  type: boolean
+              additionalProperties: false
+      responses:
+        '202':
+          description: Start accepted (async)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/StartResponse'
+        '409':
+          $ref: '#/components/responses/ProfileLocked'
+        '501':
+          description: Not implemented (M1 milestone)
+
+  /profiles/{id}/stop:
+    post:
+      summary: Stop profile
+      tags:
+        - Profiles
+      parameters:
+        - $ref: '#/components/parameters/profileId'
+      responses:
+        '200':
+          description: Stop acknowledged
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '501':
+          description: Not implemented (M1 milestone)
+
+  /profiles/{id}/status:
+    get:
+      summary: Profile run status
+      tags:
+        - Profiles
+      parameters:
+        - $ref: '#/components/parameters/profileId'
+      responses:
+        '200':
+          description: Status
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/RunStatusResponse'
+        '404':
+          $ref: '#/components/responses/NotFound'
+
+  /profiles/{id}/clone:
+    post:
+      summary: Clone profile
+      tags:
+        - Profiles
+      parameters:
+        - $ref: '#/components/parameters/profileId'
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                new_name:
+                  type: string
+                copy_user_data_dir:
+                  type: boolean
+      responses:
+        '201':
+          description: Clone created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ProfileResponse'
+        '400':
+          $ref: '#/components/responses/ValidationError'
+        '501':
+          description: Not implemented (M1 milestone)
+
+  /profiles/bulk:
+    post:
+      summary: Bulk create profiles from CSV
+      tags:
+        - Profiles
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                file:
+                  type: string
+                  format: binary
+                mapping:
+                  type: string
+                  description: JSON mapping
+      responses:
+        '202':
+          description: Bulk job queued
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/JobResponse'
+        '400':
+          $ref: '#/components/responses/ValidationError'
+        '501':
+          description: Not implemented (M2 milestone)
+
+  /sessions/export:
+    post:
+      summary: Export session/storage-state
+      tags:
+        - Sessions
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                profile_id:
+                  type: string
+                include_user_data_dir:
+                  type: boolean
+      responses:
+        '200':
+          description: Export created
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  export_path:
+                    type: string
+        '501':
+          description: Not implemented (M2 milestone)
+
+  /sessions/import:
+    post:
+      summary: Import session/storage-state
+      tags:
+        - Sessions
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                file:
+                  type: string
+                  format: binary
+                profile_id:
+                  type: string
+      responses:
+        '200':
+          description: Imported
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  imported_profile_id:
+                    type: string
+        '501':
+          description: Not implemented (M2 milestone)
+
+  /sessions/restore:
+    post:
+      summary: Restore a session into profile
+      tags:
+        - Sessions
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                profile_id:
+                  type: string
+                export_path:
+                  type: string
+      responses:
+        '200':
+          description: Restore initiated
+        '501':
+          description: Not implemented (M2 milestone)
+
+  /profiles/{id}/cookies:
+    get:
+      summary: List profile cookies
+      tags:
+        - Sessions
+      parameters:
+        - $ref: '#/components/parameters/profileId'
+      responses:
+        '200':
+          description: Cookie list
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Cookie'
+        '501':
+          description: Not implemented (M2 milestone)
+
+  /profiles/{id}/cookies/import:
+    post:
+      summary: Import cookies (multipart)
+      tags:
+        - Sessions
+      parameters:
+        - $ref: '#/components/parameters/profileId'
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                file:
+                  type: string
+                  format: binary
+                merge:
+                  type: boolean
+      responses:
+        '200':
+          description: Import result
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  imported:
+                    type: integer
+                  skipped:
+                    type: integer
+        '422':
+          $ref: '#/components/responses/StorageImportFailed'
+        '501':
+          description: Not implemented (M2 milestone)
+
+  /profiles/{id}/cookies/export:
+    post:
+      summary: Export cookies
+      tags:
+        - Sessions
+      parameters:
+        - $ref: '#/components/parameters/profileId'
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                format:
+                  type: string
+                  enum: [playwright, netscape, json]
+      responses:
+        '200':
+          description: Export path
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  export_path:
+                    type: string
+        '501':
+          description: Not implemented (M2 milestone)
+
+  /anti-detection/policies:
+    get:
+      summary: List anti-detection policies
+      tags:
+        - Anti-Detection
+      responses:
+        '200':
+          description: Policies list
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/AntiDetectionPolicy'
+
+    post:
+      summary: Create anti-detection policy
+      tags:
+        - Anti-Detection
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AntiDetectionPolicyCreate'
+      responses:
+        '201':
+          description: Created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AntiDetectionPolicy'
+        '501':
+          description: Not implemented (M3 milestone)
+
+  /anti-detection/policies/{id}:
+    parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      summary: Get policy
+      tags:
+        - Anti-Detection
+      responses:
+        '200':
+          description: Policy
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AntiDetectionPolicy'
+        '501':
+          description: Not implemented (M3 milestone)
+
+    put:
+      summary: Update policy
+      tags:
+        - Anti-Detection
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AntiDetectionPolicyUpdate'
+      responses:
+        '200':
+          description: Updated
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AntiDetectionPolicy'
+        '501':
+          description: Not implemented (M3 milestone)
+
+    delete:
+      summary: Delete policy
+      tags:
+        - Anti-Detection
+      responses:
+        '204':
+          description: Deleted
+        '501':
+          description: Not implemented (M3 milestone)
+
+  /anti-detection/test:
+    post:
+      summary: Run anti-detection test (temporary context)
+      tags:
+        - Anti-Detection
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                profile_id:
+                  type: string
+                overrides:
+                  type: object
+      responses:
+        '200':
+          description: Test report
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AntiDetectTestReport'
+        '501':
+          description: Not implemented (M3 milestone)
+
+  /anti-detection/validate:
+    post:
+      summary: Validate anti-detection configuration
+      tags:
+        - Anti-Detection
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                config:
+                  type: object
+      responses:
+        '200':
+          description: Validation result
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ValidateResponse'
+        '501':
+          description: Not implemented (M3 milestone)
+
+  /logs:
+    get:
+      summary: Query engine logs
+      tags:
+        - Logs
+      parameters:
+        - in: query
+          name: level
+          schema:
+            type: string
+        - in: query
+          name: from_ts
+          schema:
+            type: integer
+        - in: query
+          name: to_ts
+          schema:
+            type: integer
+        - in: query
+          name: service
+          schema:
+            type: string
+        - in: query
+          name: profile_id
+          schema:
+            type: string
+        - in: query
+          name: limit
+          schema:
+            type: integer
+            default: 100
+        - in: query
+          name: offset
+          schema:
+            type: integer
+            default: 0
+      responses:
+        '200':
+          description: Log results
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/LogsResponse'
+
+  /audit:
+    get:
+      summary: Query audit events
+      tags:
+        - Logs
+      parameters:
+        - in: query
+          name: profile_id
+          schema:
+            type: string
+        - in: query
+          name: event_type
+          schema:
+            type: string
+        - in: query
+          name: actor
+          schema:
+            type: string
+        - in: query
+          name: from_ts
+          schema:
+            type: integer
+        - in: query
+          name: to_ts
+          schema:
+            type: integer
+        - in: query
+          name: limit
+          schema:
+            type: integer
+            default: 100
+        - in: query
+          name: offset
+          schema:
+            type: integer
+            default: 0
+      responses:
+        '200':
+          description: Audit events
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AuditResponse'
+
+components:
+  securitySchemes:
+    ApiKeyAuth:
+      type: apiKey
+      in: header
+      name: X-Local-Token
+
+  parameters:
+    profileId:
+      name: id
+      in: path
+      required: true
+      schema:
+        type: string
+      description: Profile UUID
+
+  responses:
+    Unauthorized:
+      description: Missing or invalid authentication
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorEnvelope'
+    ValidationError:
+      description: Request validation failed
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorEnvelope'
+    NotFound:
+      description: Resource not found
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorEnvelope'
+    ProfileLocked:
+      description: Profile user_data_dir locked
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorEnvelope'
+    ServerError:
+      description: Internal server error
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorEnvelope'
+    StorageImportFailed:
+      description: Storage import failed or file invalid
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorEnvelope'
+
+  schemas:
+    ErrorEnvelope:
+      type: object
+      properties:
+        error:
+          type: object
+          properties:
+            code:
+              type: string
+            message:
+              type: string
+            details:
+              type: object
+              additionalProperties: true
+            trace_id:
+              type: string
+      example:
+        error:
+          code: "PROFILE_LOCKED"
+          message: "Profile user_data_dir is locked"
+          details:
+            profile_id: "uuid"
+          trace_id: "trace-uuid-1234"
+
+    HealthResponse:
+      type: object
+      properties:
+        status:
+          type: string
+        version:
+          type: string
+        timestamp:
+          type: integer
+        database:
+          type: string
+        native_shim:
+          type: string
+        os_helper:
+          type: string
+
+    DetailedHealthResponse:
+      type: object
+      properties:
+        status:
+          type: string
+        version:
+          type: string
+        timestamp:
+          type: integer
+        components:
+          type: array
+          items:
+            type: object
+            properties:
+              name:
+                type: string
+              status:
+                type: string
+              details:
+                type: object
+
+    PaginatedProfiles:
+      type: object
+      properties:
+        items:
+          type: array
+          items:
+            $ref: '#/components/schemas/ProfileSummary'
+        total:
+          type: integer
+        limit:
+          type: integer
+        offset:
+          type: integer
+        has_more:
+          type: boolean
+
+    ProfileSummary:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        group_name:
+          type: string
+        tags:
+          type: array
+          items:
+            type: string
+        status:
+          type: string
+        last_run:
+          type: object
+
+    ProfileCreateRequest:
+      type: object
+      required:
+        - name
+      properties:
+        name:
+          type: string
+        group_name:
+          type: string
+        tags:
+          type: array
+          items:
+            type: string
+        config:
+          type: object
+          description: Full profile configuration object
+      example:
+        name: "QA Chrome 01"
+        group_name: "qa"
+        tags: ["qa", "us"]
+        config:
+          userAgent: "Mozilla/5.0 ..."
+          viewport: {"width": 1366, "height": 768}
+
+    ProfileUpdateRequest:
+      type: object
+      properties:
+        name:
+          type: string
+        tags:
+          type: array
+          items:
+            type: string
+        config:
+          type: object
+
+    ProfileResponse:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        group_name:
+          type: string
+        tags:
+          type: array
+          items:
+            type: string
+        config:
+          type: object
+        engine_type:
+          type: string
+        user_data_dir:
+          type: string
+        anti_detection_policy_id:
+          type: string
+        tls_profile_id:
+          type: string
+        dns_resolver_id:
+          type: string
+        native_shim_id:
+          type: string
+        created_at:
+          type: integer
+        updated_at:
+          type: integer
+
+    Cookie:
+      type: object
+      properties:
+        name:
+          type: string
+        value:
+          type: string
+        domain:
+          type: string
+        path:
+          type: string
+        expires:
+          type: integer
+        secure:
+          type: boolean
+        httpOnly:
+          type: boolean
+
+    StartResponse:
+      type: object
+      properties:
+        run_id:
+          type: string
+        status:
+          type: string
+      example:
+        run_id: "run-uuid-123"
+        status: "STARTING"
+
+    RunStatusResponse:
+      type: object
+      properties:
+        run_id:
+          type: string
+        pid:
+          type: integer
+        status:
+          type: string
+        start_ts:
+          type: integer
+        end_ts:
+          type: integer
+
+    AntiDetectionPolicy:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        enabled:
+          type: boolean
+        seed:
+          type: string
+        techniques:
+          type: object
+          additionalProperties: true
+        aggressiveness:
+          type: string
+        last_test:
+          type: object
+        created_at:
+          type: integer
+
+    AntiDetectionPolicyCreate:
+      type: object
+      required:
+        - name
+      properties:
+        name:
+          type: string
+        enabled:
+          type: boolean
+        seed:
+          type: string
+        techniques:
+          type: object
+        aggressiveness:
+          type: string
+
+    AntiDetectionPolicyUpdate:
+      type: object
+      properties:
+        enabled:
+          type: boolean
+        techniques:
+          type: object
+        aggressiveness:
+          type: string
+
+    AntiDetectTestReport:
+      type: object
+      properties:
+        profile_id:
+          type: string
+        run_id:
+          type: string
+        ts:
+          type: integer
+        report:
+          type: object
+          additionalProperties: true
+
+    ValidateResponse:
+      type: object
+      properties:
+        valid:
+          type: boolean
+        errors:
+          type: array
+          items:
+            type: string
+        warnings:
+          type: array
+          items:
+            type: string
+
+    LogEntry:
+      type: object
+      properties:
+        ts:
+          type: integer
+        level:
+          type: string
+        service:
+          type: string
+        event:
+          type: string
+        run_id:
+          type: string
+        profile_id:
+          type: string
+        msg:
+          type: string
+        meta:
+          type: object
+
+    LogsResponse:
+      type: object
+      properties:
+        logs:
+          type: array
+          items:
+            $ref: '#/components/schemas/LogEntry'
+        total:
+          type: integer
+        has_more:
+          type: boolean
+
+    AuditEvent:
+      type: object
+      properties:
+        id:
+          type: string
+        ts:
+          type: integer
+        event_type:
+          type: string
+        actor:
+          type: string
+        profile_id:
+          type: string
+        details_json:
+          type: object
+
+    AuditResponse:
+      type: object
+      properties:
+        events:
+          type: array
+          items:
+            $ref: '#/components/schemas/AuditEvent'
+        total:
+          type: integer
+        has_more:
+          type: boolean
+
+    JobResponse:
+      type: object
+      properties:
+        job_id:
+          type: string
+        status:
+          type: string
+
+security:
+  - ApiKeyAuth: []
